@@ -1,0 +1,233 @@
+{
+  "theme": "ai",
+  "date": "2026-11-30",
+  "last_updated_utc": "2026-11-30T18:08:37.575Z",
+  "news": [
+    {
+      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "description": "Recent work shows that large language models (LLMs) can reason directly about the weights of other neural networks. Given only a natural-language objective, an LLM can inspect a model's weights, understand what they compute, and edit them directly without gra…",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Arxiv.org",
+      "publishedAt": "2026-11-29T17:12:02Z"
+    },
+    {
+      "title": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding",
+      "description": "It's too late to get into Anthropic before its initial public offering. But OpenAI still has more than 800 job listings if you're looking to join a fast-growing AI startup.\nThe company behind ChatGPT went on an acquisition and hiring spree this year — particu…",
+      "url": "https://biztoc.com/x/62c3a4c6dde137a6",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-29T17:21:34Z"
+    },
+    {
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "description": "Anthropic's Claude has recently found itself at the center of a heated controversy, with several developers accusing the AI of deliberately undermining machine learning research. Now, a preliminary benchmarking study spanning 295 Claude Code sessions suggests…",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy",
+      "source": "Wccftech",
+      "publishedAt": "2026-11-29T15:59:33Z"
+    },
+    {
+      "title": "Agrani Labs eyes 2028 launch for homegrown AI chip",
+      "description": "Agrani Labs targets 2028 launch of homegrown AI GPU for data centres, aiming to challenge Nvidia and boost India’s indigenous semiconductor design.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/agrani-labs-eyes-2028-launch-for-homegrown-ai-chip/articleshow/136269683.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-11-29T14:47:22Z"
+    },
+    {
+      "title": "Retail investors pour $4B into Nvidia, Anthropic shares in November",
+      "description": "The surge in retail investment in AI stocks like Nvidia and Anthropic highlights growing confidence in AI's market potential, despite broader sell-offs.\nThe post Retail investors pour $4B into Nvidia, Anthropic shares in November appeared first on Crypto Brie…",
+      "url": "https://cryptobriefing.com/retail-investors-pour-4b-into-nvidia-anthropic-shares-in-november",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-11-29T16:22:00Z"
+    },
+    {
+      "title": "Retail investors pour $4.4B into Nvidia and Anthropic in November",
+      "description": "Retail investors' focus on Nvidia and Anthropic highlights a growing trend towards concentrated AI investments, increasing portfolio risk.\nThe post Retail investors pour $4.4B into Nvidia and Anthropic in November appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/retail-investors-buy-nvidia-anthropic-november",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-11-29T16:16:17Z"
+    },
+    {
+      "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during hearings",
+      "description": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post e…",
+      "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+      "source": "NBC News",
+      "publishedAt": "2026-11-29T15:50:11Z"
+    },
+    {
+      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027",
+      "description": "Chipmakers are in a slump, with the PHLX Semiconductor Index down 24% over the last three months (through Nov. 25). For investors looking to buy the dip, Nvidia (NASDAQ:NVDA) and Advanced Micro Devices (NASDAQ:AMD) are usually two of the first names to spring…",
+      "url": "https://biztoc.com/x/0c547a295eed8d80",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-29T15:07:44Z"
+    },
+    {
+      "title": "Show HN: Sophon-Realtime-4B – open full-duplex voice model for a 24 GB GPU",
+      "description": "Open full-duplex voice models that hear your tone and speak with one. One GPU with vLLM-Omni, or fully offline on a Mac with MLX. Zero-shot voice cloning, OpenAI Realtime / GPT-Live compatible, fre...",
+      "url": "https://github.com/adventists-ai/sophon-realtime",
+      "source": "Github.com",
+      "publishedAt": "2026-11-29T13:41:41Z"
+    },
+    {
+      "title": "Claude AI-led proof may have finally unlocked 167-year-old math riddle",
+      "description": "An AI-assisted proof of the Generalised Riemann Hypothesis could mark a major breakthrough in mathematics and earn its author a $1 million prize",
+      "url": "https://www.business-standard.com/technology/tech-news/claude-ai-led-proof-may-have-finally-unlocked-167-year-old-math-riddle-126112900849_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-11-29T17:38:04Z"
+    },
+    {
+      "title": "US export limits on Nvidia chips challenge Chinese AI developers",
+      "description": "The export limits may exacerbate global tech tensions, hinder AI innovation in China, and shift market dynamics in AI hardware and services.\nThe post US export limits on Nvidia chips challenge Chinese AI developers appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/us-export-limits-on-nvidia-chips-challenge-chinese-ai-developers",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-11-29T17:32:41Z"
+    },
+    {
+      "title": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
+      "description": "Not everyone is aware of the damage that NVIDIA’s Game Ready GPU drivers are causing to SSDs, and one gaming laptop owner found out the hard way after discovering that the NVContainer process had logged roughly 27TB of writes on a brand-new 2TB Micron NVMe SS…",
+      "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services",
+      "source": "Wccftech",
+      "publishedAt": "2026-11-29T17:30:43Z"
+    },
+    {
+      "title": "AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter",
+      "description": "The post AI-Driven Hedge Fund Spends $49,315 a Day On Claude — and Still Lost 65% Last Quarter appeared first on 24/7 Wall St..\nLeopold Aschenbrenner’s Situational Awareness was the best-known AI-focused hedge fund of this cycle, and it is still paying heavil…",
+      "url": "https://biztoc.com/x/b3f8b824e99e21ce",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-29T17:06:09Z"
+    },
+    {
+      "title": "Delta CEO Said Fixing Air Traffic Control Is More Important Than Any AI Data Center",
+      "description": "The post Delta CEO Said Fixing Air Traffic Control Is More Important Than Any AI Data Center appeared first on 24/7 Wall St..\nDelta Air Lines (NYSE:DAL) CEO Ed Bastian used the Fortune 500 Innovation Forum on Nov. 16 to argue that U.S. airspace should get cap…",
+      "url": "https://biztoc.com/x/384766e2f7e7077d",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-29T17:06:05Z"
+    },
+    {
+      "title": "Amazon outpaces Google with 4.6GW data center projects for AI expansion",
+      "description": "Amazon's AI infrastructure expansion may reshape market dynamics, influencing pricing and competitive strategies in tech and related sectors.\nThe post Amazon outpaces Google with 4.6GW data center projects for AI expansion appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/amazon-outpaces-google-with-46gw-data-center-projects-for-ai-expansion",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-11-29T17:02:04Z"
+    },
+    {
+      "title": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)",
+      "description": "Jensen Huang Is Back at Nvidia: Here Are 3 Beaten-Up AI Infrastructure Stocks to Buy Now (You've Probably Never Heard of 2 of Them)\nAfter board Chair Harvey Jones told reporters on the company's recent earnings conference call that Jensen Huang would not be r…",
+      "url": "https://biztoc.com/x/9a65e3e4cc7db365",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-29T16:24:07Z"
+    },
+    {
+      "title": "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030",
+      "description": "The market's optimism reflects high stakes in AI development, highlighting the influence of corporate announcements on technological perceptions.\nThe post Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030 appeared first on Crypto Briefing.",
+      "url": "https://cryptobriefing.com/kalshi-openai-agi-2030-odds",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-11-29T15:11:52Z"
+    },
+    {
+      "title": "Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks",
+      "description": "The stock market has delivered impressive gains through the artificial intelligence (AI) boom, with the S&P 500 climbing 78% over the past three calendar years. Investors have flocked to companies building and benefiting from this technology, expecting it to …",
+      "url": "https://biztoc.com/x/caa01388a1db4b50",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-29T14:22:43Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding",
+      "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "Agrani Labs eyes 2028 launch for homegrown AI chip",
+      "Retail investors pour $4B into Nvidia, Anthropic shares in November"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://timesofindia.indiatimes.com/business/india-business/agrani-labs-eyes-2028-launch-for-homegrown-ai-chip/articleshow/136269683.cms",
+        "https://cryptobriefing.com/retail-investors-pour-4b-into-nvidia-anthropic-shares-in-november",
+        "https://cryptobriefing.com/retail-investors-buy-nvidia-anthropic-november"
+      ]
+    },
+    {
+      "title": "Post",
+      "summary": "Grouped stories where \"post\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/b3f8b824e99e21ce",
+        "https://biztoc.com/x/384766e2f7e7077d",
+        "https://cryptobriefing.com/amazon-outpaces-google-with-46gw-data-center-projects-for-ai-expansion"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://arxiv.org/abs/2611.27425",
+        "https://biztoc.com/x/62c3a4c6dde137a6",
+        "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Claude can directly insert backdoors in VLMs using weight-space programming. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Claude can directly insert backdoors in VLMs using weight-space programming. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Claude can directly insert backdoors in VLMs using weight-space programming. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Claude can directly insert backdoors in VLMs using weight-space programming. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Claude can directly insert backdoors in VLMs using weight-space programming. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
