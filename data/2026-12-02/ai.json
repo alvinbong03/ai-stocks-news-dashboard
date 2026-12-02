@@ -1,0 +1,324 @@
+{
+  "theme": "ai",
+  "date": "2026-12-02",
+  "last_updated_utc": "2026-12-02T00:59:10.717Z",
+  "news": [
+    {
+      "title": "Anthropic delays the training of its latest AI model over safety concerns",
+      "description": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards, company CEO Dario Amodei said Monday.",
+      "url": "https://biztoc.com/x/23ab073605338b27",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-30T23:59:56Z"
+    },
+    {
+      "title": "Anthropic delays the training of its latest AI model over safety concerns",
+      "description": "Anthropic CEO Dario Amodei said the company is delaying the training of its latest artificial intelligence model",
+      "url": "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-11-30T23:26:37Z"
+    },
+    {
+      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+      "description": "Anthropic is introducing a 14-day waiting period before using new AI models to ensure safety. CEO Dario Amodei stated that this will prevent rapid AI self-improvement. The company has delayed its next AI model's pre-training to January to enhance security mea…",
+      "url": "https://m.economictimes.com/news/international/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/articleshow/136310580.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-01T00:46:41Z"
+    },
+    {
+      "title": "Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken",
+      "description": "Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken\n \nFor two weeks, crypto Twitter had a new villain: Claude.\nThe rumor mill said a frontier AI lab, Anthropic in most versions, had quietly cracked the math …",
+      "url": "https://biztoc.com/x/9b9f3493e10a887b",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-01T00:44:53Z"
+    },
+    {
+      "title": "Cisco and Anthropic secure Claude Cowork with AI Defense",
+      "description": "AI agents are no longer just for developers. With Claude Cowork, employees can give Claude a folder and a goal: sort a quarter’s invoices, build a report from spreadsheets, or organize a shared drive. Cowork plans the work, calls tools and runs.....",
+      "url": "https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense",
+      "source": "Cisco.com",
+      "publishedAt": "2026-12-01T00:22:59Z"
+    },
+    {
+      "title": "Elastic Security’s agentic AI for air-gapped SOCs with NVIDIA Nemotron",
+      "description": "Elastic validated a reference architecture that runs AlertZero, Elastic Security’s agentic layer, on-premises, keeping security data and model inference in-house while analysts approve key actions.",
+      "url": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra",
+      "source": "Elastic.co",
+      "publishedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+      "description": "Anthropic is delaying pretraining of its next frontier Claude model, Anthropic CEO Dario Amodei announced today. Training will be pushed from November to January to tighten security and to give Anthropic time to make sure the model behaves as intended.\n\n\n\n\n\nA…",
+      "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay",
+      "source": "MacRumors",
+      "publishedAt": "2026-11-30T23:53:14Z"
+    },
+    {
+      "title": "Nvidia's 610,000-chip bid for Alibaba stalled, T-Head's 8-year AI chip bet steps in",
+      "description": "Alibaba has spent eight years building its own chips. Its semiconductor arm, T-Head Semiconductor, has grown from an internal R&D unit into a group pillar that can stand on its own, with a full product lineup and the ability to ship and sell to outside custom…",
+      "url": "https://www.digitimes.com/news/a20261130PD210/alibaba-t-head-chips-ai-chip-nvidia.html",
+      "source": "Digitimes",
+      "publishedAt": "2026-11-30T23:36:18Z"
+    },
+    {
+      "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
+      "description": "Nvidia on Monday (Nov 30) announced a “massive” build-out of its artificial intelligence infrastructure in Israel, deepening the chipmaker's already-expansive reach in the country.The California-based tech giant is committing more than 200,000 of its Blackwel…",
+      "url": "https://www.channelnewsasia.com/world/nvidia-ai-factory-israel-chips-6593686",
+      "source": "CNA",
+      "publishedAt": "2026-11-30T23:20:00Z"
+    },
+    {
+      "title": "4 years after ChatGPT, Deutsche Bank sees 'warning signs' for AI stocks",
+      "description": "A long-term analysis by Deutsche Bank finds that artificial intelligence may have already matured commercially, even as the technology is still in its early days.\nLooking at 19 technologies — from railways to electricity to semiconductors — over more than 200…",
+      "url": "https://biztoc.com/x/4a737daef757cd47",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-30T23:16:57Z"
+    },
+    {
+      "title": "Anthropic AI finds flaw in quantum-resistant encryption, impacts RSA-2048 markets",
+      "description": "The AI discovery prompts a reevaluation of cryptographic security, influencing market perceptions and highlighting the need for adaptive practices.\nThe post Anthropic AI finds flaw in quantum-resistant encryption, impacts RSA-2048 markets appeared first on Cr…",
+      "url": "https://cryptobriefing.com/anthropic-ai-finds-flaw-in-quantum-resistant-encryption-impacts-rsa-2048-markets",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-01T00:56:54Z"
+    },
+    {
+      "title": "Where JPL’s Turyshev Gets Orbital AI Data Center Mass and Costs Wrong",
+      "description": "Slava Turyshev of NASA JPL has published a detailed paper, “Orbital Data Centers: Spacecraft Constraints and Economic Viability” (arXiv:2604.27197). It concludes general-purpose AI compute in orbit only closes economically if combined launch and build costs f…",
+      "url": "https://www.nextbigfuture.com/2026/11/where-jpls-turyshev-gets-orbital-ai-data-center-mass-and-costs-wrong.html",
+      "source": "Next Big Future",
+      "publishedAt": "2026-12-01T00:47:08Z"
+    },
+    {
+      "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+      "description": "Bloom Energy surged into Monday's close and beyond on a report that SpaceX plans to use its fuel cell systems to help power a massive AI data center in Starbase, Texas. The $24 billion data-center complex is expected to use roughly 4.3 gigawatts of Bloom Ener…",
+      "url": "https://biztoc.com/x/bebf91806adc8606",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-01T00:45:18Z"
+    },
+    {
+      "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+      "description": "Anthropic has announced that its AI models have identified a new theoretical method to crack complex math problems used in encryption",
+      "url": "https://abcnews.com/Business/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548627",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-01T00:41:38Z"
+    },
+    {
+      "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+      "description": "Anthropic has announced that its AI models have identified a new theoretical method to crack complex math problems used in encryption",
+      "url": "https://abcnews.com/Technology/wireStory/anthropic-found-theoretical-crack-encryption-protects-internet-138548628",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-01T00:41:31Z"
+    },
+    {
+      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+      "description": "Anthropic will trial a 14-day waiting period before using its newest AI models to develop more capable successors, amid concerns it could accelerate out of control.",
+      "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-01T00:37:27Z"
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "description": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+      "source": "Nvidia.com",
+      "publishedAt": "2026-12-01T00:28:52Z"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang set to testify on US export controls as Blackwell rack surfaces in Shanghai",
+      "description": "The incident highlights vulnerabilities in export controls, potentially prompting stricter regulations on AI hardware transshipment practices.\nThe post Nvidia CEO Jensen Huang set to testify on US export controls as Blackwell rack surfaces in Shanghai appeare…",
+      "url": "https://cryptobriefing.com/nvidia-jensen-huang-testify-export-controls",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-01T00:22:03Z"
+    },
+    {
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "url": "https://biztoc.com/x/47eebebdfc8b0709",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-01T00:14:39Z"
+    },
+    {
+      "title": "Show HN: Idea-to-PR software factory Claude plugin – customize SDLC to the task",
+      "description": "An AI engineering team in one Claude Code plugin: brainstorm, isolated spec review, GitHub issues, parallel test-first builders and reviewed pull requests, and it can never merge without you. - gsV...",
+      "url": "https://github.com/gsVAM/SuperEGM",
+      "source": "Github.com",
+      "publishedAt": "2026-12-01T00:09:29Z"
+    },
+    {
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do",
+      "source": "BBC News",
+      "publishedAt": "2026-12-01T00:04:39Z"
+    },
+    {
+      "title": "Tissue reconstruction with generative AI",
+      "description": "LUNA learns spatial priors over existing spatial transcriptomics datasets to infer spatial locations of dissociated single cells and reconstruct tissue structure based on gene expression.",
+      "url": "https://www.nature.com/articles/s41592-026-03332-2",
+      "source": "Nature.com",
+      "publishedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "title": "NVIDIA Nemotron is now available in Elastic Inference Service (EIS)",
+      "description": "We are excited to announce NVIDIA Nemotron open models, including Nemotron 3 Ultra, Nemotron 3 Nano, 3.5 Lightning, and 3.5 Super VL, are now generally available across all Elastic cloud regions in Elastic Inference Service (EIS).",
+      "url": "https://www.elastic.co/blog/nvidia-nemotron-elastic-inference-service",
+      "source": "Elastic.co",
+      "publishedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+      "description": "With AI in Search, people are bringing more nuanced and specific questions to Google, while\n increasingly seeking out content across a range of media formats and from sources they trust. To\n help publishers, brands, and creators get discovered, we have been b…",
+      "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "source": "Google News",
+      "publishedAt": "2026-12-01T00:00:00Z"
+    },
+    {
+      "title": "OpenAI限制对破解加密技术的相关研究",
+      "description": "据报道，OpenAI首席研究官Mark Chen近日告诉公司研究人员，停止利用公司的AI技术来解决可能破坏密码学的数学或算法问题。Mark Chen提醒员工，公司需要“谨慎行事”。他表示，一旦在加密技术领域取得突破，其造成的冲击可能比近期多个网站紧急修复的安全漏洞更加严重，甚至可能“让整个互联网陷入瘫痪”。（财联社）",
+      "url": "https://36kr.com/newsflashes/4092893325509378?f=rss",
+      "source": "36kr.com",
+      "publishedAt": "2026-11-30T23:55:20Z"
+    },
+    {
+      "title": "2027雲端AI晶片大洗牌！ASIC出貨首超GPU",
+      "description": "隨著AI模型從「訓練」邁向規模化「推論」與代理式 AI，全球高階運算供應鏈正迎來結構性重塑。根據研調機構 DIGITIMES 指出，2027年全球雲端 AI 加速器出貨量將年增64.6%達2,600萬顆，其中客製化晶片（ASIC）出貨量將正式超越 GPU。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b55e63e0-5894-4364-8b83-97ee3647afe4",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-11-30T23:48:55Z"
+    },
+    {
+      "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
+      "description": "Plus, Israel agreed to allow Trump’s international force to enter Gaza, and Robinhood plans to allow weekend training starting in January.",
+      "url": "https://biztoc.com/x/31d90107ae4b8dc9",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-11-30T23:44:43Z"
+    },
+    {
+      "title": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
+      "description": "Historian Mark Humphries checked the AI’s proposed artist against handwriting, travel dates and an entry about drawing a Great Lakes fort.\nRead the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in …",
+      "url": "https://cryptoslate.com/chatgpt-took-22-minutes-to-find-a-likely-artist-behind-a-218-year-old-sketchbook",
+      "source": "CryptoSlate",
+      "publishedAt": "2026-11-30T23:40:40Z"
+    },
+    {
+      "title": "Nvidia buộc cloud GPU ngoài Mỹ chạy phần mềm xác minh vị trí chip, lập thêm giám đốc tuân thủ",
+      "description": "Nvidia vừa yêu cầu mọi neocloud ngoài nước Mỹ, tức các công ty cho thuê sức mạnh GPU qua cloud, phải chạy phần mềm Fleet Intelligence để xác minh danh tính và vị trí từng con chip phục vụ các đợt kiểm tra của Cục Công nghiệp và An ninh Mỹ (BIS).",
+      "url": "https://tinhte.vn/thread/nvidia-buoc-cloud-gpu-ngoai-my-chay-phan-mem-xac-minh-vi-tri-chip-lap-them-giam-doc-tuan-thu.4197254",
+      "source": "Tinhte.vn",
+      "publishedAt": "2026-11-30T23:22:57Z"
+    },
+    {
+      "title": "Anthropic发布格密码学研究论文，称尚未对现实安全系统构成威胁",
+      "description": "当地时间11月30日，Anthropic宣布发布一系列关于格密码学的理论研究论文，相关成果由尚未公开的Claude模型辅助发现。研究提出一种量子算法，理论上可比现有方法更快地解决部分结构化格问题，涉及后量子密码标准ML-KEM和ML-DSA所依赖的数学基础，但仅适用于远大于现实应用的密钥规模。对于当前实际使用的密钥规模，该算法仍远慢于已有方法，无法对广泛部署的安全系统构成实际威胁。Anthropic表示，研究降低了其对结构化格长期安全性的信心，但认为ML-KEM和ML-DSA仍是目前最强的公钥密码算法之一。与此同…",
+      "url": "https://36kr.com/newsflashes/4092863369904646?f=rss",
+      "source": "36kr.com",
+      "publishedAt": "2026-11-30T23:15:55Z"
+    },
+    {
+      "title": "Anthropic CEO：自研下一代大模型主动推迟预训练六周",
+      "description": "Anthropic首席执行官达里奥·阿莫代（Dario Amodei）近日发布《我们必须把控前沿节奏2》，延续此前AI“控速”主张，抛出前沿AI监管立法五大核心原则，同时披露公司一系列自愿落地的安全举措，其中包括将下一代前沿模型预训练至少延后六周，优先加固对齐能力与模型权重安全防护。（新浪财经）",
+      "url": "https://36kr.com/newsflashes/4092347167605505?f=rss",
+      "source": "36kr.com",
+      "publishedAt": "2026-11-30T23:14:39Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Anthropic delays the training of its latest AI model over safety concerns",
+      "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
+      "Bitcoin Hit $58K On \"AI Broke Encryption\" Panic; Then Anthropic Released The Papers: Nothing Was Broken",
+      "Cisco and Anthropic secure Claude Cowork with AI Defense",
+      "Elastic Security’s agentic AI for air-gapped SOCs with NVIDIA Nemotron"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/23ab073605338b27",
+        "https://abcnews.com/Technology/wireStory/anthropic-delays-training-latest-ai-model-safety-concerns-138546414",
+        "https://m.economictimes.com/news/international/business/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself/articleshow/136310580.cms"
+      ]
+    },
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra",
+        "https://www.digitimes.com/news/a20261130PD210/alibaba-t-head-chips-ai-chip-nvidia.html",
+        "https://www.channelnewsasia.com/world/nvidia-ai-factory-israel-chips-6593686"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/4a737daef757cd47",
+        "https://www.nextbigfuture.com/2026/11/where-jpls-turyshev-gets-orbital-ai-data-center-mass-and-costs-wrong.html",
+        "https://biztoc.com/x/bebf91806adc8606"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Anthropic delays the training of its latest AI model over safety concerns. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Anthropic delays the training of its latest AI model over safety concerns. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Anthropic delays the training of its latest AI model over safety concerns. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Anthropic delays the training of its latest AI model over safety concerns. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Anthropic delays the training of its latest AI model over safety concerns. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
