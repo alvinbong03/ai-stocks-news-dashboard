@@ -1,0 +1,261 @@
+{
+  "theme": "ai",
+  "date": "2026-12-04",
+  "last_updated_utc": "2026-12-04T14:14:38.803Z",
+  "news": [
+    {
+      "title": "Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches",
+      "description": "Accurate and timely extraction of epidemiological information from unstructured outbreak reports is critical for effective public health surveillance and response. Advances in generative artificial intelligence (AI), particularly large language models (LLMs),…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364093",
+      "source": "Plos.org",
+      "publishedAt": "2026-12-03T14:00:00Z"
+    },
+    {
+      "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+      "description": "US chip giant Nvidia and operator-led European VC Plural are backing a UK AI startup founded by former Google DeepMind scientists, which is using AI to find better ways for software to perform calculations and solve problems.\nCambridge-based Hiverge runs a pl…",
+      "url": "https://biztoc.com/x/1408fffe071c9871",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T14:10:01Z"
+    },
+    {
+      "title": "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption",
+      "description": "As AI accelerates everything in the tech world, Big Tech companies have signed a joint statement pushing for upgraded encryption across the web, and the implications here are harrowing, to put it lightly.\n\n\n\n more…",
+      "url": "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push",
+      "source": "9to5google.com",
+      "publishedAt": "2026-12-03T14:10:00Z"
+    },
+    {
+      "title": "Amazon, Apple, OpenAI and rivals join NSA in rare call for quantum-safe encryption",
+      "description": "A government advisory issued December 2 says AI companies have disclosed discoveries affecting cryptography in use, and the NSA told national security systems to move immediately. Eight rivals, including OpenAI and Anthropic, signed the same statement.\nThe po…",
+      "url": "https://www.valuewalk.com/amazon-apple-openai-nsa-post-quantum-cryptography-statement",
+      "source": "ValueWalk",
+      "publishedAt": "2026-12-03T14:03:16Z"
+    },
+    {
+      "title": "Anthropic's AI finds a weakness in next-gen encryption, NSA asks organisations to upgrade immediately; Apple, Google, Microsoft and OpenAI sign on",
+      "description": "The US National Security Agency, CISA and the Office of the National Cyber Director have warned that new AI models have \"real implications\" for the encryption protecting your chats and bank logins. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, Open…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropics-ai-finds-a-weakness-in-next-gen-encryption-nsa-asks-organisations-to-upgrade-immediately-apple-google-microsoft-and-openai-sign-on/articleshow/136419829.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-03T13:01:11Z"
+    },
+    {
+      "title": "Anthropic's AI research rattles encryption debate: Why Amazon, Google and OpenAI are backing US warning",
+      "description": "Could AI threaten the encryption protecting online banking and private data? Anthropic's research has prompted eight tech giants to back a US cybersecurity push.",
+      "url": "https://www.livemint.com/companies/anthropics-ai-research-rattles-encryption-debate-why-amazon-google-and-openai-are-backing-us-warning-11796299619072.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-03T12:39:06Z"
+    },
+    {
+      "title": "AI, machine learning opening new avenues in fisheries research: US Scientist",
+      "description": "AI and machine learning expand fisheries research, enabling disease detection, environmental risk prediction, and data-driven reefing through a 21-day ICAR-CMFRI Winter School.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/ai-machine-learning-opening-new-avenues-in-fisheries-research-us-scientist/article71772945.ece",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-03T13:43:33Z"
+    },
+    {
+      "title": "OpenAI คืนดี Grok Build (Cursor เดิม) นำโมเดล GPT-6.2 กลับมาให้ใช้งาน",
+      "description": "OpenAI คืนดี Grok Build (Cursor เดิม) นำโมเดล GPT-6.2 กลับมาให้ใช้งาน\n\n \n Body\r\n\n ถ้ายังจำกันได้ เมื่อเดือนสิงหาคม OpenAI ประกาศยุติความสัมพันธ์กับ Cursor หลังขายกิจการให้ SpaceX ของ Elon Musk ที่เป็นคู่กัดกับ Sam Altman ซีอีโอของ OpenAI\r\n\nเวลาผ่านมาไม่กี่เดื…",
+      "url": "https://www.blognone.com/node/152305",
+      "source": "Blognone.com",
+      "publishedAt": "2026-12-03T13:40:00Z"
+    },
+    {
+      "title": "OpenAI and Elon Musk’s SpaceX Strike a Surprise AI Coding Deal",
+      "description": "The post OpenAI and Elon Musk’s SpaceX Strike a Surprise AI Coding Deal appeared first on 24/7 Wall St..\nIn August, OpenAI said it couldn’t be confident SpaceX (NASDAQ:SPCX) would use its technology under its terms of service. On December 2, 2026, it announce…",
+      "url": "https://biztoc.com/x/3b8f06aacffcba41",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T13:39:27Z"
+    },
+    {
+      "title": "Anthropic to open AI lab in India by early 2027, plans to work with government and local institutions",
+      "description": "Anthropic plans setting up an applied frontier AI lab in India by early 2027.",
+      "url": "https://www.livemint.com/companies/anthropic-to-open-ai-lab-in-india-by-early-2027-plans-to-work-with-government-and-local-institutions-11796302308172.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-03T13:28:38Z"
+    },
+    {
+      "title": "Nvidia chips linked to Iranian satellite intelligence targeting US forces",
+      "description": "CNBC reports Nvidia chips powered Chinese AI technology that helped Iran identify US military targets. Nvidia maintains it complied with export rules.",
+      "url": "https://www.israelnationalnews.com/flashes/699332",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-03T13:26:44Z"
+    },
+    {
+      "title": "Nvidia chips linked to Iranian satellite intelligence targeting US forces",
+      "description": "CNBC reports Nvidia chips powered Chinese AI technology that helped Iran identify US military targets. Nvidia maintains it complied with export rules.",
+      "url": "https://www.israelnationalnews.com/news/437783",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2026-12-03T13:26:00Z"
+    },
+    {
+      "title": "Gemini Neon Predicts How High XRP Could Go in 2027",
+      "description": "The post Gemini Neon Predicts How High XRP Could Go in 2027 appeared first on 24/7 Wall St..\nXRP (CRYPTO:XRP) is trading at $0.876, down 6.8% over the past 24 hours. The coin has lost 52.5% of its value this year, prompting interest in what the Gemini Neon AI…",
+      "url": "https://biztoc.com/x/b903e1bd1f2268ee",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T13:24:21Z"
+    },
+    {
+      "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies — November 30 study addresses theoretical attacks on post-quantum algorithms",
+      "description": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-03T13:00:00Z"
+    },
+    {
+      "title": "After Anthropic, AI’s low-calorie growth is over",
+      "description": "Many AI startups won’t survive what comes after Anthropic’s IPO, and the industry will be stronger for it.\nAnthropic’s first weeks as a public company have been a real test of how the market sees AI. It priced at $83 a share, above its expected range, valuing…",
+      "url": "https://biztoc.com/x/ec15ce713227950a",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T12:53:35Z"
+    },
+    {
+      "title": "Joe Scarborough Warns Trump More Interested in His Nvidia ‘Cut’ Than National Security: ‘Biggest Lie of All’",
+      "description": "Scarborough argued Trump was more concerned with scoring revenue from Nvidia's exports than preventing Beijing from gaining ground in the global AI race.\nThe post Joe Scarborough Warns Trump More Interested in His Nvidia ‘Cut’ Than National Security: ‘Biggest…",
+      "url": "https://www.mediaite.com/media/tv/joe-scarborough-warns-trump-more-interested-in-his-nvidia-cut-than-national-security-biggest-lie-of-all",
+      "source": "Mediaite",
+      "publishedAt": "2026-12-03T12:44:17Z"
+    },
+    {
+      "title": "I Hope You Like Volatility, Because Anthropic Stock Will Have Plenty of It",
+      "description": "If you've asked Claude a question or had it write code, you've used the product behind one of the largest stock market debuts ever. Anthropic (NASDAQ:ANT) priced its initial public offering at $83 per share. In its first five trading days, the stock hit $115.…",
+      "url": "https://biztoc.com/x/e956d46cfec25426",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T12:42:38Z"
+    },
+    {
+      "title": "Futurum’s Daniel Newman Says He’s a Buyer of Anthropic ‘Sub 40,’ Warns It’s Not a ‘$2 Trillion Company’ -…",
+      "description": "Futurum’s Daniel Newman says he’s a buyer of Anthropic below $40, warning the AI firm is a $1 trillion—not $2 trillion—company.",
+      "url": "https://biztoc.com/x/95000e2cf493c9f4",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T12:39:41Z"
+    },
+    {
+      "title": "Anthropic计划明年初在印度设前沿AI应用实验室",
+      "description": "Anthropic当地时间12月3日表示，计划明年年初在印度设立“前沿AI应用实验室”，加强公司与印度政府机构、研究机构及非营利组织的合作。（界面）",
+      "url": "https://36kr.com/newsflashes/4096474069746688?f=rss",
+      "source": "36kr.com",
+      "publishedAt": "2026-12-03T12:39:41Z"
+    },
+    {
+      "title": "Sam Altman’s Olive Branch to Elon Musk? OpenAI Reverses Cursor Ban, Restores Model Access Under New SpaceX…",
+      "description": "OpenAI restores AI model access to SpaceX's Grok Build under a new agreement, adding Astra and stronger safeguards for developers.",
+      "url": "https://biztoc.com/x/306a4dd039a61c9b",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T12:38:43Z"
+    },
+    {
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "description": "Leading A.I. companies echoed government warnings about encryption systems. The price of Bitcoin plunged on fears about vulnerabilities in the security underpinning cryptocurrencies.",
+      "url": "https://biztoc.com/x/8961de1e30d9091f",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-03T12:38:08Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches",
+      "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+      "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption",
+      "Amazon, Apple, OpenAI and rivals join NSA in rare call for quantum-safe encryption",
+      "Anthropic's AI finds a weakness in next-gen encryption, NSA asks organisations to upgrade immediately; Apple, Google, Microsoft and OpenAI sign on"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push",
+        "https://www.valuewalk.com/amazon-apple-openai-nsa-post-quantum-cryptography-statement",
+        "https://timesofindia.indiatimes.com/technology/tech-news/anthropics-ai-finds-a-weakness-in-next-gen-encryption-nsa-asks-organisations-to-upgrade-immediately-apple-google-microsoft-and-openai-sign-on/articleshow/136419829.cms"
+      ]
+    },
+    {
+      "title": "Openai",
+      "summary": "Grouped stories where \"openai\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.blognone.com/node/152305",
+        "https://biztoc.com/x/3b8f06aacffcba41",
+        "https://biztoc.com/x/306a4dd039a61c9b"
+      ]
+    },
+    {
+      "title": "Google",
+      "summary": "Grouped stories where \"google\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/1408fffe071c9871"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364093",
+        "https://www.thehindubusinessline.com/economy/agri-business/ai-machine-learning-opening-new-avenues-in-fisheries-research-us-scientist/article71772945.ece",
+        "https://www.israelnationalnews.com/flashes/699332"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Generative AI for structured epidemiological information extraction: Comparing in-context learning and fine-tuning approaches. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
