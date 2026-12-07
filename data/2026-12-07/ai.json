@@ -1,0 +1,151 @@
+{
+  "theme": "ai",
+  "date": "2026-12-07",
+  "last_updated_utc": "2026-12-07T18:15:21.109Z",
+  "news": [
+    {
+      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws",
+      "description": "OpenAI and Anthropic are speeding up plans to upgrade their internal systems to post-quantum encryption by the first half of 2027 after their unreleased artificial intelligence models uncovered previously unknown mathematical weaknesses in current internet se…",
+      "url": "https://biztoc.com/x/2f4484fc15c13ac3",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-06T16:06:27Z"
+    },
+    {
+      "title": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
+      "description": "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flawsFox Business Joint statement from OpenAI and Anthropic on recent advances in cryptographyOpenAI Google, Mozilla move to ditch widely used cryptographic standard aft…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=186983103",
+      "source": "Slashdot.org",
+      "publishedAt": "2026-12-06T15:52:31Z"
+    },
+    {
+      "title": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
+      "description": "Key Takeaways\n- Microsoft CEO Satya Nadella says GitHub's Copilot Fusion now leads Artificial Analysis's Coding Agent Index at $4.13 per task, against $12.61 for Claude Opus 5.5 in Anthropic's Claude Code.\n- Copilot Fusion routes work between Anthropic's and …",
+      "url": "https://biztoc.com/x/eda16174bc5a0ffc",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-06T18:08:52Z"
+    },
+    {
+      "title": "King Charles Releases his “Dumfries House Principles” for Artificial Intelligence",
+      "description": "\"... 3. AI must serve human beings and the environment ...\", \"... 8. The benefits of AI and its burdens should be shared fairly ...\"\nThe post King Charles Releases his “Dumfries House Principles” for Artificial Intelligence appeared first on Watts Up With Tha…",
+      "url": "https://wattsupwiththat.com/2026/12/06/king-charles-releases-his-dumfries-house-principles-for-artificial-intelligence",
+      "source": "Wattsupwiththat.com",
+      "publishedAt": "2026-12-06T18:00:00Z"
+    },
+    {
+      "title": "SpaceX's president says data center welders can now make more than entry-level engineers",
+      "description": "As AI companies race to construct data centers, SpaceX president Gwynne Shotwell says they are willing to pay blue-collar workers good money.",
+      "url": "https://www.businessinsider.com/spacex-data-center-blue-collar-workers-salaries-jobs-careers-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-06T17:24:52Z"
+    },
+    {
+      "title": "Cryptography Fears Mount, but OpenAI and Anthropic See No Immediate Threat",
+      "description": "OpenAI and Anthropic (NASDAQ: $ANT) said Saturday that their researchers separately found weaknesses in some of the cryptography that protects the internet, but that the findings \"aren't an immediate threat to the public.\"\nThe joint statement is the first dir…",
+      "url": "https://biztoc.com/x/6df53a5155376c25",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-06T17:23:42Z"
+    },
+    {
+      "title": "'Crazy in love with Alice?': Jensen Huang s*x secrets spill on Senate floor; NVIDIA chips under fire",
+      "description": "Nvidia CEO Jensen Huang faces continued scrutiny on Capitol Hill as lawmakers examine the company's business operations, chip exports to China and the national security implications of its growing role in the global AI industry.",
+      "url": "https://economictimes.indiatimes.com/news/international/world-news/crazy-in-love-with-alice-jensen-huang-sx-secrets-spill-on-senate-floor-nvidia-chips-under-fire/videoshow/136504168.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-06T15:57:13Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws",
+      "OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws - Fox Business",
+      "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code",
+      "King Charles Releases his “Dumfries House Principles” for Artificial Intelligence",
+      "SpaceX's president says data center welders can now make more than entry-level engineers"
+    ],
+    "insights": [
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/2f4484fc15c13ac3",
+        "https://slashdot.org/firehose.pl?op=view&id=186983103",
+        "https://biztoc.com/x/eda16174bc5a0ffc"
+      ]
+    },
+    {
+      "title": "Security",
+      "summary": "Grouped stories where \"security\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://economictimes.indiatimes.com/news/international/world-news/crazy-in-love-with-alice-jensen-huang-sx-secrets-spill-on-senate-floor-nvidia-chips-under-fire/videoshow/136504168.cms"
+      ]
+    },
+    {
+      "title": "First",
+      "summary": "Grouped stories where \"first\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://wattsupwiththat.com/2026/12/06/king-charles-releases-his-dumfries-house-principles-for-artificial-intelligence"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic accelerate encryption overhaul to 2027 after AI models uncover security flaws. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
