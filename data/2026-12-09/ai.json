@@ -1,0 +1,303 @@
+{
+  "theme": "ai",
+  "date": "2026-12-09",
+  "last_updated_utc": "2026-12-09T19:53:27.462Z",
+  "news": [
+    {
+      "title": "Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins",
+      "description": "AI models each build the same kinds of game, alone and from the same brief, ranked by how long people keep playing them",
+      "url": "https://arcay.ai/",
+      "source": "Arcay.ai",
+      "publishedAt": "2026-12-08T18:53:50Z"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia’s powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds o…",
+      "url": "https://biztoc.com/x/0c245c13edd473b7",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:52:12Z"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "description": "As anxieties swirl about the potential weaponization of AI, Anthropic has made the decision to prohibit users from deploying Claude to research vulnerabilities in widely used encryption standards.\nThe company said Tuesday that the new guardrails are in effect…",
+      "url": "https://biztoc.com/x/9b871659bd57b3e3",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:51:59Z"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "description": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by the Associated Press and The New York Times. The updated indictment, unsealed on Tuesday, builds o…",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge",
+      "publishedAt": "2026-12-08T19:40:46Z"
+    },
+    {
+      "title": "DOJ Charges Exec Tied To Megaspeed With Smuggling Nvidia Chips",
+      "description": "The U.S. Justice Department has indicted Chinese electronics executive Shuwei \"Sam\" Shao, alleging that he worked on behalf of Singapore-based Megaspeed to illegally divert servers containing advanced Nvidia AI chips to China as part of a $2.5 billion smuggli…",
+      "url": "https://yro.slashdot.org/story/26/12/08/1925259/doj-charges-exec-tied-to-megaspeed-with-smuggling-nvidia-chips",
+      "source": "Slashdot.org",
+      "publishedAt": "2026-12-08T19:30:00Z"
+    },
+    {
+      "title": "‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD",
+      "description": "‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD\nJim Cramer is urging investors to swap one AI chip leader for another, and the call lands as shareholders of one …",
+      "url": "https://biztoc.com/x/9cf383677f5a01e4",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:26:08Z"
+    },
+    {
+      "title": "The question Nvidia was built not to ask",
+      "description": "In May 2025, Nvidia’s chief executive, Jensen Huang, brushed aside reports that the company’s most advanced chips were reaching China. “There’s no evidence of any AI chip diversion,” he said. A Grace Blackwell system, he pointed out, “is nearly two tonnes,” n…",
+      "url": "https://biztoc.com/x/9adb586758abebe6",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:21:38Z"
+    },
+    {
+      "title": "Anthropic bars Claude use for new methods to break encryption",
+      "description": "Anthropic ANT-Q said on Tuesday it is barring the use of its Claude AI models to develop new or improved methods for breaking widely used cryptography, and has expanded cyber safeguards to enforce the ban.",
+      "url": "https://biztoc.com/x/1d91fbb69cf136a8",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:06:31Z"
+    },
+    {
+      "title": "Anthropic bans using Claude to break encryption",
+      "description": "The change comes amid concerns that AI's growing mathematical skills could threaten widely used encryption.",
+      "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban",
+      "source": "CBS News",
+      "publishedAt": "2026-12-08T18:45:51Z"
+    },
+    {
+      "title": "US Charges Megaspeed Exec Tied to Alice Huang in Nvidia Chip Smuggling Case",
+      "description": "The indictment connects Megaspeed to the alleged chip smuggling case from March involving a co-founder at server provider Supermicro.\nFor the first time, the US has filed charges tied to Megaspeed, the Singaporean data center provider accused of smuggling Nvi…",
+      "url": "https://uk.pcmag.com/ai/168959/us-charges-megaspeed-exec-tied-to-alice-huang-in-nvidia-chip-smuggling-case",
+      "source": "PCMag.com",
+      "publishedAt": "2026-12-08T19:47:55Z"
+    },
+    {
+      "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+      "description": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
+      "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-08T19:46:03Z"
+    },
+    {
+      "title": "Carlyle’s Credit Chief Says AI Tools Could Make It Easier For Big Tech To Escape Data Center Deals",
+      "description": "Credit chief Mark Jenkins warned that tech companies could seek to exit long-term data center contracts if AI revenues fall short.",
+      "url": "https://biztoc.com/x/fd7570678239a380",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:38:00Z"
+    },
+    {
+      "title": "Anthropic 禁 Claude 開發破解加密新方法　三大模型已加防護",
+      "description": "<!-- wp:paragraph {\"canvasClassName\":\"cnvs-block-core-paragraph-1796758583810\"} -->\nAnthropic 於 12 月 8 日表示，禁止用戶利用旗下 Claude 模型，開發破解廣泛使用的加密技術的新方法或改良方法，並擴大網絡安全防護措施，以執行這項禁令。隨著人工智能模型的高階數學能力愈來愈強，安全研究人員擔心，這些能力最終可能有助破解保護銀行、訊息及政府通訊的加密技術。新政策針對的是開發破解方法的用途，為模型在密碼學領域的應用訂出…",
+      "url": "https://www.newmobilelife.com/2026/12/09/anthropic-claude-encryption-policy",
+      "source": "Newmobilelife.com",
+      "publishedAt": "2026-12-08T19:36:53Z"
+    },
+    {
+      "title": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profiles",
+      "description": "Dooly is an efficient profiling and simulation framework for LLM inference, featuring redundancy-aware profiling (DoolyProf), a community-driven latency database (DoolyDB), and profile-driven perfo...",
+      "url": "https://github.com/dooly-project/dooly",
+      "source": "Github.com",
+      "publishedAt": "2026-12-08T19:24:17Z"
+    },
+    {
+      "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+      "description": "Anthropic has banned the use of its Claude models to develop new or improved methods to break widely used cryptography.",
+      "url": "https://biztoc.com/x/44c9ce958f8f0149",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:22:12Z"
+    },
+    {
+      "title": "NVIDIA’s Game Ready GPU Driver Version 621.47 Seemingly Causing Massive Performance Drops In CPU-Limited 1% Lows, Testing Reveals An 18% Difference In 16 Games",
+      "description": "The latest NVIDIA GeForce Game Ready GPU driver version 621.47 that rolled out on December 1 has been reported by multiple users to have apparently fixed the excessive SSD write issue for some, but the update has introduced another problem: drops in 1% lows w…",
+      "url": "https://wccftech.com/nvidia-game-ready-driver-621-47-causes-18-percent-performance-drop-cpu-limited-scenes",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-08T19:21:45Z"
+    },
+    {
+      "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
+      "description": "Nvidia stock fell after the U.S. charged three people with conspiring to divert Nvidia AI processors to China in violation of U.S. export control laws.\nThe post China Chip-Smuggling Indictments Weigh On Nvidia Stock appeared first on Investor's Business Daily.",
+      "url": "https://biztoc.com/x/20f70d63e2586ca2",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:06:34Z"
+    },
+    {
+      "title": "Anthropic Locks Claude Out Of Codebreaking Days After Saying It Was No Threat",
+      "description": "Anthropic Locks Claude Out Of Codebreaking Days After Saying It Was No Threat\n \nEight days after rumors that Claude had cracked the math protecting bank transfers and bitcoin wallets helped drag bitcoin to $58,000, Anthropic has put a lock on exactly that. St…",
+      "url": "https://biztoc.com/x/cc667efc193a445d",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T19:06:29Z"
+    },
+    {
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+      "description": "Using Claude to find a new dwarf planet candidate in public telescope data  Anthropic",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC1HlnXCKaJjLXeHAObeD5VJBj0O2qH03QuN2UQZVPb5l0WxOa0FmjDQ3LpRjbBgTAoYzO_9Yura7kTlwBIwdN08onl5OKa",
+      "source": "Google News",
+      "publishedAt": "2026-12-08T19:04:10Z"
+    },
+    {
+      "title": "Astronomer discovers new dwarf planet with Anthropic’s Claude",
+      "description": "Called TESS TNO-2, the world had already been claimed by another team—but a single, simple Claude prompt allowed its independent discovery",
+      "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude",
+      "source": "Scientific American",
+      "publishedAt": "2026-12-08T19:00:00Z"
+    },
+    {
+      "title": "Anthropic Bans Claude Attack Development Against Widely Used Cryptography",
+      "description": "Anthropic's Claude cryptography rule bans work on attacks against widely used systems while allowing published research and cryptographic implementation.\nThe post Anthropic Bans Claude Attack Development Against Widely Used Cryptography appeared first on Bitc…",
+      "url": "https://bitcoinfoundation.org/news/companies/anthropic-bans-claude-attack-development-against-widely-used-cryptography",
+      "source": "Bitcoinfoundation.org",
+      "publishedAt": "2026-12-08T18:58:25Z"
+    },
+    {
+      "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation",
+      "description": "Gemini Notebook on Android has been redesigned with Neural Expressive to match the Gemini app, while Nano Banana 3 today brings a comics generator.\n\n\n\n more…",
+      "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign",
+      "source": "9to5google.com",
+      "publishedAt": "2026-12-08T18:55:49Z"
+    },
+    {
+      "title": "OpenAI, Anthropic Found Weaknesses in Common Encryption Standard, Reports Say",
+      "description": "",
+      "url": "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say",
+      "source": "The Information",
+      "publishedAt": "2026-12-08T18:55:03Z"
+    },
+    {
+      "title": "Anthropic bans using Claude to break encryption",
+      "description": "Anthropic on Tuesday said it is prohibiting Claude from being used to develop more sophisticated methods for breaking encryption. That includes using the model to solve the mathematical problems on which widely used cryptography depends.\nThe new policy is eff…",
+      "url": "https://biztoc.com/x/59e2c913c31387fc",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T18:51:41Z"
+    },
+    {
+      "title": "Anthropic bans Claude use for breaking cryptography",
+      "description": "Anthropic PBC announced on Tuesday that it will prohibit Claude from developing methods to break cryptography or to solve the mathematical problems its security relies on. The company shared that the ...",
+      "url": "https://biztoc.com/x/94bd0ce6dc349784",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T18:51:40Z"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report",
+      "description": "Huang began transferring Nvidia shares into six LLCs in March 2025, when his personal wealth had surged beyond $100 billion amid the artificial intelligence boom,&nbsp;according to the report",
+      "url": "https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-08T18:50:11Z"
+    },
+    {
+      "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
+      "description": "Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ship under Apache 2.0 on the Gemma 4 E4B architecture. Goog…",
+      "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind",
+      "source": "InfoQ.com",
+      "publishedAt": "2026-12-08T18:47:00Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins",
+      "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "DOJ Charges Exec Tied To Megaspeed With Smuggling Nvidia Chips",
+      "‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Claude",
+      "summary": "Grouped stories where \"claude\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://arcay.ai/",
+        "https://biztoc.com/x/9b871659bd57b3e3",
+        "https://biztoc.com/x/1d91fbb69cf136a8"
+      ]
+    },
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say"
+      ]
+    },
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/0c245c13edd473b7",
+        "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "https://yro.slashdot.org/story/26/12/08/1925259/doj-charges-exec-tied-to-megaspeed-with-smuggling-nvidia-chips"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+        "https://biztoc.com/x/fd7570678239a380",
+        "https://github.com/dooly-project/dooly"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins. Main topic cluster: Claude. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins. Main topic cluster: Claude. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins. Main topic cluster: Claude. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins. Main topic cluster: Claude. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Show HN: I let Claude, GPT and Gemini build 36 games – playtime decides who wins. Main topic cluster: Claude. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
