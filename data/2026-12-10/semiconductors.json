@@ -1,0 +1,343 @@
+{
+  "theme": "semiconductors",
+  "date": "2026-12-10",
+  "last_updated_utc": "2026-12-10T21:53:39.930Z",
+  "news": [
+    {
+      "title": "Marco Rubio says he’s ready to testify before Congress as Nvidia probes intensify",
+      "description": "Lawmakers are intensifying congressional probes into Nvidia and CEO Jensen Huang over the alleged smuggling of advanced chips to China and Huang's affair with Alice Huang (no relation), a former executive at Megaspeed suspected of spying for Beijing.",
+      "url": "https://nypost.com/2026/12/09/us-news/rubio-willing-to-testify-on-nvidia-as-congress-digs-into-jensen-huangs-china-ties",
+      "source": "New York Post",
+      "publishedAt": "2026-12-09T21:52:30Z"
+    },
+    {
+      "title": "Chip Designer Cerebras Teases AWS Partnership Expansion",
+      "description": "",
+      "url": "https://www.theinformation.com/briefings/chip-designer-cerebras-teases-aws-partnership-expansion",
+      "source": "The Information",
+      "publishedAt": "2026-12-09T21:52:06Z"
+    },
+    {
+      "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+      "description": "The semiconductor and software company logged a profit of $15.72 billion in the quarter ended Nov. 1. That compares with a profit of $8.52 billion a year earlier.",
+      "url": "https://biztoc.com/x/9562a5ab6c09185c",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-09T21:51:51Z"
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang's salary to $1 | TechCrunch",
+      "description": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-09T21:48:56Z"
+    },
+    {
+      "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+      "description": "Nvidia on Wednesday filed its highly-anticipated Form 10-Q report with the Securities and Exchange Commission, after saying last week that it would be delayed.\nThe Nvidia finance team was working overnight to meet the filing deadline, according to a person fa…",
+      "url": "https://biztoc.com/x/0531d0d2a030fc96",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-09T21:48:40Z"
+    },
+    {
+      "title": "Nvidia files delayed 10-Q after Jensen Huang return",
+      "description": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-09T21:44:54Z"
+    },
+    {
+      "title": "Nvidia Files Latest Quarterly Report Before Final SEC Deadline - Bloomberg",
+      "description": "<ol><li>Nvidia Files Latest Quarterly Report Before Final SEC Deadline  Bloomberg\r\n</li><li>Nvidia files delayed 10-Q report after missing last week’s deadline  CNBC\r\n</li><li>Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang  WSJ\r\n</li><li>Nv…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnVYaGMyazlZMWFqZHVoMFVCRWRSNlhRQTNGT2cxeXp2c2w5SWV3bk05bDA4Z2l3cmk0U2lzNnU3TGl3VzJrNTRlSFBLZmo1OEY1U1pkcjVTaG04eTBCb0dVOVRsN3gyTWFFNjFhRGhtVTNFcHc4NzJRODFBUlk4SmVCNHA1aVQ1RHNhNk5nSDNtRm0zSU1PVkF3THF3akRmdnA3aE5rSkZZLUYyZ0NFNHZDTQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBOHipL2imVuEXVliQiG9XPhqo1hCR6rMk-77VXqY0ohEMjLxx7bj80JEE5-hxHoV-yONR6ZZQ9QFylJuXMdPOySDqJV0aE",
+      "source": "Google News",
+      "publishedAt": "2026-12-09T21:44:32Z"
+    },
+    {
+      "title": "Nvidia files delayed 10-Q report after missing last week’s deadline - CNBC",
+      "description": "<ol><li>Nvidia files delayed 10-Q report after missing last week’s deadline  CNBC\r\n</li><li>Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang  WSJ\r\n</li><li>Nvidia's legal headache may only be beginning: Expert  Yahoo Finance\r\n</li><li>4 takea…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jCKMRg697iFwGyxdnqc7KWx8KcPCNfSfsm4zK1fobCXSMD9BtiFnoMGfXqv8EQuhx1UNQAfNcYNn2akGlGX8WDHcTi6m3z0",
+      "source": "Google News",
+      "publishedAt": "2026-12-09T21:42:59Z"
+    },
+    {
+      "title": "The Case for Chip Controls",
+      "description": "The AI expert who designed export restrictions for China explains why Nvidia’s Jensen Huang is wrong in opposing protectionism.",
+      "url": "https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan",
+      "source": "Foreign Policy",
+      "publishedAt": "2026-12-09T21:38:26Z"
+    },
+    {
+      "title": "AI chip export controls added to defense bill with days before possible shutdown",
+      "description": "The annual defense authorization bill Congress is attempting to advance would include new export controls for advanced chips, the latest sign that lawmakers are diverging from the Trump administration's light-touch approach to artificial intelligence regulati…",
+      "url": "https://biztoc.com/x/7808fb98db97b167",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-09T21:33:13Z"
+    },
+    {
+      "title": "Nvidia says most data posted by hacking group came from third-party supplier",
+      "description": "Dec 9 : Nvidia said on Wednesday that most of the information posted by a cyber extortion group in recent weeks originated from a third-party supplier's network, adding that it had no indication the hackers possessed customer or employee data.• The comments c…",
+      "url": "https://www.channelnewsasia.com/business/nvidia-says-most-data-posted-hacking-group-came-third-party-supplier-6660106",
+      "source": "CNA",
+      "publishedAt": "2026-12-09T21:30:41Z"
+    },
+    {
+      "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
+      "description": "Nvidia also delayed the filing of its December quarterly financial report because of 'material weaknesses in its internal control over financial reporting.'",
+      "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-09T21:30:00Z"
+    },
+    {
+      "title": "AirPods Pro 4 rumored to pack H3 chip and infrared cameras for Visual Intelligence",
+      "description": "Apple is preparing a major hardware leap for its flagship wireless earbuds in 2027, with reports indicating that AirPods Pro 4 will introduce…\nThe post AirPods Pro 4 rumored to pack H3 chip and infrared cameras for Visual Intelligence appeared first on MacDai…",
+      "url": "https://macdailynews.com/2026/12/09/airpods-pro-4-rumored-to-pack-h3-chip-and-infrared-cameras-for-visual-intelligence",
+      "source": "Macdailynews.com",
+      "publishedAt": "2026-12-09T21:25:52Z"
+    },
+    {
+      "title": "Where is Marco Rubio amid Nvidia SCANDAL?",
+      "description": "How is Marco Rubio avoiding the fallout of the Nvidia scandal? MS NOW Political Reporter Julia Jester, MS NOW Political Analyst ...",
+      "url": "https://biztoc.com/x/93a2a7e2c6f15824",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-09T21:24:34Z"
+    },
+    {
+      "title": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
+      "description": "Key Takeaways\n- Josh Brown said Nvidia has lost \"over two trillion dollars\" in market value, and the stock now trades at 9.0x forward earnings against a five-year average of 35x.\n- Analysts still expect Nvidia's earnings to rise sharply, and the company says …",
+      "url": "https://biztoc.com/x/e51a800240e5d44d",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-09T21:22:57Z"
+    },
+    {
+      "title": "Broadcom-Aktie an der NASDAQ gefragt: Deutlicher Gewinn- und Umsatzssprung überzeugt Anleger - Finanzen.net",
+      "description": "<ol><li>Broadcom-Aktie an der NASDAQ gefragt: Deutlicher Gewinn- und Umsatzssprung überzeugt Anleger  Finanzen.net\r\n</li><li>37 % unter Hoch vor den Q4-Zahlen: Wagt Broadcom heute Abend das Comeback?  stock3\r\n</li><li>Broadcom-Aktie im Abwärtssog der Nvidia-A…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaUN2T0ZGQXp2clRkN3FNVDJSQnd6VkhDY2RPQ295cjVPYmszdndzNzgxbnBibGxCNHVNMk1ULWdXT2RRM1czOV9BWnlwS1hUdTcyTVRQVkx0bUwwV0ZfYU9fd2dPZnp2LUluTk1lNTFlUXZYWnlHQllQLVg0MzB6Y3NCQVJBbXpHaFBlakZlQzdVQWp1Vmw1RHZ1RkROZ0ZCX3N1czNMTFVRcEpNMXRUR0owV2JnNHhoV25YNzg0YjhubHdkSUhpRzlEZWxZQUR5eExGZXdtNGVEOHhPcTBPZHBB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDpuT8WJ8EJS90WZ86xm0bZM5DWgXET5ftzwv8-ay3RPlt42Xeu6YSDTt04XnqdkP4Ah1vYMv8OC4FezWF_0j1_oupEIXjl",
+      "source": "Google News",
+      "publishedAt": "2026-12-09T21:22:00Z"
+    },
+    {
+      "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+      "description": "Dec 9 : Broadcom on Wednesday forecast first-quarter revenue above Wall Street estimate, a sign of custom chip demand from Alphabet's Google and other cloud firms holding up.Shares of the company rose about 1 per cent in extended trading. Broadcom designs cus…",
+      "url": "https://www.channelnewsasia.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-6660076",
+      "source": "CNA",
+      "publishedAt": "2026-12-09T21:20:31Z"
+    },
+    {
+      "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+      "description": "Dec 9 : Broadcom raised its fiscal 2027 AI semiconductor revenue forecast on Wednesday to $125 billion from $115 billion, as demand for custom chips from major technology companies continued to outstrip its ability to supply them. Shares of the company, which…",
+      "url": "https://www.channelnewsasia.com/business/broadcom-raises-fiscal-2027-ai-revenue-forecast-strong-chip-demand-6660076",
+      "source": "CNA",
+      "publishedAt": "2026-12-09T21:20:31Z"
+    },
+    {
+      "title": "Overwhelmed By All This Nvidia Corruption News? Wonkette Is Here To Help!",
+      "description": "To start with, it’s pronounced ‘en-vidia’ and it’s spelled ‘impeach the fucker already.’",
+      "url": "https://www.wonkette.com/p/overwhelmed-by-all-this-nvidia-corruption",
+      "source": "Wonkette.com",
+      "publishedAt": "2026-12-09T21:20:30Z"
+    },
+    {
+      "title": "技鋼算力中心內部機櫃曝光 (圖)",
+      "description": "技嘉旗下技鋼科技10日啟用位於新北市土城的GAIFA算力中心並啟動技算力服務營運，現場展示的貨櫃型算力中心配置2櫃輝達（NVIDIA）GB300與1櫃B300伺服器系統。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_172a03ab-b200-4c82-a05f-026859846f48",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-09T21:14:03Z"
+    },
+    {
+      "title": "Nvidia faces a new filing deadline after requesting time to address scandal's fallout",
+      "description": "Nvidia faces a Wednesday deadline to file a quarterly report with securities regulators after seeking an extension last week, citing a need to review disclosures in light of an extramarital affair of CEO Jensen Huang and congressional hearings into a s...",
+      "url": "https://abcnews.com/US/wireStory/nvidia-faces-new-filing-deadline-after-requesting-time-138797250",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-09T21:12:49Z"
+    },
+    {
+      "title": "Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to China",
+      "description": "Megaspeed distances itself from Chinese CEO accused in scheme to divert Nvidia chips to Chinabeaumontenterprise.com",
+      "url": "https://www.beaumontenterprise.com/business/article/megaspeed-distances-itself-from-chinese-ceo-22572694.php",
+      "source": "Beaumont Enterprise",
+      "publishedAt": "2026-12-09T21:04:49Z"
+    },
+    {
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "description": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia — and so, likely, did President Donald Trump’s portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang’s …",
+      "url": "https://biztoc.com/x/5d7609a87b39e8c8",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-09T21:03:10Z"
+    },
+    {
+      "title": "Lenovo Legion 5a Ryzen 7 250 15.3\" Laptop w/ RTX 5050 for $1,620 + free shipping",
+      "description": "Lenovo offers the Lenovo Legion 5a Ryzen 7 250 15.3\" Gaming Laptop for $1,619.90.  That's a $447 savings.  Shipping is free. Buy Now at Lenovo\r\n Features\r\n <ul> <li>AMD Ryzen 7 250 processor</li> <li>15.3\" 2560 x 1600 OLED display</li> <li>NVIDIA GeForce RTX …",
+      "url": "https://www.dealnews.com/products/Lenovo/Lenovo-Legion-5-a-Ryzen-7-250-15-3-Laptop-w-RTX-5050/570194.html",
+      "source": "Dealnews.com",
+      "publishedAt": "2026-12-09T21:00:21Z"
+    },
+    {
+      "title": "台積電擬「砸7469億」在德州設廠！900人擠爆說明會抗議：恐釀汙染、資源負擔",
+      "description": "晶圓代工龍頭台積電（TSMC）近年來擴大對美投資，更傳出要在德州布拉索斯郡（Brazos County）投資額達226億美元（約新台幣7469億元）興建半導體工廠，日前地方政府舉行說明會，當地居民憂心這個計畫會造成汙染，還有用水、用電的需求。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_18a917bc-42dc-427d-bf65-9ee1f0be832d",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-09T20:58:00Z"
+    },
+    {
+      "title": "'A Slap in the Face to Voters': Congress Trying to Sneak ICE Surveillance Expansion Into Defense Bill",
+      "description": "Despite voters’ rebuke of US Immigration and Customs Enforcement’s abuses during the last election, members of Congress are using a must-pass defense policy bill to sneak through provisions that would expand the agency’s surveillance power.Buried deep within …",
+      "url": "https://www.commondreams.org/news/congress-ice-surveillance-ndaa",
+      "source": "Common Dreams",
+      "publishedAt": "2026-12-09T20:56:32Z"
+    },
+    {
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "description": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's …",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "source": "The Verge",
+      "publishedAt": "2026-12-09T20:54:12Z"
+    },
+    {
+      "title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
+      "description": "By Bram Berkowitz –\nKey Points\n- Cramer, who has long been a Nvidia bull, said he thinks Huang should have been much more apologetic.\n- Cramer's charitable trust recently sold Nvidia stock.\n- Cramer's sentiment could reflect how many investors are feeling.\nJe…",
+      "url": "https://biztoc.com/x/7e9095919b59655c",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-09T20:51:01Z"
+    },
+    {
+      "title": "US stocks and yields fall; Fed hikes, signals more rate increases - TradingView",
+      "description": "<ol><li>US stocks and yields fall; Fed hikes, signals more rate increases  TradingView\r\n</li><li>Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates  CNBC\r\n</li><li>Stock market today: Dow slips, S&P…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizgFBVV95cUxOc1lyMHZ5SFFpbVZCS3djR1pDWjZNVW9MMmdrdGpiSnlVcE1kQ0xnQXdxUkl4ZzNSN0FpU24yb0gzWWN2UUpxYWxGSHpLNGZnOTZfQmJMOVZuSlA2ejlReWtVTHQtQkhqdFFva3hHQUZYNUdWaUdtc1pwQ3hjS28xSGV5M05BQXQ0NGRIVzJTYXh3S3pjdWZncGxEdnZ4Tk54UUdzbGE3MFNES3RvaEVsa0ZNa2F6WWRXc0k1Sk1JcFFPZWxJNDFpZ3cyRFlldw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCnlRqV4tM8V6zVWGh6ERsr1qjUY2ZO9joqpLhPUW8EPOujRenrNtJHIqvYHV-uK-skX-xodO7nTMElQc3d-VpQJsCfZpOp",
+      "source": "Google News",
+      "publishedAt": "2026-12-09T20:32:43Z"
+    },
+    {
+      "title": "卡輝達銷陸！美國會加速立法 最快本周眾院表決 - UDN",
+      "description": "<ol><li>卡輝達銷陸！美國會加速立法 最快本周眾院表決  UDN\r\n</li><li>鎖喉中國！美AI三法通關在望 DUV機台保修也遭管制  自由財經\r\n</li><li>盧比歐呼籲徹查 AI 晶片被轉運至中國的問題 強調執行出口管制 | 國際焦點 | 國際  經濟日報\r\n</li><li>卡中國也傷盟友？美擬加碼出口管制 ASML最壞恐傷16%營收  Yahoo股市\r\n</li><li>荷蘭科技業反擊美國Match法案 籲歐盟與中國維持對話  DIGITIMES\r\n</li></ol>",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kVjBzRU41S1RwSGhJVEhQdzZ1TXFqclJ2R3c5RlJHMFFmRHFkN3p1amRPV09nMEdHd05aMGN3VUVRckN6VEF0bG5VVXJGeUdaNGZJ0gFYQVVfeXFMTVFZYjdSSTZxS1REMkVqd0FIMG9DMFVTZDk0V215dVQ3aV9iVTRZVHE0THB6U0tELVhRWHg0dThYSVR6X0RjTHF0SGFxX0EwWDExUlJkQUZJYg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jACIEHmN-GKPlmiwRA3x4Ah7sZznznGumhCTZj52Kr6K0_ilAnrWWQc8waopd7o-a5Ms6MtYhtP2P9CRtgCyiIbWHDvOC1D",
+      "source": "Google News",
+      "publishedAt": "2026-12-09T20:23:14Z"
+    },
+    {
+      "title": "Apple AirPods Max Wireless Over-Ear Headphones For $350 Shipped From Amazon",
+      "description": "Apple AirPods Max Wireless Over-Ear Headphones For $350 Shipped From Amazon This was selling for $419.95 and is now the lowest price ever from Amazon. ULTIMATE OVER-EAR LISTENING EXPERIENCE; Apple-designed dynamic driver provides high-fidelity audio. Computat…",
+      "url": "https://www.dansdeals.com/shopping-deals/amazon/apple-airpods-max-wireless-over-ear-headphones-for-350-shipped-from-amazon",
+      "source": "Dansdeals.com",
+      "publishedAt": "2026-12-09T20:15:27Z"
+    },
+    {
+      "title": "盧比歐：願赴國會作證　談輝達晶片銷中",
+      "description": "（中央社華盛頓9日綜合外電報導）美國國務卿盧比歐（Marco Rubio）今天表示，他願意前往國會，就輝達（Nvidia）及美國對中國出售先進晶片一事作證。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_96abf414-c36c-4f33-9791-a5c8166b63f0",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-09T20:04:48Z"
+    },
+    {
+      "title": "'They belong to Commerce': Stammering Rubio points finger at Lutnick for Nvidia mess",
+      "description": "Secretary of State Marco Rubio stammered through a question about Nvidia's reinstated CEO before pointing a finger at Commerce Secretary Howard Lutnick's department.Rubio, who also serves as President Donald Trump's national security adviser, took questions W…",
+      "url": "https://www.rawstory.com/marco-rubio-howard-lutnick-nvidia",
+      "source": "Raw Story",
+      "publishedAt": "2026-12-09T20:01:40Z"
+    },
+    {
+      "title": "Select Accounts: 10-Pk 1-Oz Doritos Nacho Cheese Tortilla Chips $2.80 w/ S&S",
+      "description": "Amazon has for *Select Accounts*: has *10-Pack 1-Oz Doritos Nacho Cheese Tortilla Chips* for $4.29 - 30% when you 'clip' the coupon on product page - 5% when you check out via Subscribe & Save =...",
+      "url": "https://slickdeals.net/f/20503110-10-pack-1-oz-doritos-nacho-cheese-tortilla-chips-2-72-w-s-s-free-shipping-w-prime-or-on-35",
+      "source": "Slickdeals.net",
+      "publishedAt": "2026-12-09T19:54:58Z"
+    },
+    {
+      "title": "'I just got in trouble': Marco Rubio catches himself breaking Trump rule during briefing",
+      "description": "Secretary of State Marco Rubio laughed off a verbal stumble during his year-end briefing Wednesday.During the press conference at the State Department in Washington, D.C., a reporter asked Rubio whether the United States had planned any AI negotiations with C…",
+      "url": "https://www.rawstory.com/marco-rubio-2678675388",
+      "source": "Raw Story",
+      "publishedAt": "2026-12-09T19:51:58Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Marco Rubio says he’s ready to testify before Congress as Nvidia probes intensify",
+      "Chip Designer Cerebras Teases AWS Partnership Expansion",
+      "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+      "Nvidia has reduced CEO Jensen Huang's salary to $1 | TechCrunch",
+      "Nvidia files delayed 10-Q report after missing last week’s deadline"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://nypost.com/2026/12/09/us-news/rubio-willing-to-testify-on-nvidia-as-congress-digs-into-jensen-huangs-china-ties",
+        "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+        "https://biztoc.com/x/0531d0d2a030fc96"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.theinformation.com/briefings/chip-designer-cerebras-teases-aws-partnership-expansion",
+        "https://biztoc.com/x/9562a5ab6c09185c",
+        "https://biztoc.com/x/7808fb98db97b167"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "TSM",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Marco Rubio says he’s ready to testify before Congress as Nvidia probes intensify. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMD",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Marco Rubio says he’s ready to testify before Congress as Nvidia probes intensify. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "ASML",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Marco Rubio says he’s ready to testify before Congress as Nvidia probes intensify. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "INTC",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Marco Rubio says he’s ready to testify before Congress as Nvidia probes intensify. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "QCOM",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Marco Rubio says he’s ready to testify before Congress as Nvidia probes intensify. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
