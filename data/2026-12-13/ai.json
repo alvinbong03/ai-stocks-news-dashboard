@@ -1,0 +1,160 @@
+{
+  "theme": "ai",
+  "date": "2026-12-13",
+  "last_updated_utc": "2026-12-13T20:48:33.801Z",
+  "news": [
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "description": "This past week, two former safety employees — one from Anthropic and one from OpenAI — announced plans to take their fight for AI safety outside the labs and into the legislative arena.\nThey’re part of a growing cohort of AI insiders who’ve come to believe th…",
+      "url": "https://biztoc.com/x/6b4e49108f3bb458",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-12T18:06:11Z"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | TechCrunch",
+      "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-12T18:02:02Z"
+    },
+    {
+      "title": "Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears",
+      "description": "Anthropic stock is in focus as OpenAI launches GPT-6.3 Astra ahead of the upcoming Nasdaq 100 Index inclusion later this month",
+      "url": "https://biztoc.com/x/0c1ca8f19f2362d7",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-12T18:36:59Z"
+    },
+    {
+      "title": "12/21躋身納指100　Anthropic有望迎來大筆買盤",
+      "description": "AI公司Anthropic於11月19日正式掛牌交易，上市僅一個月，將在12月21日開盤前納入納斯達克100指數，有望推升其股價。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a1ec3265-c28a-4e8c-b50b-3921715285aa",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-12T18:56:46Z"
+    },
+    {
+      "title": "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)",
+      "description": "First-principles GPU VRAM, KV-cache compression (GQA/MLA/DeltaNet), GGUF Q4_K_M/FP8/MXFP4 sizing, Hugging Face config.json import, and decode Roofline tok/s calculator.",
+      "url": "https://www.educatum.com/tools/llm-vram-calculator",
+      "source": "Educatum.com",
+      "publishedAt": "2026-12-12T18:31:59Z"
+    },
+    {
+      "title": "‘Um, Actually, Artificial Intelligence Is 4,000 years old. It Was Invented in Mesopotamia in the Bronze Age; it’s called “Writing”’: 20 Philosophy Memes to Give Something You Don't Have to Someone Who Doesn't Want It",
+      "description": "Hear me out: Humans have never been particularly good at being independent from their own inventions\r\nAI is not the first technology to delegate human agency; in fact, almost every technology humans develop has that use. Humans delegate memory, calculation, j…",
+      "url": "https://cheezburger.com/47633157/um-actually-artificial-intelligence-is-4000-years-old-it-was-invented-in-mesopotamia-in-the-bronze",
+      "source": "Cheezburger.com",
+      "publishedAt": "2026-12-12T18:15:00Z"
+    },
+    {
+      "title": "Anthropic warns that AI research automation risks are becoming harder to assess",
+      "description": "Anthropic raises its AI research automation risk rating, warning that faster advances make powerful systems harder to assess and control. Anthropic raised its assessment of catastrophic risks from automated AI research on Thursday. Its CEO also criticized tec…",
+      "url": "https://securityaffairs.com/205366/ai/anthropic-warns-that-ai-research-automation-risks-are-becoming-harder-to-assess.html",
+      "source": "Securityaffairs.com",
+      "publishedAt": "2026-12-12T18:07:09Z"
+    },
+    {
+      "title": "Anthropic's Dario Amodei: \"I don't think we should train Claude to take away people's agency or tell them what to do\"",
+      "description": "Anthropic CEO Dario Amodei says he asks Claude for advice on company decisions – but he doesn't think it should be trained to take away people's agency.\n\"I do ask Claude for advice on company decisions,\" he told 60 Minutes correspondent Ross Douthat in an int…",
+      "url": "https://biztoc.com/x/c780f0fe6c817560",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-12T18:05:54Z"
+    },
+    {
+      "title": "Report: Anthropic Posted Job Listing for AI Robot Security Researcher",
+      "description": "Anthropic advertised a job building and protecting AI-powered robots before pulling the listing once Business Insider asked about it.\nThe post Report: Anthropic Posted Job Listing for AI Robot Security Researcher appeared first on Breitbart.",
+      "url": "https://www.breitbart.com/tech/2026/12/12/report-anthropic-posted-job-listing-for-ai-robot-security-researcher",
+      "source": "Breitbart News",
+      "publishedAt": "2026-12-12T16:57:00Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers | TechCrunch",
+      "Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears",
+      "12/21躋身納指100　Anthropic有望迎來大筆買盤",
+      "Show HN: LLM VRAM and Decode Roofline Calculator (Presets and HF Config.json)"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/6b4e49108f3bb458",
+        "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "https://biztoc.com/x/0c1ca8f19f2362d7"
+      ]
+    },
+    {
+      "title": "First",
+      "summary": "Grouped stories where \"first\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.educatum.com/tools/llm-vram-calculator",
+        "https://cheezburger.com/47633157/um-actually-artificial-intelligence-is-4000-years-old-it-was-invented-in-mesopotamia-in-the-bronze"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
