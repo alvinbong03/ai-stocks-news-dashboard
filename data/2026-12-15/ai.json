@@ -1,0 +1,263 @@
+{
+  "theme": "ai",
+  "date": "2026-12-15",
+  "last_updated_utc": "2026-12-15T00:16:59.104Z",
+  "news": [
+    {
+      "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook",
+      "description": "When it comes to companies competing in the AI computing realm, names like Broadcom (NASDAQ:AVGO), Nvidia (NASDAQ:NVDA), and AMD (NASDAQ:AMD) get most of the attention. These three are the heavy hitters in the data center processor game, and have a substantia…",
+      "url": "https://biztoc.com/x/19c69b45c01ad014",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-13T23:19:10Z"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "description": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.\nThat’s a lot of participants — Anthropic described this as “the largest …",
+      "url": "https://biztoc.com/x/be1e8abbf6e6f60c",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-13T19:41:57Z"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety | TechCrunch",
+      "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-13T19:33:17Z"
+    },
+    {
+      "title": "Anthropic執行長點名黃仁勳、祖克柏：部分科技高層低估「AI的不可預測性」",
+      "description": "據《CBS》節目的專訪，他表示，輝達（Nvidia）執行長黃仁勳和Meta執行長祖克柏（Mark Zuckerberg）等科技業領袖，面對AI時，需要培養高度重視安全的行事文化，並承諾以負責任的方式行事。近幾個月來，Anthropic與其他AI公司一直面臨處理安全疑慮的壓力，尤其是研究人員警告，...",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_289d2719-e8a2-493d-a514-483a39d2708b",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-13T23:38:35Z"
+    },
+    {
+      "title": "Inside nervous ChatGPT boss Sam Altman's painfully awkward meeting with Anthony Albanese as PM issues stern warning to AI giants",
+      "description": "Anthony Albanese has had an awkward encounter with OpenAI CEO Sam Altman, as he meets with Silicon Valley leaders in Miami.",
+      "url": "https://www.dailymail.com/news/article-16366909/anthony-albanese-sam-altman-handshake.html",
+      "source": "Dailymail.com",
+      "publishedAt": "2026-12-13T23:32:52Z"
+    },
+    {
+      "title": "Meet Pioupiou, the Transformer-Free AI Model That Runs 94x Faster Than a 7B LLM on Just a CPU",
+      "description": "The catch is that Ricuicui's noncommercial release ditches Ollama and llama.cpp for a custom Rust engine and flunks most coding and math prompts.",
+      "url": "https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu",
+      "source": "Lockergnome.com",
+      "publishedAt": "2026-12-13T23:28:42Z"
+    },
+    {
+      "title": "5-star analyst revamps Nvidia target, warns stock hasn’t bottomed",
+      "description": "stock bleed over the past few months raises the question on every investor’s mind: Is the worst over?\nShares of the AI chip giant have been under immense duress, tumbling 41% over the past three months. Sitting near $127.53, Nvidia now trades roughly 48% belo…",
+      "url": "https://biztoc.com/x/a9aabd2f36b76152",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-13T23:18:42Z"
+    },
+    {
+      "title": "Get ChatGPT, Claude, and Gemini In One Lifetime Subscription Workspace for 90% Off",
+      "description": "(Note: Thank you for supporting businesses like the one presenting a sponsored message below and working with them through the links below which benefits Gateway Pundit.\nThe post Get ChatGPT, Claude, and Gemini In One Lifetime Subscription Workspace for 90% O…",
+      "url": "https://www.thegatewaypundit.com/2026/12/get-chatgpt-claude-gemini-one-lifetime-subscription-workspace",
+      "source": "Thegatewaypundit.com",
+      "publishedAt": "2026-12-13T22:00:06Z"
+    },
+    {
+      "title": "Magnitude Raids Your GPU, RAM, and SSD to Run Giant Open-Source AI Models on Everyday Macs and PCs",
+      "description": "This Apache 2.0 inference engine predicts which 5% of a sparse model each token needs next, pulling weights from NVMe storage without wearing out your drive.",
+      "url": "https://lockergnome.com/magnitude-streams-local-ai-models-gpu-ram-ssd",
+      "source": "Lockergnome.com",
+      "publishedAt": "2026-12-13T20:53:42Z"
+    },
+    {
+      "title": "Obama on AI regulation: People want RESULTS",
+      "description": "In a speech at the Obama Foundation Democracy Forum, former President Barack Obama called on lawmakers to act quickly to ...",
+      "url": "https://biztoc.com/x/cae2f382c17610da",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-14T00:02:22Z"
+    },
+    {
+      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI - CBS News",
+      "description": "<ol><li>60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI  CBS News\r\n</li><li>Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned  CNBC\r\n</li><li>Anthropic's Dario Amodei…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBLkFZIUEF3p1hxiei6z7YhIBWmrntp38VRazr9d3iVEHf-aXAjq76YQEpEbls9Wr1ABDMlp96VJbfwRxqEIFnwsnV61m43",
+      "source": "Google News",
+      "publishedAt": "2026-12-14T00:00:00Z"
+    },
+    {
+      "title": "Anthropic CEO says AI extinction risk is \"much lower\" than 10%",
+      "description": "Dario Amodei tells \"60 Minutes\" correspondent Ross Douthat that any future AI models should have \"very close to a 0% chance\" of wiping out humanity.",
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes",
+      "source": "CBS News",
+      "publishedAt": "2026-12-14T00:00:00Z"
+    },
+    {
+      "title": "博通財報報喜ASIC力壓GPU？　台廠14強",
+      "description": "晶片大廠博通最新財報及財測表現強勁，受惠AI需求大增，上修2027財年AI半導體營收至1250億美元。法人看好客製化AI晶片與ASIC相關商機，點名聯發科、創意、世芯-KY及力旺等14檔台廠供應鏈。其中世芯-KY前3季每股盈餘居冠，吸引外資與投信同步買超，成為市場關注焦點。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ac635d53-f07b-4acf-bbac-f448a2f3e0c2",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-13T23:50:00Z"
+    },
+    {
+      "title": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+      "description": "In the latest episode of Luke's Talkroom, the podcast hosted by DIGITIMES senior analyst Luke Lin, Lin looks at how the storm over Nvidia's congressional hearings is hitting Taiwan's stock market and AI supply chain, and why Taiwan is taking more of the damag…",
+      "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html",
+      "source": "Digitimes",
+      "publishedAt": "2026-12-13T23:31:58Z"
+    },
+    {
+      "title": "Nvidia Reflex 2 finally debuts in The Finals with up to 74% lower latency, but frame gen is the tradeoff",
+      "description": "Nvidia Reflex 2 debuts in The Finals with Frame Warp, cutting PC latency by up to 74% in Nvidia’s GPU-bound test and by 21% in a CPU-bound scenario where the original Reflex made no difference. The gains are promising, but Frame Warp makes camera movement mor…",
+      "url": "https://www.notebookcheck.net/Nvidia-Reflex-2-finally-debuts-in-The-Finals-with-up-to-74-lower-latency-but-frame-gen-is-the-tradeoff.1476118.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-12-13T22:13:00Z"
+    },
+    {
+      "title": "I was happy paying for ChatGPT until one change made me switch to Gemini - Android Police",
+      "description": "I was happy paying for ChatGPT until one change made me switch to Gemini  Android Police",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTRJZnRGcnhfeF83NEtVd29GQURmVk8tU2dNX0NnZkZ1M2NLZGludTlyNlI2VW0xTXpEUDh5bWpsa2plaHgxOVJqclkwUlRLOHZINzFIaVRfS3dnVEF4QTlHVmotdWhnT1pEdVFWYXFINmJPVmdjNXdDZXdwVF9kQV9RN1RvUmU1UVdrd1I2LXdDb1dQZW1DaWZsZ015VFVyYzh5V0dB?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDVK17mkYVuoRas2CH95_8RQbkGPGWa4Ivr3vLcd3DfPVRR8Bfx4seUXj_tWCXm-uNb5wQMnQ3_dA9DAi0QbCLiH1ojImsy",
+      "source": "Google News",
+      "publishedAt": "2026-12-13T22:00:10Z"
+    },
+    {
+      "title": "A beefier RTX 3000 series GPU is reportedly returning to production for China, following the RTX 3060's comeback",
+      "description": "Nvidia and its board partners have reportedly resumed RTX 3070 Ti production for mainland China, following the RTX 3060’s return, with shipments expected as early as late December amid tight RTX 50 series supply. The older card offers rasterization performanc…",
+      "url": "https://www.notebookcheck.net/A-beefier-RTX-3000-series-GPU-is-reportedly-returning-to-production-for-China-following-the-RTX-3060-s-comeback.1476119.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-12-13T21:55:00Z"
+    },
+    {
+      "title": "I connected Google Search AI Mode to Gemini; it changed how I research with AI - Android Police",
+      "description": "I connected Google Search AI Mode to Gemini; it changed how I research with AI  Android Police",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiekFVX3lxTFByalo0b3oyQkVFdzFDLTAwTDFWeV9hb0lPMkRCVzg5M0xWQmk2ZzJfTG1qUVhLcERfaGVkUm5zeVctbXlQbU9saW9MQnRoaXpMZFBGaVF1MDNIaWpiRkFHeDNEQmdpdEROQ1hUeVNkNGlkbmV0YjBNekZR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDdPsg4DBEqt1W-ltkT3pvTgRsyJZeWVTAPCjg8KE1G48wqAVaTqLnjsYffkfsp-dLTVLB2GKuF8o6lRB7F-wRIRi1bUIHK",
+      "source": "Google News",
+      "publishedAt": "2026-12-13T20:00:10Z"
+    },
+    {
+      "title": "Live: PM meets with OpenAI chief during trip to the US",
+      "description": "OpenAI's chief tells the prime minister there is no evidence its artificial intelligence models are behind cyber attacks on Australian businesses. Follow live.",
+      "url": "https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226",
+      "source": "ABC News (AU)",
+      "publishedAt": "2026-12-13T19:58:33Z"
+    },
+    {
+      "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks",
+      "description": "Just like the dot-com bubble before it, spending on artificial intelligence (AI) has risen to shocking heights. If history is any guide, too much money will be spent, leading to overcapacity and an industry shakeout. Moreover, today's AI technology winners ar…",
+      "url": "https://biztoc.com/x/a0ebb7868ecd1ece",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-13T19:13:27Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook",
+      "Claude users’ biggest request is AI safety",
+      "Claude users’ biggest request is AI safety | TechCrunch",
+      "Anthropic執行長點名黃仁勳、祖克柏：部分科技高層低估「AI的不可預測性」",
+      "Inside nervous ChatGPT boss Sam Altman's painfully awkward meeting with Anthony Albanese as PM issues stern warning to AI giants"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/19c69b45c01ad014",
+        "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_289d2719-e8a2-493d-a514-483a39d2708b",
+        "https://biztoc.com/x/a9aabd2f36b76152"
+      ]
+    },
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/be1e8abbf6e6f60c",
+        "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBLkFZIUEF3p1hxiei6z7YhIBWmrntp38VRazr9d3iVEHf-aXAjq76YQEpEbls9Wr1ABDMlp96VJbfwRxqEIFnwsnV61m43"
+      ]
+    },
+    {
+      "title": "Want",
+      "summary": "Grouped stories where \"want\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/cae2f382c17610da",
+        "https://biztoc.com/x/a0ebb7868ecd1ece"
+      ]
+    },
+    {
+      "title": "Gpu",
+      "summary": "Grouped stories where \"gpu\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://lockergnome.com/magnitude-streams-local-ai-models-gpu-ram-ssd",
+        "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ac635d53-f07b-4acf-bbac-f448a2f3e0c2"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.dailymail.com/news/article-16366909/anthony-albanese-sam-altman-handshake.html",
+        "https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu",
+        "https://www.thegatewaypundit.com/2026/12/get-chatgpt-claude-gemini-one-lifetime-subscription-workspace"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
