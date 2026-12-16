@@ -1,240 +1,191 @@
 {
   "theme": "ai",
   "date": "2026-12-16",
-  "last_updated_utc": "2026-12-16T01:51:26.842Z",
+  "last_updated_utc": "2026-12-16T16:39:03.835Z",
   "news": [
     {
-      "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
-      "description": "Amid the turmoil at Nvidia (NASDAQ:NVDA), more investors have begun to look at the offerings of competing enterprises. The two companies that are arguably the most prominent competitors are Advanced Micro Devices (NASDAQ:AMD) and Broadcom (NASDAQ:AVGO).\nBoth …",
-      "url": "https://biztoc.com/x/c6ae8a92d6ad0254",
+      "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+      "description": "is reportedly holding shipments of AI processors destined for China that are approved for sale to the country.\nAccording to Reuters, citing two people familiar with the matter, the company has suspended shipments of its L20, RTX Pro 5000, and RTX Pro 6000D. T…",
+      "url": "https://biztoc.com/x/298a18f888ffa268",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-15T01:44:58Z"
+      "publishedAt": "2026-12-15T16:09:55Z"
     },
     {
-      "title": "Huawei Ascend backlog runs to late 2027 after Nvidia cutoff",
-      "description": "Chinese technology groups and AI model developers are moving faster onto domestic chips as Washington keeps tightening its export controls. Nvidia's H200 supplies to China have been cut off. The workaround of renting compute remotely from overseas data center…",
-      "url": "https://www.digitimes.com/news/a20261215PD200/ascend-huawei-nvidia-2027-chips.html",
-      "source": "Digitimes",
-      "publishedAt": "2026-12-15T01:36:42Z"
-    },
-    {
-      "title": "Anthropic signs 15-year lease for another Australian data centre",
-      "description": "SYDNEY, Dec 15 : AI company Anthropic has secured another data centre in Australia, signing a 15-year lease to become the sole tenant of a 55-megawatt facility in Sydney.Data centre developer Macquarie Technology said on Tuesday that the Claude maker would re…",
-      "url": "https://www.channelnewsasia.com/business/anthropic-signs-15-year-lease-another-australian-data-centre-6716441",
-      "source": "CNA",
-      "publishedAt": "2026-12-15T01:35:52Z"
-    },
-    {
-      "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
-      "description": "The artificial intelligence search engine Perplexity AI Inc.’s bold bet on autonomous agents appears to be paying off, with the company revealing a bumper funding round today and some impressive revenue numbers too. In a post that was shared on X and LinkedIn…",
-      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation",
-      "source": "SiliconANGLE News",
-      "publishedAt": "2026-12-15T01:34:27Z"
-    },
-    {
-      "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT - MacRumors",
-      "description": "<ol><li>OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT  MacRumors\r\n</li><li>My first day with Skydive — and the future of computing  Axios\r\n</li><li>OpenAI rolls out AI that lets users control a computer by talking to it  CNBC\r\n</li><li>OpenAI’s…",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMif0FVX3lxTE1XNnlFY0tkTWs0OC14LUJwcDU1YTNnUnEwZ0wxcnlicGhrd0xMRWdUVFpGSzZGRUV6NXh5Ry0xVXJwc3Y1czJGQ3doT0pGQmRZalJhRkV5bHFNWEhJbHZBbmM4OEVXTEJPUVZ6b3Y0Z0YyaGd5cGoyS0p3WE1weGc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xpGhMXbBa-DQ61dCZ0L1QkrVQ8a01-1XWSWgMrl-UNSuZAuhDEf_rplM4UtmggFm2SQlCkcaWKwmoEn2vzchhVaXUtRDS_",
-      "source": "Google News",
-      "publishedAt": "2026-12-15T00:29:00Z"
-    },
-    {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "description": "Published\nBeneath the scandal whirling around the leadership of Nvidia lies a company that has a dominant position in the market for chips used to train and operate AI.\nNvidia co-founded and led by Jensen Huang, has more than 76% of the market for AI chips, a…",
-      "url": "https://biztoc.com/x/a1a5b489da453b3c",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "description": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws, Reuters reported, citing anonymous sources.\nIf true, the company’s decision would appear to be sp…",
+      "url": "https://biztoc.com/x/e3cb23820a8e903d",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-15T00:09:25Z"
+      "publishedAt": "2026-12-15T16:09:20Z"
     },
     {
-      "title": "OpenAI发布新模型，32只概念股12月以来日均成交额环比增长10%以上",
-      "description": "OpenAI发布新模型GPT-6.3 Astra，首次具备直接感知动态与声音的能力，并理解声音与画面的对应关系。今年国产大模型也持续迭代升级，进一步强化了多项核心能力。证券时报·数据宝统计，截至12月14日收盘，AI大模型概念股合计A股市值为1.33万亿元。12月以来，日均成交额环比增长10%以上的AI大模型概念股有32只。资金层面，数据宝统计，上述32只成交活跃度提升的AI大模型概念股中，截至12月14日收盘，12月以来机构资金净买入逾1亿元的有5只，分别是利欧股份、云鼎科技、盛视科技、中科金财、竞业达。（证券…",
-      "url": "https://36kr.com/newsflashes/4112720939648772?f=rss",
-      "source": "36kr.com",
-      "publishedAt": "2026-12-15T00:02:35Z"
+      "title": "Nvidia halts shipments of China-bound AI chips amid scrutiny: Report",
+      "description": "The suspension covers four products, including ​the L20, RTX Pro 5000 and RTX Pro 6000D, the people said on condition of anonymity",
+      "url": "https://www.business-standard.com/world-news/nvidia-halts-shipments-of-china-bound-ai-chips-amid-scrutiny-report-126121501488_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-15T15:59:42Z"
     },
     {
-      "title": "OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑",
-      "description": "当地时间12月14日，OpenAI推出电脑交互界面Skydive，支持用户以语音或文字指令实时操控电脑，操作速度较原有电脑使用能力提升十倍以上。该功能率先在Mac版ChatGPT桌面端逐步推送，面向欧洲经济区、英国、瑞士以外的ChatGPT Pro用户以及全球全部Business Premium商业高级用户；公司计划后续落地Windows版本并扩大开放地区范围。Skydive依托GPT‑6系列模型，可识别屏幕画面、跨应用点击与输入，用户可实时干预、调整任务方向。（界面）",
-      "url": "https://36kr.com/newsflashes/4112689301309192?f=rss",
-      "source": "36kr.com",
-      "publishedAt": "2026-12-14T23:44:42Z"
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "description": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The per…",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "source": "Arxiv.org",
+      "publishedAt": "2026-12-15T15:44:26Z"
     },
     {
-      "title": "Google releases new Gemini agent, major Gemini Live upgrade",
-      "description": "Google LLC today started rolling out a major update to its Gemini artificial intelligence app for consumers. The release introduces an AI agent that users can access through a new “Agent” tab. Additionally, Google has upgraded the app’s Gemini Live mode. The …",
-      "url": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade",
-      "source": "SiliconANGLE News",
-      "publishedAt": "2026-12-14T23:43:02Z"
-    },
-    {
-      "title": "OpenAI scraps major office expansion as AI market cools",
-      "description": "OpenAI toured properties in Mountain View and Sunnyvale before abandoning its search for another 300,000 to 400,000 square feet. Its existing campus expansion remains on track.",
-      "url": "https://biztoc.com/x/7f5f100f54677fb5",
+      "title": "Oracle Just Delivered Great News for Nvidia",
+      "description": "Nvidia (NASDAQ:NVDA) tumbled to its lowest point since May 2025 on Monday as the AI chip leader continues to reel from the fallout surrounding the leadership crisis and related chip export investigations.\nThere was no major news on the stock, but the broader …",
+      "url": "https://biztoc.com/x/a6244aaa87545906",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-15T01:43:09Z"
+      "publishedAt": "2026-12-15T15:40:38Z"
     },
     {
-      "title": "Macquarie Technology signs Anthropic lease for $709.5 million data centre; shares jump",
-      "description": "Dec 15 : Macquarie Technology said on Tuesday it had signed a 15-year deal to lease a Sydney data centre to AI firm Anthropic, with the facility expected to cost about A$1.1 billion ($709.5 million) to build. Shares of the company surged as much as 26 per cen…",
-      "url": "https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441",
-      "source": "CNA",
-      "publishedAt": "2026-12-15T01:35:52Z"
-    },
-    {
-      "title": "Anthropic signs 15-year lease for another Australian data centre in $1.9 billion deal",
-      "description": "SYDNEY, Dec 15 : AI company Anthropic has secured another data centre in Australia, signing a 15-year lease for a 55-megawatt facility in Sydney in a deal worth more than A$3 billion ($1.9 billion).Australian data centre developer Macquarie Technology Group s…",
-      "url": "https://www.channelnewsasia.com/business/anthropic-signs-15-year-lease-another-australian-data-centre-in-19-billion-deal-6716441",
-      "source": "CNA",
-      "publishedAt": "2026-12-15T01:35:52Z"
-    },
-    {
-      "title": "開口就能叫AI操作電腦　OpenAI推Skydive",
-      "description": "火報記者 王鋒哲／報導 動動嘴就讓AI幫忙點滑鼠、打字，OpenAI想改寫人和電腦相處的方式。 OpenAI於 …",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4e68c68-8ab0-4614-a62c-637d9db31e1f",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-15T01:35:36Z"
-    },
-    {
-      "title": "Google推出新版Gemini代理工具　強大生態系多點支援",
-      "description": "（中央社舊金山14日綜合外電報導）面對最近各AI陣營強力挑戰，Google今天也推出新版Gemini代理工具。它長於動態行程管理與背景代辦瑣事，不過目前僅免費開放美國、加拿大、澳洲，及韓國符合資格的用戶使用。",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ec9726c4-c715-4458-961c-fd630e5effc8",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-15T01:28:39Z"
-    },
-    {
-      "title": "Nvidia invests $24mn in L&T’s AI infrastructure unit",
-      "description": "US chipmaker Nvidia Corp has invested $24 million for a 14% stake in LTN Compute, a unit of Larsen and Toubro that develops AI infrastructure, the",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/nvidia-invests-24mn-in-lts-ai-infrastructure-unit/articleshow/136743792.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-15T01:13:26Z"
-    },
-    {
-      "title": "Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents",
-      "description": "Mesh as code for coding agents: who may ask whom, and the state and git diffs that travel between Claude Code, Codex, Gemini and your own agents. - Getorquesta/orquesta-mesh",
-      "url": "https://github.com/Getorquesta/orquesta-mesh",
-      "source": "Github.com",
-      "publishedAt": "2026-12-15T01:02:00Z"
-    },
-    {
-      "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030",
-      "description": "Many popular artificial intelligence (AI) companies have been under pressure in the stock market in recent weeks -- and it's important to understand what's happening. The demand for AI computing power has never been higher -- Wedbush analyst Dan Ives is proje…",
-      "url": "https://biztoc.com/x/d639e47336281b40",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "description": "Nvidia is pausing shipments of some of its AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws, Reuters reported, citing anonymous sources.\nIf true, the company’s decision would appear to be sp…",
+      "url": "https://biztoc.com/x/4040b3576bd7af0f",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-15T00:58:32Z"
+      "publishedAt": "2026-12-15T15:22:49Z"
     },
     {
-      "title": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers",
-      "description": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers\nMost of the headlines from Nvidia (NASDAQ: NVDA) CEO Jensen Huang's closed-door House Intelligence Committee testimony on Dec. 10 focused on his apology f…",
-      "url": "https://biztoc.com/x/65e4dffc54a849a0",
+      "title": "Nvidia Quietly Cuts Off China Even On Legal Chips As Megaspeed Scandal Spirals",
+      "description": "Nvidia Quietly Cuts Off China Even On Legal Chips As Megaspeed Scandal Spirals\n \nNvidia has told Chinese customers it is suspending shipments of four AI chips it is still allowed to sell there under US export rules, Reuters reported Tuesday, citing two people…",
+      "url": "https://biztoc.com/x/795e8b7fefdc9efe",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-15T00:57:49Z"
+      "publishedAt": "2026-12-15T15:22:33Z"
     },
     {
-      "title": "甲骨文公司首席财务官：有信心向OpenAI提供算力",
-      "description": "甲骨文公司首席财务官Hilary Maxson在分析师电话会议上表示，该公司对与OpenAI的关系持积极看法。此前，媒体上周有关这家AI实验室财务状况的报道加剧了市场对AI的担忧。OpenAI与甲骨文公司有一项价值3，000亿美元的云服务协议。“我们密切关注他们的财务业绩情况，”Maxson说。“我们对目前向他们提供算力一事很有信心。“联席首席执行官克莱·马古尔克补充说，甲骨文公司能够在需要时迅速将其算力资源重新分配给其他客户。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4112754957256454?f=rss",
-      "source": "36kr.com",
-      "publishedAt": "2026-12-15T00:45:35Z"
+      "title": "Nvidia Quietly Cuts Off China Even On Legal Chips As Megaspeed Scandal Spirals",
+      "description": "Nvidia Quietly Cuts Off China Even On Legal Chips As Megaspeed Scandal Spirals\n\n Nvidia has told Chinese customers it is suspending shipments of four AI chips it is still allowed to sell there under US export rules, Reuters reported Tuesday, citing two people…",
+      "url": "https://www.zerohedge.com/ai/nvidia-quietly-cuts-china-even-legal-chips-megaspeed-scandal-spirals",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-15T15:20:00Z"
     },
     {
-      "title": "Google Gemini Agent is ready to take on Meta and OpenAI - Android Police",
-      "description": "Google Gemini Agent is ready to take on Meta and OpenAI  Android Police",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMibEFVX3lxTFBIb1prRmlDTHN3ZW05eGJJVl94NWFYeThPZ0N1SlNGbnEyRkdZR3ptYzBpQTdkNllFampBZUhIOFdOdzN0b3lrR3M2ZWUwYzkzemJSaU0wZkFNQWZ5eEtoZGdyT2FWelU0R1IyZg?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9w6urRRkvlTpX-QSWHcxoWASHO1bDXfkqPKiMoKVrJB8clWlsUnpPlPVhSwBDZmBEw3de8YRHIM4aaN2bmVn9BmZTqm6bjV",
-      "source": "Google News",
-      "publishedAt": "2026-12-15T00:42:00Z"
+      "title": "Anthropic says 97% of messages in its public channels are written by AI agents",
+      "description": "That's a big jump since March, when agent-written messages accounted for 41% of communication in Anthropic's public channels.",
+      "url": "https://www.businessinsider.com/anthropic-ai-agents-slack-messages-bureaucracy-paperwork-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-15T16:36:13Z"
     },
     {
-      "title": "OpenAI成华尔街IPO头号期待，今年新股市场表现火爆",
-      "description": "继三家企业上市，将年度IPO融资规模推至历史新高之后，华尔街期待IPO热潮延续，OpenAI上市被列为重中之重，市场还期待更多新股项目落地。彭博统计数据显示，2026年美国IPO市场交出亮眼答卷；剔除空白支票公司（SPAC）及其他金融载体，美股IPO融资总额超2580亿美元。其中Anthropic、SpaceX、SK海力士三家企业的上市，合计占到总融资规模的近80%。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4112748925060609?f=rss",
-      "source": "36kr.com",
-      "publishedAt": "2026-12-15T00:30:27Z"
+      "title": "Eight Converted NVIDIA CMP 170HX Mining GPUs Give One Builder 640 GB of HBM Memory for $8K, Delivering 500+ Tokens in DeepSeek V4.1-Flash",
+      "description": "A Redditor has used eight fully unlocked NVIDIA CMP 170HX mining GPUs to build an AI 4U rack that houses 640 GB of memory for just $8000. NVIDIA CMP 170HX Unlock Lets One User Make A Cost-Effective AI Rack With 640 GB of HBM Memory & Lots of Token Generation …",
+      "url": "https://wccftech.com/eight-converted-nvidia-cmp-170hx-mining-gpus-640-gb-memory-for-8k-500-tokens-in-deepseek-v4-1",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-15T16:35:13Z"
     },
     {
-      "title": "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
-      "description": "OpenAI today launched Skydive, a new mode in the ChatGPT Mac app that uses your computer as quickly as you can. While you talk or type to ChatGPT, it can view a live video feed of your screen so it can navigate apps and files, type, and complete tasks as you …",
-      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control",
-      "source": "MacRumors",
-      "publishedAt": "2026-12-15T00:29:59Z"
-    },
-    {
-      "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
-      "description": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall\nOn the latest episode of the All-In podcast, Chamath Palihapitiya gave a specific example of tighter money hitting the AI buildout: “NScale, which was building out a multi-gigawatt d…",
-      "url": "https://biztoc.com/x/8d1741de255c3850",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-15T00:24:58Z"
-    },
-    {
-      "title": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息",
-      "description": "Anthropic PBC已同意承担TeraWulf Inc．一笔52.5亿美元融资的部分利息支出，这笔资金将用于建设一座由Anthropic向TeraWulf租赁的数据中心。这是首个已知的人工智能（AI）算力客户出面为数据中心出租方分担借贷成本的案例。知情人士透露，TeraWulf已告知投资者，公司在此次垃圾债发行中所承担的收益率将不超过约8.6%，超出这一水平的部分将由Anthropic承担。（新浪财经）",
-      "url": "https://36kr.com/newsflashes/4112737489471234?f=rss",
-      "source": "36kr.com",
-      "publishedAt": "2026-12-15T00:20:46Z"
-    },
-    {
-      "title": "SpaceX's $50 billion Arizona AI data center clears its first hurdle, but the 6GW power question is still wide open",
-      "description": "Zero industrial water, lower bills, $3.6 billion in free grid upgrades: SpaceX's Arizona promises pass their first test, and Arizona wants them in writing.",
-      "url": "https://www.techradar.com/pro/spacexs-usd50-billion-arizona-ai-data-center-clears-its-first-hurdle-but-the-6gw-power-question-is-still-wide-open",
-      "source": "TechRadar",
-      "publishedAt": "2026-12-15T00:15:00Z"
-    },
-    {
-      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-      "description": "We'll stream your screen to our AI model and operate your computer for you",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-      "source": "Theregister.com",
-      "publishedAt": "2026-12-15T00:02:29Z"
-    },
-    {
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "description": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
-      "source": "Nvidia.com",
-      "publishedAt": "2026-12-15T00:00:09Z"
-    },
-    {
-      "title": "Conversions with Claude",
-      "description": "One of the common cases that I use AI to generate code is to upgrade older projects.",
-      "url": "https://blog.wildermuth.com/2026/12/15/conversions-with-claude",
-      "source": "Wildermuth.com",
-      "publishedAt": "2026-12-15T00:00:00Z"
-    },
-    {
-      "title": "Wall Street makes bold call on Anthropic stock after 46% rally",
-      "description": "Ordinary investors hoping to make money from the technology have very limited options for directly investing in the businesses that have created well-known AI chatbots.\nMany instead looked to IT behemoths such as Microsoft and Alphabet or chipmakers like Nvid…",
-      "url": "https://biztoc.com/x/fc5148c3944dffe6",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-14T23:38:27Z"
-    },
-    {
-      "title": "China's AI chip startups face survival test as SMIC co-founder urges integrated approach",
-      "description": "Only two or three of China's AI chip startups may survive over the next five years, according to Zhifeng Xie, a co-founder and former vice president of Semiconductor Manufacturing International Corp. (SMIC). His warning comes as three of China's listed AI acc…",
-      "url": "https://www.digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturing-design-president.html",
-      "source": "Digitimes",
-      "publishedAt": "2026-12-14T23:37:05Z"
-    },
-    {
-      "title": "Tech bills of the week: 1-year suspension of data center construction; Holding AI developers liable for nonuser harm; and more",
-      "description": "Lawmakers in both chambers of Congress continued to introduce measures last week that would restrict unchecked construction of facilities to house the massive compute power needed for AI.",
-      "url": "https://www.nextgov.com/policy/2026/12/tech-bills-week-1-year-suspension-data-center-construction-holding-ai-developers-liable-nonuser-harm-and-more/417788",
+      "title": "OpenAI proposes a new federal agency for AI oversight",
+      "description": "OpenAI CEO Sam Altman and President Greg Brockman will pitch the proposal to Congress and the Trump administration during a Tuesday visit to Washington, D.C.",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797",
       "source": "Nextgov",
-      "publishedAt": "2026-12-14T23:35:00Z"
+      "publishedAt": "2026-12-15T16:33:00Z"
     },
     {
-      "title": "Tech bills of the week: 1-year suspension of data center construction; Holding AI developers liable for nonuser harm; and more - Nextgov/FCW",
-      "description": "Tech bills of the week: 1-year suspension of data center construction; Holding AI developers liable for nonuser harm; and more  Nextgov/FCW",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiwJBVV95cUxOX0hsSG84c2o1bFp1M3lEWklhWG5mNXpNQ3dCakdCNUNJNjRtRFF3NEptUFlDZnFCMXZ0UGxYNk12dXpCbkJ3dmw0aHV0V2N1QWJnY1NCV0pDNEpDSjZzMFRiczRwYUF1d1BlRHR4WXBKaFVEWEJ0T1lMUFQ5QnljTkpvaE94RFczY1FWU25qaWlZaWRVSDhRODNoOU5wbnMxQWRDSlk2c0V4VFBhR2xET1BzeXo4bEpRQzZRbW0wX3M4RzRPQ2ZhdF9Vd0FRcE1CckhhZHp2d2xMN1VIUGFOb3RlcVBmT1YxZkhKaFFVTGxsZ2hBeVdxZjRNeFNxWk9KRlZoM2xyMWtZNk0?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jADedexTc4DIg_fOtOQmuA0UFpUo-D30C4rD6ycfkVz2qpYbT9bvAG0ZHr_7XhduOziQ8T1dIsIa-TuIxDJtoWvIjEt4AgA",
+      "title": "OpenAI首款硬體裝置時間曝光 ! 郭明錤：明年Q2啟動上看700萬台",
+      "description": "AI巨頭OpenAI跨足消費性電子硬體時程曝光！美國《財富雜誌》（Fortune）先前報導，OpenAI原訂於2026年首度公開展示消費級硬體產品，但已延後至2027年。知名分析師郭明錤曝光產品時程和量能，預計2027年第二季啟動，出貨量上看600~700萬台。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4bacced3-0993-49f4-9012-7942742da528",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-15T16:30:26Z"
+    },
+    {
+      "title": "Tenant Pays The Coupon: Anthropic Agrees To Subsidize Landlord's $5.25 Billion Junk Bond As Data Center Yields Hit 11%",
+      "description": "Tenant Pays The Coupon: Anthropic Agrees To Subsidize Landlord's $5.25 Billion Junk Bond As Data Center Yields Hit 11%\n \nBy now we have seen chipmakers backstop their customers, hyperscalers guarantee their tenants' leases, and landlords pay the guarantors in…",
+      "url": "https://biztoc.com/x/f5e031eb5ad3a711",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-15T16:24:53Z"
+    },
+    {
+      "title": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
+      "description": "SphereLUT & Dual-Bent K(4): Dequantization-free lattice-native LLM runtime (CUDA sm_89 + Zen 5 AVX-512), Sparse-Logit Group STE QAT, and 11 Lean 4.36.0 proofs - inSeas0n/SphereLUT",
+      "url": "https://github.com/inSeas0n/SphereLUT",
+      "source": "Github.com",
+      "publishedAt": "2026-12-15T16:23:29Z"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "description": "A rant about software engineering, plus some details about Go dead-code elimination",
+      "url": "https://jo3-l.dev/posts/chonky-sdk",
+      "source": "Jo3-l.dev",
+      "publishedAt": "2026-12-15T16:19:24Z"
+    },
+    {
+      "title": "Tenant Pays The Coupon: Anthropic Agrees To Subsidize Landlord's $5.25 Billion Junk Bond As Data Center Yields Hit 11%",
+      "description": "Tenant Pays The Coupon: Anthropic Agrees To Subsidize Landlord's $5.25 Billion Junk Bond As Data Center Yields Hit 11%\n\n By now we have seen chipmakers backstop their customers, hyperscalers guarantee their tenants' leases, and landlords pay the guarantors in…",
+      "url": "https://www.zerohedge.com/markets/tenant-pays-coupon-anthropic-agrees-subsidize-landlords-525-billion-junk-bond-data-center",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-15T16:19:01Z"
+    },
+    {
+      "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
+      "description": "brought AI computing capacity online faster than it expected last quarter, helping it beat its revenue guidance by nearly $1 billion. It did so while two of its biggest upcoming data centers, in Wisconsin and New Mexico, are still waiting on key power approva…",
+      "url": "https://biztoc.com/x/51b5f8312df9bde0",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-15T16:10:59Z"
+    },
+    {
+      "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
+      "description": "Key Takeaways\n- Dan Niles said on CNBC on Dec. 11 that data center build-outs are \"really slowing down\" after the midterms.\n- Hyperscalers such as Microsoft, Alphabet, Meta and Amazon bring in about half of Nvidia's revenue, and analysts still expect that rev…",
+      "url": "https://biztoc.com/x/8095e03610ab1456",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-15T16:09:50Z"
+    },
+    {
+      "title": "ChatGPT Skydive: Why Millions Can't Access It Yet",
+      "description": "Skydive, OpenAI’s latest voice-controlled feature which promises to work at the “speed of thought” has officially launched this week, although millions of ChatGPT users are currently unable to use it.\nSkydive is ChatGPT’s newest desktop app, available for dow…",
+      "url": "https://biztoc.com/x/a9cf1187108db789",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-15T15:38:49Z"
+    },
+    {
+      "title": "OpenAI’s New Skydive Feature Lets ChatGPT Users Control Their Mac By Voice",
+      "description": "Skydive, a new feature for the ChatGPT Mac app lets users control their Mac by using their voice with almost zero latency. Skydive is currently restricted to ChatGPT Pro users, but it's coming to Windows soon.\nThe post OpenAI’s New Skydive Feature Lets ChatGP…",
+      "url": "https://www.thurrott.com/a-i/344919/openais-new-skydive-feature-lets-chatgpt-users-control-their-mac-by-voice",
+      "source": "Thurrott.com",
+      "publishedAt": "2026-12-15T15:28:26Z"
+    },
+    {
+      "title": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites - Yahoo Finance",
+      "description": "<ol><li>Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites  Yahoo Finance\r\n</li><li>Oracle Sits on an AI Knife-Edge  WSJ\r\n</li><li>Oracle pops 10% as analysts applaud earnings momentum  CNBC\r\n</li><li>Oracle announces Stro…",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMWM4MWlPcm9xek5DcmJuZ3ExTzhpcmduV2t2ak9yM1BEV25oTGhJZEgzdzdTZm9fTkpSVGVUNXpvaW5NOTd2OC1JRFhwekg3czVkZVRGbzIwaTJ3c2ljSFc3dmhvVm44ZG0xZGEwZVIwOVZieGdJSjN2WGhyVTV0eklhSnE0SnRoTVJzQjQ4WGRhdkhPWHdBUng5NEh2U3o3U0o0WDg2ZU5ERzd0TVltLUExQ29NaUZ3b2lhOHJEOF83TFY4YmJrV1oyemcwNE9xalpYam5qcmlIZHJH?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9zPKk-FxqlyIkRX4vFf8ny0-xQ5I3YaMjHE-Zsng72bumwmyCFsqfU-PE2NBzPmqwXgwrOuapZ_xmiuSivPP8aZrrChoNwm",
       "source": "Google News",
-      "publishedAt": "2026-12-14T23:35:00Z"
+      "publishedAt": "2026-12-15T15:28:15Z"
+    },
+    {
+      "title": "OpenAI reverses course on South Bay expansion as AI market cools",
+      "description": "An existing campus expansion remains on track, but other outposts are on hold.",
+      "url": "https://biztoc.com/x/841f6cb5de994701",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-15T15:23:03Z"
+    },
+    {
+      "title": "Claude can now build custom widgets for iPhone and Android - The Rundown AI",
+      "description": "Claude can now build custom widgets for iPhone and Android  The Rundown AI",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMidkFVX3lxTFBjSnd4WHhOQnozeExGbXN5SWpOT3FwMm9qM1UxaFhoM182aXpKUUhxTlgtelFiZTFUdmstakx4UldGNDhWOXZCdGlsQW9BX3B0VS1vUHdtTURtdU5EMjBYWUJkTFVYdktEdkFtN2M4STFISkxQb2c?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9z628SUuEL-LHlDQIGuTvE2WUeejCwnOKXXOBmsakJrMWDodmhRiUg4HecV-Qz9IOnjK1AULw_Aehxs3HnRpCzhEBRp9CRd",
+      "source": "Google News",
+      "publishedAt": "2026-12-15T15:20:36Z"
+    },
+    {
+      "title": "Anthropic's Claude can now build custom Home Screen widgets for iPhone and Android - TweakTown",
+      "description": "Anthropic's Claude can now build custom Home Screen widgets for iPhone and Android  TweakTown",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlhJa0pHTS14dGNQZ2htQWtYN054SEItazZFY2NmX0ZZWEdXMWlZQ3lUVVRfQWFCbjRPWU13bU1xcWFLUHlkZm5wM0YxV3RaQmpqU09wRjRPQnpUcElaS0VUWXdfcURfTHJRMG1neTJMZ091OXZkeHQzM0pRdEE3ZTNsT2drcVllUHB1YUtSc0QyM2s1WmdiZGZpN25LRGVmVFlOYWJBdDBfNmFCaGRpcHFYQXROU25Eejl5SW1mZlB0emFBM0IybDZn?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBXi_-vdhBBNtcp1TB19B7DAc-NvOmrmMhBD1a7bqBgF6QKTWPlqr_A4Siz1FK5PzyzXXth54xNgnJ1-1LWfMNVz9UV2FpX",
+      "source": "Google News",
+      "publishedAt": "2026-12-15T15:18:16Z"
+    },
+    {
+      "title": "OpenAI Will Now Let You Run Your Computer With Your Voice. The Fastest Version Costs $500 a Month.",
+      "description": "Skydive opens apps, writes emails and scrolls through messages on your Mac, all through spoken requests to ChatGPT.",
+      "url": "https://www.entrepreneur.com/business-news/openai-will-let-you-run-your-computer-with-your-voice",
+      "source": "Entrepreneur",
+      "publishedAt": "2026-12-15T15:17:22Z"
     }
   ],
   "digest": {
     "bullets": [
-      "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
-      "Huawei Ascend backlog runs to late 2027 after Nvidia cutoff",
-      "Anthropic signs 15-year lease for another Australian data centre",
-      "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation",
-      "OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT - MacRumors"
+      "Nvidia stopping shipments of approved AI chips to China: Report",
+      "Nvidia reportedly pauses AI chip shipments to China",
+      "Nvidia halts shipments of China-bound AI chips amid scrutiny: Report",
+      "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "Oracle Just Delivered Great News for Nvidia"
     ],
     "insights": [
       "Coverage volume is elevated, suggesting an active news cycle.",
@@ -243,47 +194,30 @@
   },
   "clusters": [
     {
-      "title": "Openai",
-      "summary": "Grouped stories where \"openai\" appears frequently in titles/descriptions. (Keyword-based MVP)",
-      "article_urls": [
-        "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMif0FVX3lxTE1XNnlFY0tkTWs0OC14LUJwcDU1YTNnUnEwZ0wxcnlicGhrd0xMRWdUVFpGSzZGRUV6NXh5Ry0xVXJwc3Y1czJGQ3doT0pGQmRZalJhRkV5bHFNWEhJbHZBbmM4OEVXTEJPUVZ6b3Y0Z0YyaGd5cGoyS0p3WE1weGc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xpGhMXbBa-DQ61dCZ0L1QkrVQ8a01-1XWSWgMrl-UNSuZAuhDEf_rplM4UtmggFm2SQlCkcaWKwmoEn2vzchhVaXUtRDS_",
-        "https://36kr.com/newsflashes/4112720939648772?f=rss",
-        "https://36kr.com/newsflashes/4112689301309192?f=rss"
-      ]
-    },
-    {
-      "title": "Data",
-      "summary": "Grouped stories where \"data\" appears frequently in titles/descriptions. (Keyword-based MVP)",
-      "article_urls": [
-        "https://www.digitimes.com/news/a20261215PD200/ascend-huawei-nvidia-2027-chips.html",
-        "https://www.channelnewsasia.com/business/anthropic-signs-15-year-lease-another-australian-data-centre-6716441",
-        "https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441"
-      ]
-    },
-    {
       "title": "Nvidia",
       "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
       "article_urls": [
-        "https://biztoc.com/x/c6ae8a92d6ad0254",
-        "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation",
-        "https://biztoc.com/x/a1a5b489da453b3c"
+        "https://biztoc.com/x/298a18f888ffa268",
+        "https://biztoc.com/x/e3cb23820a8e903d",
+        "https://www.business-standard.com/world-news/nvidia-halts-shipments-of-china-bound-ai-chips-amid-scrutiny-report-126121501488_1.html"
       ]
     },
     {
-      "title": "Anthropic",
-      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "title": "Openai",
+      "summary": "Grouped stories where \"openai\" appears frequently in titles/descriptions. (Keyword-based MVP)",
       "article_urls": [
-        "https://36kr.com/newsflashes/4112737489471234?f=rss",
-        "https://biztoc.com/x/fc5148c3944dffe6"
+        "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797",
+        "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4bacced3-0993-49f4-9012-7942742da528",
+        "https://jo3-l.dev/posts/chonky-sdk"
       ]
     },
     {
       "title": "Other",
       "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
       "article_urls": [
-        "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade",
-        "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ec9726c4-c715-4458-961c-fd630e5effc8",
-        "https://github.com/Getorquesta/orquesta-mesh"
+        "https://arxiv.org/abs/2612.19018",
+        "https://www.businessinsider.com/anthropic-ai-agents-slack-messages-bureaucracy-paperwork-2026-12",
+        "https://biztoc.com/x/f5e031eb5ad3a711"
       ]
     }
   ],
@@ -297,7 +231,7 @@
         "score": 0,
         "magnitude": 0
       },
-      "ai_explanation": "Top headline signal: AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?. Main topic cluster: Openai. This is an educational summary, not financial advice."
+      "ai_explanation": "Top headline signal: Nvidia stopping shipments of approved AI chips to China: Report. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
     },
     {
       "ticker": "MSFT",
@@ -308,7 +242,7 @@
         "score": 0,
         "magnitude": 0
       },
-      "ai_explanation": "Top headline signal: AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?. Main topic cluster: Openai. This is an educational summary, not financial advice."
+      "ai_explanation": "Top headline signal: Nvidia stopping shipments of approved AI chips to China: Report. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
     },
     {
       "ticker": "GOOGL",
@@ -319,7 +253,7 @@
         "score": 0,
         "magnitude": 0
       },
-      "ai_explanation": "Top headline signal: AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?. Main topic cluster: Openai. This is an educational summary, not financial advice."
+      "ai_explanation": "Top headline signal: Nvidia stopping shipments of approved AI chips to China: Report. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
     },
     {
       "ticker": "AMZN",
@@ -330,7 +264,7 @@
         "score": 0,
         "magnitude": 0
       },
-      "ai_explanation": "Top headline signal: AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?. Main topic cluster: Openai. This is an educational summary, not financial advice."
+      "ai_explanation": "Top headline signal: Nvidia stopping shipments of approved AI chips to China: Report. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
     },
     {
       "ticker": "META",
@@ -341,7 +275,7 @@
         "score": 0,
         "magnitude": 0
       },
-      "ai_explanation": "Top headline signal: AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?. Main topic cluster: Openai. This is an educational summary, not financial advice."
+      "ai_explanation": "Top headline signal: Nvidia stopping shipments of approved AI chips to China: Report. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
     }
   ],
   "disclaimer": "Educational use only. Not financial advice."
