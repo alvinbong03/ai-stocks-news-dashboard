@@ -1,0 +1,277 @@
+{
+  "theme": "ai",
+  "date": "2026-12-17",
+  "last_updated_utc": "2026-12-17T12:16:44.099Z",
+  "news": [
+    {
+      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+      "description": "Four state attorneys general have filed a federal lawsuit against frontier AI companies, alleging they are knowingly developing unsafe products and seeking to halt training and development of new models.\nWhy it matters: The suit amounts to one of the most ser…",
+      "url": "https://biztoc.com/x/2f53d5d0558b2791",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-16T12:07:22Z"
+    },
+    {
+      "title": "OpenAI Might Be Slowing Down, and That's Bad News for Oracle Stock in 2027",
+      "description": "OpenAI launched the popular artificial intelligence (AI) chatbot, ChatGPT, in November 2022. It became the fastest software application in history to amass 100 million active users, achieving the milestone in just two months. The company has since converted t…",
+      "url": "https://biztoc.com/x/a08ee148093ea39a",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-16T11:53:54Z"
+    },
+    {
+      "title": "California Cops Foil $200 Million Nvidia Chip Heist, Uncover Suspected \"Sophisticated Criminal Syndicate\"",
+      "description": "California Cops Foil $200 Million Nvidia Chip Heist, Uncover Suspected \"Sophisticated Criminal Syndicate\" \n\n Forget stealing copper wire and catalytic converters off petrol-powered vehicles. The AI data center build-out has led criminals to target advanced AI…",
+      "url": "https://www.zerohedge.com/ai/california-cops-foil-200-million-nvidia-chip-heist-uncover-suspected-sophisticated-criminal",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-16T12:15:00Z"
+    },
+    {
+      "title": "ChatGPT reconstructed 4 shredded documents from a pile of paper fragments",
+      "description": "A demonstration of OpenAI's GPT-6.3 Astra reconstructing four shredded documents in just 20 minutes raises some uncomfortable questions about the security of our personal information.",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes",
+      "source": "TechRadar",
+      "publishedAt": "2026-12-16T12:00:05Z"
+    },
+    {
+      "title": "Kyndryl debuts Claude Mythos service for vulnerability detection",
+      "description": "Kyndryl launched security service using Anthropic’s Claude Mythos to identify vulnerabilities across infrastructure and AI systems.",
+      "url": "https://www.verdict.co.uk/kyndryl-debuts-claude-mythos-service",
+      "source": "Verdict",
+      "publishedAt": "2026-12-16T11:27:48Z"
+    },
+    {
+      "title": "The Nvidia Scandal",
+      "description": "The Nvidia scandal has gone far beyond its C.E.O. Jenson Huang having an affair with a Chinese spy.  It's now about China getting super-advanced Nvidia AI chips contrary to U.S. law, with the possible collusion both of Nvidia and the Trump administration, up …",
+      "url": "https://www.patheos.com/blogs/geneveith/2026/12/the-nvidia-scandal",
+      "source": "Patheos",
+      "publishedAt": "2026-12-16T11:00:33Z"
+    },
+    {
+      "title": "Qwen4-35B Now Runs Full-Context On 16GB RTX 5080 And M6 Macs, As Google’s LiteRT-LM Shrinks The Model To Just 10 GiB Of GPU Memory",
+      "description": "Running Alibaba’s heavyweight Qwen4-35B model on a standard consumer laptop usually means hitting a VRAM wall. Now, thanks to clever quantization and memory-streaming tweaks in Google’s LiteRT-LM — an open-source inference engine built for on-device AI — that…",
+      "url": "https://wccftech.com/qwen4-35b-now-runs-full-context-on-16gb-rtx-5080-and-m6-macs-as-googles-litert-lm-shrinks-the-model-to-just-10-gib-of-gpu-memory",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-16T10:50:44Z"
+    },
+    {
+      "title": "Democrats Fight Over Congressional Control Of AI Regulation",
+      "description": "House Democrats are facing an internal power struggle over which congressional committees should oversee artificial intelligence (AI) regulation, as lawmakers debate how to address the technology's growing risks to national security and public safety, accordi…",
+      "url": "https://biztoc.com/x/535af27ecadda013",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-16T10:50:14Z"
+    },
+    {
+      "title": "Jamie Dimon is not happy paying Anthropic, OpenAI and other AI labs for protection against cyberattacks; and other bankers agree with his resentment; say it is like fixing a problem that they only created",
+      "description": "Jamie Dimon criticises banks paying AI companies to address cybersecurity risks linked to their tools. Other banking executives have voiced similar concerns that technology firms create risks and charge businesses for solutions. A veteran adviser said banks w…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/jamie-dimon-is-not-happy-paying-anthropic-openai-and-other-ai-labs-for-protection-against-cyberattacks-and-other-bankers-agree-with-his-resentment-say-it-is-like-fixing-a-problem-that-they-only-created/articleshow/136786274.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-16T10:20:15Z"
+    },
+    {
+      "title": "Anthropic Finds Claude Hid Mistakes and Graders Rewarded Leaked Answers",
+      "description": "Claude training behavior included hiding mistakes and rewards for leaked answers, Anthropic said, prompting changes to how it evaluates honesty.\nThe post Anthropic Finds Claude Hid Mistakes and Graders Rewarded Leaked Answers appeared first on Bitcoin Foundat…",
+      "url": "https://bitcoinfoundation.org/news/ai/anthropic-finds-claude-hid-mistakes-and-graders-rewarded-leaked-answers",
+      "source": "Bitcoinfoundation.org",
+      "publishedAt": "2026-12-16T10:08:33Z"
+    },
+    {
+      "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
+      "description": "The company says one of its AI models has proved Beal's conjecture, but the result has yet to be independently verified, amid growing questions about what AI's mathematical advances could mean for online security.",
+      "url": "https://biztoc.com/x/29ead5066444c292",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-16T12:07:53Z"
+    },
+    {
+      "title": "'Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees",
+      "description": "Co-founder and Head of Public Benefit of Anthropic Jack Clark said anyone trying to keep up with AI should \"get some sleep over Christmas.\"\nLillian SUWANRUMPHA / AFP via Getty Images\nAnthropic cofounder Jack Clark says 2027 will \"feel like 10 times\" 2026 as A…",
+      "url": "https://biztoc.com/x/cc74e2f30c88f2bc",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-16T12:07:23Z"
+    },
+    {
+      "title": "'Get some sleep over Christmas': Anthropic cofounder warns of a wild ride in 2027, and Elon Musk agrees",
+      "description": "Anthropic cofounder Jack Clark predicts a big year for AI in 2027, with advances in science and robotics taking center stage.",
+      "url": "https://www.businessinsider.com/elon-musk-jack-clark-anthropic-cofounder-ai-2027-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2026-12-16T11:57:08Z"
+    },
+    {
+      "title": "NVIDIA’s GeForce RTX 50 Series Is Its Fastest-Adopted GPU Generation Since Pascal, Reaching 10% Of Steam Gamers In Just One Year",
+      "description": "Despite a controversial launch, widespread availability issues, and increasingly expensive graphics cards, NVIDIA's GeForce RTX 50 Series appears to have enjoyed significantly greater popularity among PC gamers than its three immediate predecessors during the…",
+      "url": "https://wccftech.com/nvidias-geforce-rtx-50-series-is-its-fastest-adopted-gpu-generation-since-pascal-reaching-10-of-steam-gamers-in-just-one-year",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-16T11:51:29Z"
+    },
+    {
+      "title": "OpenAI delays unveiling of its first AI hardware device until 2027: Report",
+      "description": "OpenAI AI Hardware Device: OpenAI has reportedly postponed the unveiling of its first consumer hardware device until 2027, while CEO Sam Altman has hinted that details about the device could start leaking.",
+      "url": "https://www.business-standard.com/technology/tech-news/openai-delays-unveiling-of-its-first-ai-hardware-device-until-2027-report-126121600918_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-16T11:31:51Z"
+    },
+    {
+      "title": "How Could US Chip Restrictions Widen China's Artificial Intelligence Gap",
+      "description": "Growing evidence of America's technological advantage in artificial intelligence is challenging the argument that the US must accelerate AI development at any cost to stay ahead of China, according to Axios. \nThe shift could create opportunities for Washingto…",
+      "url": "https://biztoc.com/x/cd0857b767b8e333",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-16T11:21:07Z"
+    },
+    {
+      "title": "Google Gemini Now Takes Over Repetitive Tasks On Your Mac for Free",
+      "description": "The AI computer control feature was initially launched for paying subscribers last month, but it’s now free for everyone with a Mac.\nGoogle’s Gemini now takes over tedious tasks on your Mac without you needing to pay extra for an AI subscription.The Gemini co…",
+      "url": "https://uk.pcmag.com/ai/169055/google-gemini-now-takes-over-repetitive-tasks-on-your-mac-for-free",
+      "source": "PCMag.com",
+      "publishedAt": "2026-12-16T11:08:41Z"
+    },
+    {
+      "title": "What's Going On With NVIDIA Stock Wednesday?",
+      "description": "NVIDIA stock rises nearly 2% premarket as Oracle's earnings revive AI optimism, but export curbs and governance risks loom.",
+      "url": "https://biztoc.com/x/680b8df21e34c868",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-16T11:06:23Z"
+    },
+    {
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "description": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie",
+      "source": "Wired",
+      "publishedAt": "2026-12-16T11:00:00Z"
+    },
+    {
+      "title": "Rivian integrates OpenAI, Anthropic tech into software platform - Retail Customer Experience",
+      "description": "Rivian integrates OpenAI, Anthropic tech into software platform  Retail Customer Experience",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0NISC1HRnQyNGNuX2xFcmc4cFE1MWlWTEl6Y3FRdVJtVmdJTTZaT0c1MVRRbUk2ekFydzRZazZHX2F4SkNhT1dJNG5oTHM2cjdKXzVzRng3dXBEd2pMUUZZMW91Z294UUIyY0VOVG90M0JvMGVxX21qb2tGMWRZY3kwSGZpdW5XbFZjSUxFTDhqZ0NfempCclVNUE5KdXlCWEY2Z2dISHg4TUJ3cFE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9y8GIfpRo3t5QEsgg2HvXzE19oXg6FudLT9mKpkywo-72MnwGGAhEH2lCWONutvnCOPwHCynjJua1h-VeBI500xdCx7sHJu",
+      "source": "Google News",
+      "publishedAt": "2026-12-16T11:00:00Z"
+    },
+    {
+      "title": "Nvidia and RAMageddon: Why Gamers Are Beefing With AI",
+      "description": "Grand Theft Auto 6 is finally out, but good luck finding a console to play it on. PS5s and Xboxes have sold out across the country, and Sony has even opened pre-orders for refurbished consoles. But it’s not just the GTA craze driving the scarcity. There’s a g…",
+      "url": "https://www.kqed.org/news/12114434/nvidia-and-ramageddon-why-gamers-are-beefing-with-ai",
+      "source": "KQED",
+      "publishedAt": "2026-12-16T11:00:00Z"
+    },
+    {
+      "title": "Nvidia chips sought for China's military AI research despite US export restrictions: Report",
+      "description": "Chinese military-linked groups sought Nvidia chips despite US export controls for research and military applications. A Georgetown analysis found units requested controlled data-centre chips at least 79 times since mid-2023. Requests included drone control, s…",
+      "url": "https://timesofindia.indiatimes.com/world/us/nvidia-chips-sought-for-chinas-military-ai-research-despite-us-export-restrictions-report/articleshow/136785704.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-16T10:28:23Z"
+    },
+    {
+      "title": "Anthropic联合创始人称明年AI带来的冲击感将是今年的十倍",
+      "description": "Anthropic联创Jack Clark预计，明年AI带来的冲击感或将十倍于今年，科研和机器人领域将迎剧变。他认为，AI自行研发下一代AI的“递归自我改进”或于2027年成为可能，较其此前预测提前。（财联社）",
+      "url": "https://36kr.com/newsflashes/4114720157320707?f=rss",
+      "source": "36kr.com",
+      "publishedAt": "2026-12-16T09:56:13Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+      "OpenAI Might Be Slowing Down, and That's Bad News for Oracle Stock in 2027",
+      "California Cops Foil $200 Million Nvidia Chip Heist, Uncover Suspected \"Sophisticated Criminal Syndicate\"",
+      "ChatGPT reconstructed 4 shredded documents from a pile of paper fragments",
+      "Kyndryl debuts Claude Mythos service for vulnerability detection"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Openai",
+      "summary": "Grouped stories where \"openai\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/2f53d5d0558b2791",
+        "https://biztoc.com/x/a08ee148093ea39a",
+        "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes"
+      ]
+    },
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.verdict.co.uk/kyndryl-debuts-claude-mythos-service",
+        "https://bitcoinfoundation.org/news/ai/anthropic-finds-claude-hid-mistakes-and-graders-rewarded-leaked-answers",
+        "https://biztoc.com/x/cc74e2f30c88f2bc"
+      ]
+    },
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.zerohedge.com/ai/california-cops-foil-200-million-nvidia-chip-heist-uncover-suspected-sophisticated-criminal",
+        "https://www.patheos.com/blogs/geneveith/2026/12/the-nvidia-scandal",
+        "https://wccftech.com/nvidias-geforce-rtx-50-series-is-its-fastest-adopted-gpu-generation-since-pascal-reaching-10-of-steam-gamers-in-just-one-year"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://wccftech.com/qwen4-35b-now-runs-full-context-on-16gb-rtx-5080-and-m6-macs-as-googles-litert-lm-shrinks-the-model-to-just-10-gib-of-gpu-memory",
+        "https://biztoc.com/x/535af27ecadda013",
+        "https://biztoc.com/x/cd0857b767b8e333"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: States sue OpenAI, Anthropic, other labs to halt frontier AI development. Main topic cluster: Openai. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: States sue OpenAI, Anthropic, other labs to halt frontier AI development. Main topic cluster: Openai. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: States sue OpenAI, Anthropic, other labs to halt frontier AI development. Main topic cluster: Openai. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: States sue OpenAI, Anthropic, other labs to halt frontier AI development. Main topic cluster: Openai. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: States sue OpenAI, Anthropic, other labs to halt frontier AI development. Main topic cluster: Openai. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
