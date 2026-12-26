@@ -1,0 +1,361 @@
+{
+  "theme": "semiconductors",
+  "date": "2026-12-26",
+  "last_updated_utc": "2026-12-26T12:21:05.414Z",
+  "news": [
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it — his post about being willing to come back signaled hi…",
+      "url": "https://biztoc.com/x/ec55d56075396b6b",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T12:09:35Z"
+    },
+    {
+      "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
+      "description": "Recent developments in the AI chip market have seen significant changes in financial practices among major players, with Nvidia reportedly offering extended payment terms to key clients like Amazon and Meta for their high-end AI chips. These terms have grante…",
+      "url": "https://biztoc.com/x/fe314856828e6255",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T12:09:18Z"
+    },
+    {
+      "title": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+      "description": "President Donald Trump said he’ll sign the bipartisan bill passed by Congress designed to keep the United States’ most powerful AI chips out of the hands of adversaries. NBC’s Julie Tsirkin reports for TODAY.",
+      "url": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+      "source": "TODAY",
+      "publishedAt": "2026-12-25T12:05:44Z"
+    },
+    {
+      "title": "A sixteen-year-old laptop, MX Linux, much rejoicing",
+      "description": "I have some most excellent news for you. Behold, an extremely enthusiastic article about the installation and use of the MX Linux 25.3 Infinity Linux distribution with Xfce desktop on a 16-year-old HP Pavilion dv6 laptop, including full-disk encryption config…",
+      "url": "https://www.dedoimedo.com/computers/hp-pavilion-16-years-mx-linux.html",
+      "source": "Dedoimedo.com",
+      "publishedAt": "2026-12-25T12:00:00Z"
+    },
+    {
+      "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker",
+      "description": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-25T12:00:00Z"
+    },
+    {
+      "title": "Beijing 'Mouthpiece' Media Warns Trump's Nvidia Chip Crackdown Will Backfire",
+      "description": "Beijing 'Mouthpiece' Media Warns Trump's Nvidia Chip Crackdown Will Backfire \n\n The Chinese Communist Party's flagship newspaper has responded to President Trump's imminent signing of a sweeping Nvidia chip bill that restricts China's access to advanced AI ch…",
+      "url": "https://www.zerohedge.com/geopolitical/beijing-newspaper-warns-trumps-nvidia-chip-crackdown-will-backfire",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-25T11:57:29Z"
+    },
+    {
+      "title": "Is Nvidia Stock a Buy Right Now?",
+      "description": "Shares of Nvidia (NASDAQ:NVDA) are down 28% this year, even as demand for the company's artificial intelligence (AI) chips continues to grow at an extraordinary rate. You may be wondering whether there's an opportunity in Nvidia stock at this price, but the a…",
+      "url": "https://biztoc.com/x/81da7d90bc8427c8",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T11:54:28Z"
+    },
+    {
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
+      "description": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-25T11:44:57Z"
+    },
+    {
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+      "description": "Markets in Hong Kong, Seoul and several other Asian financial hubs were closed for Christmas, leaving investors with few chances to react to the latest developments.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-25T11:26:04Z"
+    },
+    {
+      "title": "Singapore set to charge Megaspeed over chip diversion",
+      "description": "Singapore is set to file criminal charges against the Southeast Asia-based company at the heart of a scandal over US chips being diverted to China, a controversy that has drastically ramped up hawkishness in Washington towards Beijing and intensified fears of…",
+      "url": "https://biztoc.com/x/35902fe31e3b3cd5",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T11:23:14Z"
+    },
+    {
+      "title": "$649.99 Lenovo Yoga 7i 2-in-1 16\" 2K Touchscreen Laptop Intel Core Ultra 5 226V 16GB RAM 512GB SSD Backlit Keyoard Copilot+ PC - Luna Grey",
+      "description": "https://www.bestbuy.com/product/l...JJGSHC4F9F",
+      "url": "https://slickdeals.net/f/20587020-649-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-backlit-keyoard-copilot-pc-luna-grey",
+      "source": "Slickdeals.net",
+      "publishedAt": "2026-12-25T11:21:21Z"
+    },
+    {
+      "title": "Issue 369: 2027 DSF Board Election Results",
+      "description": "News\n2027 DSF Board Election Results\nCongratulations to Jeff Triplett, Daniele Procida, Abigail Afi Gbadago, Will Vincent, and Paolo Melchiorre, elected to the 2027 DSF Board, and thanks to outgoing members Tom Carrick and Jacob Kaplan-Moss. Turnout reached 6…",
+      "url": "https://django-news.com/archive/issue-369-2027-dsf-board-election-results",
+      "source": "Django-news.com",
+      "publishedAt": "2026-12-25T11:21:19Z"
+    },
+    {
+      "title": "Trump Bows to DC Reality: I'll Sign the Chips Bill",
+      "description": "President Trump is poised to put his name on a bill he doesn't much like. He said Thursday that he'll sign legislation tightening controls on exports of high-end chips to US adversaries, even as he warned it could hurt the industry and spark fresh friction wi…",
+      "url": "https://www.newser.com/story/402279/trump-bows-to-dc-reality-ill-sign-the-chips-bill.html",
+      "source": "Newser",
+      "publishedAt": "2026-12-25T11:20:15Z"
+    },
+    {
+      "title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
+      "description": "Oppo has launched the Reno17 F in Indonesia, succeeding the Reno16 F that arrived globally in July. Anyone hoping for a major overhaul will be disappointed, as the hardware changes are modest this time around.\n\nThe Reno17 F has a 6.57-inch AMOLED display with…",
+      "url": "https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php",
+      "source": "GSMArena.com",
+      "publishedAt": "2026-12-25T11:11:02Z"
+    },
+    {
+      "title": "Canadian billionaire Kevin O'Leary does not agree with US banning chips export to China; suggests which chips companies should be allowed to sell; says: America needs to focus its attention on ...",
+      "description": "O’Leary cautioned that banning semiconductor exports to China could push Beijing to develop rival technologies. He supported selling older chips while safeguarding advanced processors, keeping China dependent on US technology. Trump said Washington would prot…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-25T11:10:22Z"
+    },
+    {
+      "title": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
+      "description": "Key Takeaways\n- Bloomberg reports that Google's TPU chips are now seen as a serious rival to Nvidia's. Victoria Greene of G Squared Private Wealth said on CNBC that they \"could be the new AWS,\" the business that earned Amazon nearly two-thirds of its operatin…",
+      "url": "https://biztoc.com/x/06ad535e27dd80cd",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T11:07:52Z"
+    },
+    {
+      "title": "2026 In 20 Crazy Market Stats That Never Happened Before",
+      "description": "2026 In 20 Crazy Market Stats That Never Happened Before\n\n Pull up a one-year chart of the S&P 500 on New Year's Eve and 2026 will look like a year in which not much happened. The index is up 6.7% through Friday, a little better than cash and a little worse t…",
+      "url": "https://www.zerohedge.com/markets/2026-20-crazy-market-stats-never-happened",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-25T11:00:00Z"
+    },
+    {
+      "title": "How Pope Leo XIV Filled the Vacuum of Moral Authority",
+      "description": "Earlier this year, the United States “celebrated” its 250th birthday. I say “celebrated” because it did not feel like much of a celebration. In addition to his other crimes, President Donald Trump personally commandeered the resources and events that Congress…",
+      "url": "https://newrepublic.com/article/219341/pope-leo-xiv-citizen-year",
+      "source": "The New Republic",
+      "publishedAt": "2026-12-25T11:00:00Z"
+    },
+    {
+      "title": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures",
+      "description": "China has warned of “resolute countermeasures” if US President Donald Trump signs and implements a new law tightening semiconductor export controls on Beijing. Trump has said he will sign the legislation but retain discretion over which chips can be sold. Chi…",
+      "url": "https://m.economictimes.com/news/international/business/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/articleshow/137038593.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-25T10:54:35Z"
+    },
+    {
+      "title": "資誠高層與黃仁勳在台上共飲威士忌　引發審計疑慮",
+      "description": "（中央社紐約25日綜合外電報導）輝達（Nvidia）執行長黃仁勳爆出婚外情前不久，負責審計輝達財報的資誠會計師事務所（PwC）主管傳出在數百名同事前與黃仁勳暢飲威士忌，令輝達和資誠的關係受到檢視。",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_291efc32-6b17-404d-9482-c839d8b45d4b",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-25T10:54:08Z"
+    },
+    {
+      "title": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
+      "description": "Nvidia's credit rating cut has thrown a spotlight on something investors rarely read about in earnings slides, the quiet web of guarantees and vendor financing that helps power AI data centers and neocloud infrastructure. Those contingent promises can become …",
+      "url": "https://biztoc.com/x/b500a1cacf6aee20",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T10:52:56Z"
+    },
+    {
+      "title": "China urges Trump to block US chip bill, warns of 'resolute' countermeasures",
+      "description": "China on Friday urged US President Donald Trump not to sign the sweeping legislation that would further restrict Beijing's access to powerful computing chips and warned of resolute countermeasures if it is implemented.",
+      "url": "https://www.thehindubusinessline.com/news/world/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856189.ece",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-25T10:52:56Z"
+    },
+    {
+      "title": "MP Materials Sank on the China Truce. Trump’s Pledge to Sign the Chip Bill Could Reverse That",
+      "description": "Key Takeaways\n- MP Materials fell more than 5% on the morning of Dec. 24 after the US and China extended their trade truce by six months. It then reversed to close up 3.7%, and USA Rare Earth closed higher too.\n- The turn came after President Trump said he'll…",
+      "url": "https://biztoc.com/x/5f60d5ad7ccdfe53",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T10:52:35Z"
+    },
+    {
+      "title": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
+      "description": "Fresh limits on China's access to elite U.S. AI chips have jolted the market's view of where future computing power gets built and who supplies it. Money can shift quickly when one of the world's biggest buyers faces new restrictions, and that can reward inve…",
+      "url": "https://biztoc.com/x/e5135a1ba298d1a2",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T10:52:19Z"
+    },
+    {
+      "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+      "description": "In 2023, Wall Street analyst Michael Hartnett coined the term \"Magnificent Seven\" to describe a group of technology stocks that consistently outperformed the rest of the market. They are Nvidia, Apple, Microsoft, Amazon, Alphabet, Meta Platforms (NASDAQ:META)…",
+      "url": "https://biztoc.com/x/8b387443c0d10f3e",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T10:06:11Z"
+    },
+    {
+      "title": "Merry Christmas!",
+      "description": "Art by my friend Bryan Greaves (no relation) who was an Intel Analyst at 5th Group during Desert Storm.",
+      "url": "https://soldiersystems.net/2026/12/25/merry-christmas-10",
+      "source": "Soldiersystems.net",
+      "publishedAt": "2026-12-25T10:00:00Z"
+    },
+    {
+      "title": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
+      "description": "Key Takeaways\n- Nvidia's George Grigorev said on the MTS podcast that Nvidia will release a flagship model of about 2 trillion parameters, 100 billion of them active, later next year.\n- The model puts Nvidia up against Anthropic and Alphabet, two AI model mak…",
+      "url": "https://biztoc.com/x/b9e9a044e898f567",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T09:35:31Z"
+    },
+    {
+      "title": "CyberPowerPC Gaming Desktop: Ryzen 7 8700F, 16GB DDR5, 1TB SSD, RX 7700 16GB GPU $945 + Free Ship to Store",
+      "description": "Best Buy has CyberPowerPC Gaming PC Desktop (GMA6000BSTV5) on clearance for $944.99. Select free ship to store option where stock permits.\n\nThanks to community member Dr.W for finding this deal\n\nNote,",
+      "url": "https://slickdeals.net/f/20586399-cyberpowerpc-gaming-desktop-ryzen-7-8700f-16gb-ddr5-1tb-ssd-rx-7700-16gb-gpu-945-free-ship-to-store",
+      "source": "Slickdeals.net",
+      "publishedAt": "2026-12-25T09:28:28Z"
+    },
+    {
+      "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no-export pledge while buying graphic card",
+      "description": "At the centre of Nvidia Vice President Sunny Madra's X post is GeForce RTX5090, which Nvidia calls “the most powerful GeForce GPU ever made.” It can also tackle the most advanced models and most challenging creative workloads with unprecedented AI horsepower.",
+      "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-25T09:22:29Z"
+    },
+    {
+      "title": "LG unveils lightweight 17-inch laptop with up to 26.5 hours of battery life and Intel Core Ultra X9 processor",
+      "description": "LG has announced a new Gram Pro laptop with a 17-inch IPS display and Intel Core Ultra X9 processor. The 17-inch model weighs just 1.54 kg (3.39 lb) and offers up to 26.5 hours of battery life.",
+      "url": "https://www.notebookcheck.net/LG-unveils-lightweight-17-inch-laptop-with-up-to-26-5-hours-of-battery-life-and-Intel-Core-Ultra-X9-processor.1488342.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-12-25T09:22:00Z"
+    },
+    {
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+      "description": "Asian markets were mixed Friday as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays keeping trade volumes thin.\nThe caution came despite gains on Wall Street overnig…",
+      "url": "https://biztoc.com/x/a7fae4b431d5a0bd",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T09:19:41Z"
+    },
+    {
+      "title": "GMKtec set to update Evo mini PC lineup with next-generation AMD APUs at CES 2027",
+      "description": "Alongside the upcoming Neo X3 and X6, GMKtec is also preparing to update a few members of its existing high-end mini PC lineup with next-generation AMD APUs. However, details remain scarce for now.",
+      "url": "https://www.notebookcheck.net/GMKtec-set-to-update-Evo-mini-PC-lineup-with-next-generation-AMD-APUs-at-CES-2027.1487635.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-12-25T09:17:00Z"
+    },
+    {
+      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
+      "description": "Investing.com-- The Chinese yuan weakened on Friday as Beijing's objection to new U.S. chip export laws sparked concerns over renewed trade tensions between the world's largest economies.\nThe yuan's USD/CNY offshore pair rose 0.1% to 6.6838 yuan by 02:49 ET (…",
+      "url": "https://biztoc.com/x/d5d5dfb33cb25cdb",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T09:04:12Z"
+    },
+    {
+      "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+      "description": "Google Security disclosed a backdoor in anacron, a Linux job scheduler packaged by Debian, that can run one specific payload as root. Affected versions reached Kali Linux and shipped with Ubuntu 26.10 Desktop. Debian's stable releases and Ubuntu's LTS release…",
+      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
+      "source": "Tenable.com",
+      "publishedAt": "2026-12-25T08:58:32Z"
+    },
+    {
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "description": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-25T08:54:51Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Jensen Huang and the dark side of the founder myth",
+      "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
+      "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
+      "A sixteen-year-old laptop, MX Linux, much rejoicing",
+      "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/ec55d56075396b6b",
+        "https://biztoc.com/x/fe314856828e6255",
+        "https://www.zerohedge.com/geopolitical/beijing-newspaper-warns-trumps-nvidia-chip-crackdown-will-backfire"
+      ]
+    },
+    {
+      "title": "Chips",
+      "summary": "Grouped stories where \"chips\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
+        "https://biztoc.com/x/35902fe31e3b3cd5",
+        "https://www.newser.com/story/402279/trump-bows-to-dc-reality-ill-sign-the-chips-bill.html"
+      ]
+    },
+    {
+      "title": "Chip",
+      "summary": "Grouped stories where \"chip\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.freemalaysiatoday.com/category/business/2026/12/25/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
+        "https://biztoc.com/x/5f60d5ad7ccdfe53",
+        "https://biztoc.com/x/a7fae4b431d5a0bd"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.dedoimedo.com/computers/hp-pavilion-16-years-mx-linux.html",
+        "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+        "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "TSM",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Jensen Huang and the dark side of the founder myth. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMD",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Jensen Huang and the dark side of the founder myth. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "ASML",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Jensen Huang and the dark side of the founder myth. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "INTC",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Jensen Huang and the dark side of the founder myth. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "QCOM",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Jensen Huang and the dark side of the founder myth. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
