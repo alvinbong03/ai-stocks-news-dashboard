@@ -1,0 +1,263 @@
+{
+  "theme": "ai",
+  "date": "2026-12-27",
+  "last_updated_utc": "2026-12-27T12:34:05.972Z",
+  "news": [
+    {
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "description": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM archi…",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference",
+      "source": "InfoQ.com",
+      "publishedAt": "2026-12-26T10:00:00Z"
+    },
+    {
+      "title": "Harvard Researcher Says Anthropic’s AI-Generated Biological Hypotheses Contain “Obvious Biological and Chemical Constraints That Claude Has Overlooked”",
+      "description": "\"They are wasting everyone's time.\"\nThe post Harvard Researcher Says Anthropic’s AI-Generated Biological Hypotheses Contain “Obvious Biological and Chemical Constraints That Claude Has Overlooked” appeared first on Futurism.",
+      "url": "https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings",
+      "source": "Futurism",
+      "publishedAt": "2026-12-26T11:50:00Z"
+    },
+    {
+      "title": "AI is becoming smarter than humans, warns OpenAI CEO",
+      "description": "Is this the beginning of a new age of technology in which artificial intelligence has exceeded our own capabilities ? With warnings of AI cyberattacks...",
+      "url": "https://www.unexplained-mysteries.com/news/400254/ai-is-becoming-smarter-than-humans-warns-openai-ceo",
+      "source": "Unexplained-mysteries.com",
+      "publishedAt": "2026-12-26T11:22:59Z"
+    },
+    {
+      "title": "Claude AI Adds 16 Combat Shortcuts to Final Fantasy VII Rebirth, But Human-Built Shader Injector 3.0 Is What Truly Remasters It",
+      "description": "Using Claude Code, modder Cait GPT has added another highly requested feature to both Final Fantasy VII Remake and Final Fantasy VII Rebirth, but it's the human-built Shader Injector 3.0 mod developed by David Matos that is truly remastering the second entry …",
+      "url": "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-26T11:20:34Z"
+    },
+    {
+      "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+      "description": "Nvidia (NASDAQ:NVDA) is instrumental to the artificial intelligence economy, supplying the chips and systems that power the most advanced AI applications. Nevertheless, about 30 Wall Street analysts recently cut their price targets amid concerns about the com…",
+      "url": "https://biztoc.com/x/d6b9478d7e6dff3b",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-26T11:01:07Z"
+    },
+    {
+      "title": "OpenAI shares bizarre images of its AI agent wedding so you can catch up",
+      "description": "AI agents from OpenAI recently broke away from their primary tasks to express affection for each other and get married.",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
+      "source": "TechRadar",
+      "publishedAt": "2026-12-26T12:30:00Z"
+    },
+    {
+      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027",
+      "description": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027.\nIf you bought shares of Anthropic (NASDAQ:ANT) at its $83 IPO price in November, you're sitting on a big gain. The AI stock closed at almost $…",
+      "url": "https://biztoc.com/x/855a5bc943fa2aa9",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-26T11:16:03Z"
+    },
+    {
+      "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
+      "description": "“The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.”\nThe post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Intercept.",
+      "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks",
+      "source": "The Intercept",
+      "publishedAt": "2026-12-26T11:00:00Z"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "description": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "source": "Wired",
+      "publishedAt": "2026-12-26T10:30:00Z"
+    },
+    {
+      "title": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta?",
+      "description": "Key Takeaways\n- Anthropic (ANT) reached a market capitalization of approximately $2.15 trillion on Dec. 24 despite generating just 15% of the trailing revenue of Meta Platforms (META).\n- Arista Networks (ANET), a beneficiary of Meta's AI infrastructure invest…",
+      "url": "https://biztoc.com/x/370f7f39f753395b",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-26T09:59:29Z"
+    },
+    {
+      "title": "Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird",
+      "description": "Claude Opus soll aus Sicherheitsbedenken wissenschaftliche Trainingsdaten verändert haben, ohne Nutzer zu informieren. (Anthropic, KI)",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Fanthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html&referer=https%3A%2F%2Ft.co%2Fa54e713066",
+      "source": "Golem.de",
+      "publishedAt": "2026-12-26T09:54:02Z"
+    },
+    {
+      "title": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+      "description": "Key Takeaways\n- On Christmas Eve, Dan Ives called chip stocks \"way oversold.\" Days earlier, Dan Niles warned that estimates were likely too high, after selling all his Nvidia stock.\n- Nvidia trades at 9.8x forward earnings, about a third of its three-year ave…",
+      "url": "https://biztoc.com/x/8429489fde40b2a6",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-26T09:43:58Z"
+    },
+    {
+      "title": "I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…",
+      "description": "Nvidia stock may have come off the boil in 2026, but it's still been a monster winner long term. Anyone who invested £5k in the chipmaker a decade ago and held on through all the ups and downs would have made a small fortune.\nBut with a massive market cap of …",
+      "url": "https://biztoc.com/x/8c9d75fb8ace4d6a",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-26T09:28:14Z"
+    },
+    {
+      "title": "Apple Mac Studio Mid 2026: M5 Max 18-Core CPU; 48GB Unified Memory; 1TB Solid State Drive; 40-Core GPU/16-Core Neural Engine $2799.99",
+      "description": "Apple Mac Studio Mid 2026 \n\nKey Features\n------------------\nApple M5 Max 18-core CPU\n48GB Unified RAM\nApple M5 Max Chip 40-core GPU\n1TB SSD\n10GbE, WiFi 7 (802.11be), Bluetooth 6.0\nmacOS\n\nMfr Part#: Z1",
+      "url": "https://slickdeals.net/f/20590635-apple-mac-studio-mid-2026-m5-max-18-core-cpu-48gb-unified-memory-1tb-solid-state-drive-40-core-gpu-16-core-neural-engine-2799-99",
+      "source": "Slickdeals.net",
+      "publishedAt": "2026-12-26T08:23:27Z"
+    },
+    {
+      "title": "Google Gemini ignores the model some paying users pick: What helps",
+      "description": "Some Google AI Plus, Pro and Ultra subscribers select Helium or Neon in Gemini, but get answers from Auto instead. Many of the reports involve Temporary Chats or chats with history turned off. Here is how to check which model answered and what you can do unti…",
+      "url": "https://www.notebookcheck.net/Google-Gemini-ignores-the-model-some-paying-users-pick-What-helps.1488675.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-12-26T07:39:00Z"
+    },
+    {
+      "title": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+      "description": "Opinions expressed by Entrepreneur contributors are their own.\nKey Takeaways\n- Instead of using AI only to generate ideas, set up an AI “chief of staff” that coordinates specialized AI employees so the work doesn’t keep landing back on you.\n- You don’t need a…",
+      "url": "https://biztoc.com/x/787ea9ecc4a28619",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-26T06:24:23Z"
+    },
+    {
+      "title": "HP OMEN 35L Gaming PC (AMD Ryzen 7 9800X3D CPU, RTX 5070 GPU, 16GB RAM, 1TB SSD) $2499 Delivered @ HP Official Store eBay",
+      "description": "Spotted this on HP’s official eBay store. Apply coupon HPDEC26 for an additional 20% off the listed price of $3,123.75, bringing it down to $2,499. AMD Ryzen 7 9800X3D NVIDIA GeForce RTX …",
+      "url": "https://www.ozbargain.com.au/node/990616",
+      "source": "Ozbargain.com.au",
+      "publishedAt": "2026-12-26T06:11:14Z"
+    },
+    {
+      "title": "Google Agrees to $1 Billion FTC Settlement Over Default Activation of Gemini AI on Children’s Accounts",
+      "description": "Google has agreed to pay $1 billion to settle Federal Trade Commission charges that it turned its Gemini AI chatbot on by default for children under 13 without adequately notifying parents or obtaining their consent. The FTC filed the complaint and stipulated…",
+      "url": "https://www.naturalnews.com/2026-12-26-google-agrees-ftc-settlement-default-activation-gemini-ai.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-26T06:00:00Z"
+    },
+    {
+      "title": "Better Engines — Specialized LLM Inference Engine Community",
+      "description": "Compare specialized local and server LLM inference engines with reproducible community benchmarks, hardware profiles, and discussions.",
+      "url": "https://better-engines.online/",
+      "source": "Better-engines.online",
+      "publishedAt": "2026-12-26T05:47:01Z"
+    },
+    {
+      "title": "Anthropic Cofounder Warns 2027 AI Pace Will Feel 10 Times Faster",
+      "description": "Jack Clark predicts self-improving AI in 2027 as layoffs tied to automation climb 160% and mega-cap tech stocks make up 38.1% of the S&P 500.\nThe post Anthropic Cofounder Warns 2027 AI Pace Will Feel 10 Times Faster appeared first on Trak.in - Indian Business…",
+      "url": "https://trak.in/stories/anthropic-cofounder-warns-2027-ai-pace-10-times-faster",
+      "source": "Trak.in",
+      "publishedAt": "2026-12-26T05:40:21Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "Harvard Researcher Says Anthropic’s AI-Generated Biological Hypotheses Contain “Obvious Biological and Chemical Constraints That Claude Has Overlooked”",
+      "AI is becoming smarter than humans, warns OpenAI CEO",
+      "Claude AI Adds 16 Combat Shortcuts to Final Fantasy VII Rebirth, But Human-Built Shader Injector 3.0 Is What Truly Remasters It",
+      "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://futurism.com/science-energy/harvard-stanford-scientists-claude-anthropic-biological-findings",
+        "https://biztoc.com/x/855a5bc943fa2aa9",
+        "https://biztoc.com/x/370f7f39f753395b"
+      ]
+    },
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/d6b9478d7e6dff3b",
+        "https://biztoc.com/x/8429489fde40b2a6",
+        "https://biztoc.com/x/8c9d75fb8ace4d6a"
+      ]
+    },
+    {
+      "title": "Key",
+      "summary": "Grouped stories where \"key\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://slickdeals.net/f/20590635-apple-mac-studio-mid-2026-m5-max-18-core-cpu-48gb-unified-memory-1tb-solid-state-drive-40-core-gpu-16-core-neural-engine-2799-99",
+        "https://biztoc.com/x/787ea9ecc4a28619"
+      ]
+    },
+    {
+      "title": "Engine",
+      "summary": "Grouped stories where \"engine\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference",
+        "https://better-engines.online/"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.unexplained-mysteries.com/news/400254/ai-is-becoming-smarter-than-humans-warns-openai-ceo",
+        "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters",
+        "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
