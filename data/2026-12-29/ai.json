@@ -1,0 +1,293 @@
+{
+  "theme": "ai",
+  "date": "2026-12-29",
+  "last_updated_utc": "2026-12-29T14:27:28.068Z",
+  "news": [
+    {
+      "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "description": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-28T13:50:00Z"
+    },
+    {
+      "title": "How to get your brand into LLM training data with digital PR",
+      "description": "Learn how to get your brand into LLM training data with digital PR, including robots.txt data from 22 publications and ChatGPT and Claude tests.",
+      "url": "https://www.semrush.com/blog/get-your-brand-into-llm-training-data",
+      "source": "Semrush.com",
+      "publishedAt": "2026-12-28T12:43:00Z"
+    },
+    {
+      "title": "After OpenAI and Anthropic, Google Locks Gemini Out of Code-Breaking",
+      "description": "After OpenAI and Anthropic, Google Locks Gemini Out of Code-Breaking\nOn Sunday, Dec. 27, 2026, Google DeepMind said it has started rolling out safeguards to stop its newest Gemini models, Carbon and Neon, from being used to break widely used encryption. Code-…",
+      "url": "https://biztoc.com/x/aa0be95eff89a4a9",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-28T12:25:11Z"
+    },
+    {
+      "title": "Nvidia Is Reshuffling Its AI Chip Testing Team: Report",
+      "description": "Nvidia is reshuffling its AI chip testing team and expanding Liang Xue’s role as GPU designs grow more complex, Business Insider reports.",
+      "url": "https://biztoc.com/x/110ebc370b77e730",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-28T12:09:38Z"
+    },
+    {
+      "title": "Show HN: MachSTT – Speech-to-text API ($0.01/HR, 0.52s GPU, Rust)",
+      "description": "Hi, I'm Haruki from Tokyo. I develop and run a transcription app in Japan. Fortunately, there are 300,000+ downloads in Japan but transcription cost is so much high using gemini before. So I make my own inference engine with Rust and TensorRT FP8 (on L40S) wh…",
+      "url": "https://machstt.com/",
+      "source": "Machstt.com",
+      "publishedAt": "2026-12-28T13:06:54Z"
+    },
+    {
+      "title": "Why Is NVIDIA Stock Falling Monday?",
+      "description": "NVIDIA stock fell about 3% premarket Monday as tighter U.S. AI chip export rules and strikes on Cuba fueled a tech sell-off.",
+      "url": "https://biztoc.com/x/8cbf3ec42bedee3e",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-28T11:54:28Z"
+    },
+    {
+      "title": "Nvidia may reshuffle AI chip testing unit",
+      "description": "Nvidia Corporation is preparing to reshuffle its engineering unit for testing AI chips, the Business Insider reported on Monday, citing a source briefed on the company's plans.The restructuring is tak...",
+      "url": "https://biztoc.com/x/a0d2c1d38353cb55",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-28T11:23:40Z"
+    },
+    {
+      "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case - The New York Times",
+      "description": "Singapore Charges Megaspeed in Nvidia Chip Diversion CaseThe New York Times Singapore becomes first country to charge Megaspeed in Nvidia chip scandalBBC Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI ChipsWSJ Singapore charges Megaspeed …",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187169638",
+      "source": "Slashdot.org",
+      "publishedAt": "2026-12-28T11:13:06Z"
+    },
+    {
+      "title": "Google Gemini rules get stricter on January 5: What changes",
+      "description": "Google is updating the rules for Gemini and its other AI services. From January 5, 2027, misrepresenting where AI content came from breaks the policy even without intent to deceive, and Google says it can cut off access. We compared the old and new versions t…",
+      "url": "https://www.notebookcheck.net/Google-Gemini-rules-get-stricter-on-January-5-What-changes.1489713.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-12-28T14:00:00Z"
+    },
+    {
+      "title": "Anthropic’s Claude Desktop Caught Probing PCs With Hidden Device Check Module, 153 System Queries Uncovered Before Company Pulls The Plug",
+      "description": "Anthropic is facing yet another controversy, this time over the privacy implications of its Claude Desktop application. An independent reverse-engineering investigation has uncovered a built-in device inspection module capable of gathering a surprisingly exte…",
+      "url": "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-28T13:41:27Z"
+    },
+    {
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "description": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187170264",
+      "source": "Slashdot.org",
+      "publishedAt": "2026-12-28T13:33:41Z"
+    },
+    {
+      "title": "Claude Opus 5.6 has blown me away with its new 3D modeling skills, and I haven't been this impressed by AI in a long time",
+      "description": "Claude's new 3D tool did what FreeCAD and I never could.",
+      "url": "https://www.makeuseof.com/claude-3d-modeling-most-impressive",
+      "source": "MakeUseOf",
+      "publishedAt": "2026-12-28T13:31:17Z"
+    },
+    {
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "description": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-28T13:28:14Z"
+    },
+    {
+      "title": "Bilibili, Strive, Anthropic And Other Big Stocks Moving Lower In Monday’s Pre-Market Session",
+      "description": "U.S. stock futures fell, led by Bilibili and Chinese AI stocks, as chip export controls fueled trade concerns; many tech and crypto stocks declined",
+      "url": "https://biztoc.com/x/e16d507a8a961e93",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-28T13:26:57Z"
+    },
+    {
+      "title": "China warns of countermeasures over proposed US AI chip restrictions",
+      "description": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-28T13:11:35Z"
+    },
+    {
+      "title": "OpenAI could be working on a new Spotify integration that Apple Music is eons away from — you could soon stream music right from ChatGPT",
+      "description": "Spotify and ChatGPT could be joining forces again to develop an in-chat music player.",
+      "url": "https://www.androidcentral.com/apps-software/spotify/openai-could-be-working-on-a-new-spotify-integration-that-apple-music-is-eons-away-from-you-could-soon-stream-music-right-from-chatgpt",
+      "source": "Android Central",
+      "publishedAt": "2026-12-28T12:30:31Z"
+    },
+    {
+      "title": "What Singapore Charging Megaspeed Over $162 Million in Diverted Nvidia Chips Means for Investors",
+      "description": "What Singapore Charging Megaspeed Over $162 Million in Diverted Nvidia Chips Means for Investors\nProsecutors in Singapore brought criminal charges against Megaspeed International on Dec. 28, 2026. Megaspeed is a Singapore-based cloud computing and data center…",
+      "url": "https://biztoc.com/x/832812e93bb36168",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-28T12:25:14Z"
+    },
+    {
+      "title": "US data center permits jumped 83% to 2,080 in 2026, tracker says — nearly half were in Virginia, where the busiest county has paused votes on new projects",
+      "description": "MLQ.ai counts 2,080 US data center permits in 2026, up 83% from 2025, with AWS leading named operators and Virginia leading states.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-28T12:24:33Z"
+    },
+    {
+      "title": "Phantom Blade Zero Modder Unapologetically Uses Claude and Codex To Deliver A Roguelike Tower With 20 Floors Ahead of S-Game’s New Content",
+      "description": "A Phantom Blade Zero modder has unapologetically used Codex, Claude, and prior AI tools to expand the game developed by S-Game on December 26, 2026, with a true roguelike mode ahead of the promised new gameplay content the Chinese development studio confirmed…",
+      "url": "https://wccftech.com/phantom-blade-zero-modder-unapologetically-claude-codex-roguelike-tower-mod",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-28T12:22:25Z"
+    },
+    {
+      "title": "The China AI chip bill will not be signed [Followup]",
+      "description": "<table> <tr><td> </td><td> [link] [7 comments] </td></tr></table>",
+      "url": "https://www.fark.com/comments/14305340/The-China-AI-chip-bill-will-not-be-signed",
+      "source": "Fark.com",
+      "publishedAt": "2026-12-28T12:18:00Z"
+    },
+    {
+      "title": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On Tuesday With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot",
+      "description": "Elon Musk spent much of the past weekend hyping up SpaceX's upcoming models. Now, a prolific tipster with an unblemished track record has chimed in, disclosing that the next Grok release — widely expected to be Grok 4.8 — will likely land on Tuesday with an A…",
+      "url": "https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-28T11:46:54Z"
+    },
+    {
+      "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law",
+      "description": "President Donald Trump says he will not sign a bill restricting China's access to advanced chips but will let it become law, escalating tensions with Beijing and Taiwan.",
+      "url": "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-28T11:40:50Z"
+    },
+    {
+      "title": "America's AI Data Center Backlash",
+      "description": "America's technology companies are spending record sums on AI data centers that most Americans do not want nearby.\nThe December TIPP Poll finds that 58% of Americans oppose the construction of an AI data center in their community and 31% favor it. Eleven perc…",
+      "url": "https://biztoc.com/x/0ac93324a98543a3",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-28T11:38:51Z"
+    },
+    {
+      "title": "Suspected Claude AI Clues Spark Debate Around Stunning Unofficial Final Fantasy VI HD-2D PC Remaster, as Developer Denies Using Any AI in Development",
+      "description": "Following the reveal of an unofficial HD-2D remaster for Chrono Trigger on December 22, 2026, another classic Super Nintendo role-playing game developed by Square Enix, Final Fantasy VI, received a stunning HD-2D overhaul. Although development team Saieno Stu…",
+      "url": "https://wccftech.com/claude-ai-clues-debate-final-fantasy-vi-hd-2d-pc-remaster",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-28T11:32:15Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "How to get your brand into LLM training data with digital PR",
+      "After OpenAI and Anthropic, Google Locks Gemini Out of Code-Breaking",
+      "Nvidia Is Reshuffling Its AI Chip Testing Team: Report",
+      "Show HN: MachSTT – Speech-to-text API ($0.01/HR, 0.52s GPU, Rust)"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
+        "https://biztoc.com/x/110ebc370b77e730",
+        "https://biztoc.com/x/8cbf3ec42bedee3e"
+      ]
+    },
+    {
+      "title": "Chip",
+      "summary": "Grouped stories where \"chip\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/e16d507a8a961e93",
+        "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions",
+        "https://www.fark.com/comments/14305340/The-China-AI-chip-bill-will-not-be-signed"
+      ]
+    },
+    {
+      "title": "2026",
+      "summary": "Grouped stories where \"2026\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/aa0be95eff89a4a9",
+        "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects",
+        "https://wccftech.com/phantom-blade-zero-modder-unapologetically-claude-codex-roguelike-tower-mod"
+      ]
+    },
+    {
+      "title": "Claude",
+      "summary": "Grouped stories where \"claude\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.semrush.com/blog/get-your-brand-into-llm-training-data",
+        "https://wccftech.com/anthropics-claude-desktop-caught-probing-pcs-with-hidden-device-check-module-153-system-queries-uncovered-before-company-pulls-the-plug",
+        "https://www.makeuseof.com/claude-3d-modeling-most-impressive"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://machstt.com/",
+        "https://www.notebookcheck.net/Google-Gemini-rules-get-stricter-on-January-5-What-changes.1489713.0.html",
+        "https://www.androidcentral.com/apps-software/spotify/openai-could-be-working-on-a-new-spotify-integration-that-apple-music-is-eons-away-from-you-could-soon-stream-music-right-from-chatgpt"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
