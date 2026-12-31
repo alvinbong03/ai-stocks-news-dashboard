@@ -1,0 +1,339 @@
+{
+  "theme": "semiconductors",
+  "date": "2026-12-31",
+  "last_updated_utc": "2026-12-31T13:53:01.240Z",
+  "news": [
+    {
+      "title": "NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame",
+      "description": "Just when we thought NVIDIA's SLI (Scalable Link Interface) technology was dead and buried, the PC overclocking community appears to have brought it back to life on NVIDIA's latest Blackwell gaming GPUs, despite their lack of a dedicated multi-GPU interconnec…",
+      "url": "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-30T13:46:23Z"
+    },
+    {
+      "title": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
+      "description": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway\nAt an Arizona ceremony on December 4 to mark the start of construction, the chief executive of TSMC (NYSE:TSM | TSM Price Prediction), C.C. Wei, pointed to ASML (NASDAQ:ASML),…",
+      "url": "https://biztoc.com/x/2d021b39ee5508eb",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:42:53Z"
+    },
+    {
+      "title": "Report: Trump Got Intel in 2025 Alleging Iranian Drones in Cuba",
+      "description": "President Trump was warned more than a year ago about a possible drone threat in his own backyard. Citing three people with direct knowledge, Reuters reports that Israeli intelligence was revealed to Trump by members of his national security team in summer 20…",
+      "url": "https://www.newser.com/story/402480/report-trump-got-intel-in-2025-alleging-iranian-drones-in-cuba.html",
+      "source": "Newser",
+      "publishedAt": "2026-12-30T13:38:00Z"
+    },
+    {
+      "title": "Netanyahu Denies He’s the One Who Passed Trump Intel on Cuba Drones",
+      "description": "Reuters reported Trump was presented with Israeli intelligence during the summer of 2025, shortly after the United States struck Iranian nuclear facilities.\nThe post Netanyahu Denies He’s the One Who Passed Trump Intel on Cuba Drones first appeared on Mediait…",
+      "url": "https://www.mediaite.com/media/news/netanyahu-denies-hes-the-one-who-passed-trump-intel-on-cuba-drones",
+      "source": "Mediaite",
+      "publishedAt": "2026-12-30T13:30:10Z"
+    },
+    {
+      "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+      "description": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides\n\n US futures trade around the unchanged line, most recently rising near session highs in an extremely illiquid session, as traders wait for the Fed minutes at 2pm and try to work …",
+      "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-30T13:28:38Z"
+    },
+    {
+      "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+      "description": "is behind Oracle's (ORCL) $15.7 billion financing deal to purchase Jalapeño chips that Broadcom custom-designed with OpenAI, according to The Information. The reporting contradicts a Semafor report earlier this month that Nvidia (NVDA) was behind the financin…",
+      "url": "https://biztoc.com/x/47f960178b56e7c4",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:27:48Z"
+    },
+    {
+      "title": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter",
+      "description": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter\nOn Dec. 30, 2026, CNBC reported, citing The Information, that Broadcom (NASDAQ:AVGO | AVGO Price Prediction) is lending Oracle (NYSE:ORCL) up to $15.7 billion[1] to buy Jalapeño, OpenAI’…",
+      "url": "https://biztoc.com/x/6f25366e653ca16d",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:27:30Z"
+    },
+    {
+      "title": "AMD Is Up 123% This Year While Intel Is Only Up 56%: Which Is the Better Buy?",
+      "description": "Key Takeaways\n- Advanced Micro Devices (AMD) gained 122.7% in 2026 through December 29, supported by strong data center demand.\n- Intel (INTC) gained 55.8% over the same period, but its fourth-quarter GAAP gross margin forecast of 37.1% threatens its profitab…",
+      "url": "https://biztoc.com/x/3248095875b5a078",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:27:23Z"
+    },
+    {
+      "title": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant’s €3.3 Billion Service Business in the Spotlight",
+      "description": "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant’s €3.3 Billion Service Business in the Spotlight\nPresident Donald Trump said on Dec. 27, 2026 that he would let the Export Controls Modernization Act of 2026 become law without his signatur…",
+      "url": "https://biztoc.com/x/7cfeca25b0585f2e",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:27:17Z"
+    },
+    {
+      "title": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4 — mystery client and application kept under wraps",
+      "description": "Innosilicon put DRAM on top of a logic processor, claims 32 TB/s of memory bandwidth, but does not disclose client or application.",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-30T13:20:00Z"
+    },
+    {
+      "title": "Borrow from Broadcom, lease to OpenAI: Oracle’s up to $15.7 billion loop to buy the ChatGPT maker’s own chips",
+      "description": "Oracle could borrow up to $15.7 billion from Broadcom to buy OpenAI’s custom Jalapeño AI chips and lease them back to the ChatGPT maker.",
+      "url": "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-30T13:18:39Z"
+    },
+    {
+      "title": "NVIDIA SLI Makes Unofficial Return with Dual GeForce RTX 5090 Configuration",
+      "description": "Most of today's PC DIY enthusiasts have long forgotten the era when installing multiple graphics cards was a way to nearly double game FPS using technologies like NVIDIA SLI. This was last possible with the RTX 30-Series \"Ampere,\" which featured an NVLink bri…",
+      "url": "https://www.techpowerup.com/356261/nvidia-sli-makes-unofficial-return-with-dual-geforce-rtx-5090-configuration",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-30T13:13:32Z"
+    },
+    {
+      "title": "Details On Mass - Detail Rendering and Editing by SummonBox Studio",
+      "description": "Details On Mass is a lightweight, GPU-instanced detail placement and rendering system. Populate your worlds with details at scale, without the overhead of individual GameObjects for every instance.⚡ Key Features1. Detail Collection System<ul><li>Manage thousa…",
+      "url": "https://assetstore.unity.com/packages/tools/utilities/details-on-mass-detail-rendering-and-editing-438712",
+      "source": "Unity.com",
+      "publishedAt": "2026-12-30T13:13:09Z"
+    },
+    {
+      "title": "What's Going on With AMD Stock on Wednesday?",
+      "description": "Advanced Micro Devices (NASDAQ: AMD) draws trader attention amid conflicting session notes, tighter U.S. export rules on China chips, and shifting buyer talks around Nvidia.",
+      "url": "https://biztoc.com/x/bb2e63784bec9f54",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:12:24Z"
+    },
+    {
+      "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+      "description": "There are two very different ways to bet on quantum computing, which uses the strange rules of physics to tackle certain problems that ordinary computers struggle with. In one corner is Nvidia (NASDAQ:NVDA), the toolmaker selling picks and shovels to quantum …",
+      "url": "https://biztoc.com/x/2d3b61ff12c2288f",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:12:11Z"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nNvidia funded an explosion of AI companies — now it might leave them hanging\nNeoclouds looming on the horizon.…",
+      "url": "https://biztoc.com/x/793a3c8d4cb8d06d",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T13:12:05Z"
+    },
+    {
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "description": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
+      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "source": "Theregister.com",
+      "publishedAt": "2026-12-30T13:11:00Z"
+    },
+    {
+      "title": "Show HN: Open-source formal property verification(FPV) for chip design",
+      "description": "We are adding formal property checking support through SVA to kepler-formal, our Apache 2 open source formal verification tool for chip design.Built for scaling to industrial grade designs and support advanced R&D projects in addition to automatic flows such …",
+      "url": "https://github.com/keplertech/kepler-formal",
+      "source": "Github.com",
+      "publishedAt": "2026-12-30T13:08:08Z"
+    },
+    {
+      "title": "US Stock Market live: Nasdaq, S&P 500 futures edge higher as chip stocks recover; Fed minutes in focus",
+      "description": "Dow Jones | Nasdaq | S&P 500 Live: US stock futures edge higher as semiconductor stocks recover, with Broadcom, AMD, Intel and Nvidia gaining. Investors remain cautious over AI spending concerns, chip export curbs and geopolitical tensions, while the Federal …",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-30T13:06:47Z"
+    },
+    {
+      "title": "The Ultra-Rich Women in Tech Looking for Love",
+      "description": "As the Nvidia scandal continues to raise flags about power and intimacy, some very successful women are asking another question: Is there anyone left to date?",
+      "url": "https://www.cosmopolitan.com/relationships/a74774138/the-ultra-rich-women-dating-nvidia",
+      "source": "Cosmopolitan.com",
+      "publishedAt": "2026-12-30T13:00:00Z"
+    },
+    {
+      "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "description": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-30T13:00:00Z"
+    },
+    {
+      "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+      "description": "Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU.",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-30T12:40:00Z"
+    },
+    {
+      "title": "Cigna (NYSE:CI) Advances on the S&P Index as Defensive Health Stocks Stay Firm",
+      "description": "Cigna finished Tuesday above its Christmas Eve close as health care stayed firm while chip stocks fell.",
+      "url": "https://kalkinemedia.com/us/stocks/healthcare/cigna-nyseci-advances-on-the-sp-index-as-defensive-health-stocks-stay-firm",
+      "source": "Kalkine Media",
+      "publishedAt": "2026-12-30T12:36:39Z"
+    },
+    {
+      "title": "Oracle CFO Hilary Maxson told investors the company won't raise more money for AI data centres till 2030; now it is borrowing $15.7 billion from Broadcom to buy OpenAI chips, and if it fails to repay, Broadcom will...",
+      "description": "Oracle is set to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips, according to a report. The loan comes to light weeks after Oracle CFO Hilary Maxson told investors that the company's AI data centre buildout was fully funded …",
+      "url": "https://timesofindia.indiatimes.com/technology/technology-news/oracle-cfo-hilary-maxson-told-investors-the-company-wont-raise-more-money-for-ai-data-centres-till-2030-now-it-is-borrowing-15-7-billion-from-broadcom-to-buy-openai-chips-and-if-it-fails-to-repay-broadcom-will-/articleshow/137170923.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-30T12:34:22Z"
+    },
+    {
+      "title": "SK Hynix To Spend $6.9 Billion on ASML Equipment as AI Chip Demand Surges",
+      "description": "SK Hynix will buy $6.94B in ASML DUV lithography tools through 2028 to expand memory-chip capacity for rising AI demand.",
+      "url": "https://biztoc.com/x/819e837f23dc9c89",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T12:27:08Z"
+    },
+    {
+      "title": "What Next For Astera Labs Stock After The Drop?",
+      "description": "Astera Labs stock fell 5.3% on Tuesday, December 29, a day the S&P 500 slipped 0.3%. The earnings calendar and S&P index releases showed nothing for the company from December 26 to December 29, and it filed nothing with the SEC on December 28. Chip stocks fel…",
+      "url": "https://biztoc.com/x/db5a67cedc34708e",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T12:26:43Z"
+    },
+    {
+      "title": "Wall Street looks for clues on next rate hike",
+      "description": "Hello and welcome to today's edition of the Briefing Room.\nStock futures are hovering above the flatline as the Santa rally loses steam and traders brace for the release of the Federal Reserve minutes.\nA report about the company that is providing funding for …",
+      "url": "https://biztoc.com/x/ab10ed2f23d58661",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T12:25:55Z"
+    },
+    {
+      "title": "The 10 business leaders who defined 2026",
+      "description": "Nvidia CEO Jensen Huang has made major headlines in 2026.\nAlex WROBLEWSKI / AFP via Getty Images\nThere were some business leaders this year who well and truly dominated the news cycle.\n2026 was a year of firsts, including the first time someone was worth a tr…",
+      "url": "https://biztoc.com/x/857ef5f955f83647",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T12:25:43Z"
+    },
+    {
+      "title": "Jensen Huang makes a $126 million move with his Nvidia stock",
+      "description": "Most people give at Christmas with a credit card. The very rich tend to give with stock.\nThe reason is simple. Cash is money you have already paid tax on. Shares that have climbed for decades carry a large gain that has never been taxed, and the rules let don…",
+      "url": "https://biztoc.com/x/9d9805ab04e9c73c",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-30T12:10:29Z"
+    },
+    {
+      "title": "(PR) GIGABYTE AI TOP ATOM 64 GB Now Available, Expanding Options for Desktop AI Development",
+      "description": "GIGABYTE, the world's leading technology brand, today announced the market availability of the 64 GB unified-memory version of GIGABYTE AI TOP ATOM, expanding its existing 128 GB offering. Based on the NVIDIA DGX Spark platform, both configurations share the …",
+      "url": "https://www.techpowerup.com/356258/gigabyte-ai-top-atom-64-gb-now-available-expanding-options-for-desktop-ai-development",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-30T12:03:50Z"
+    },
+    {
+      "title": "Final Fantasy VII Remake Ray Tracing Mod From LuxSpieler Replaces Precomputed Soft Light, Shadows, Reflections, and Ambient Occlusion, but the Modder Admits a High Performance Cost",
+      "description": "We've covered several Final Fantasy VII Rebirth mods lately, from the Shader Injector mod to the upcoming path tracing mod and even a few gameplay mods, but now it's time for a brand new mod made for its predecessor, Final Fantasy VII Remake. Yesterday, modde…",
+      "url": "https://wccftech.com/final-fantasy-vii-remake-ray-tracing-mod-lighting-shadows-reflections",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-30T12:00:00Z"
+    },
+    {
+      "title": "(PR) Frore Systems Unveils AirJet Mini G3, Unleashing Performance for Ultra-Thin, Silent AI Notebooks",
+      "description": "Ahead of CES 2027, Frore Systems, the pioneering developer of AirJet, the world's first solid-state active cooling chip, today unveiled AirJet Mini G3 - its most powerful AirJet Mini yet, more than doubling the performance of the original AirJet Mini in the s…",
+      "url": "https://www.techpowerup.com/356257/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks",
+      "source": "Techpowerup.com",
+      "publishedAt": "2026-12-30T11:58:44Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame",
+      "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
+      "Report: Trump Got Intel in 2025 Alleging Iranian Drones in Cuba",
+      "Netanyahu Denies He’s the One Who Passed Trump Intel on Cuba Drones",
+      "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame",
+        "https://biztoc.com/x/47f960178b56e7c4",
+        "https://biztoc.com/x/7cfeca25b0585f2e"
+      ]
+    },
+    {
+      "title": "Chip",
+      "summary": "Grouped stories where \"chip\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/2d021b39ee5508eb",
+        "https://biztoc.com/x/6f25366e653ca16d",
+        "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+      ]
+    },
+    {
+      "title": "Billion",
+      "summary": "Grouped stories where \"billion\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.livemint.com/companies/news/borrow-from-broadcom-lease-to-openai-oracle-s-up-to-15-7-billion-loop-to-buy-the-chatgpt-maker-s-own-chips-11798633928873.html",
+        "https://timesofindia.indiatimes.com/technology/technology-news/oracle-cfo-hilary-maxson-told-investors-the-company-wont-raise-more-money-for-ai-data-centres-till-2030-now-it-is-borrowing-15-7-billion-from-broadcom-to-buy-openai-chips-and-if-it-fails-to-repay-broadcom-will-/articleshow/137170923.cms"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.newser.com/story/402480/report-trump-got-intel-in-2025-alleging-iranian-drones-in-cuba.html",
+        "https://www.mediaite.com/media/news/netanyahu-denies-hes-the-one-who-passed-trump-intel-on-cuba-drones",
+        "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "TSM",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMD",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "ASML",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "INTC",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "QCOM",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
