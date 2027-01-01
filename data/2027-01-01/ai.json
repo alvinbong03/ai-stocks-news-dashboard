@@ -1,0 +1,285 @@
+{
+  "theme": "ai",
+  "date": "2027-01-01",
+  "last_updated_utc": "2027-01-01T14:25:09.277Z",
+  "news": [
+    {
+      "title": "Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up",
+      "description": "Despite frontier AI models continuing to smash intelligence benchmarks, a growing number of users are reporting a seemingly contradictory phenomenon: their favorite AI chatbots and coding agents are becoming noticeably less intelligent, sometimes just days af…",
+      "url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-31T12:46:15Z"
+    },
+    {
+      "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+      "description": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-31T12:44:28Z"
+    },
+    {
+      "title": "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
+      "description": "NVIDIA GPU unlocking enthusiasts may have just pulled off their most impressive achievement yet, effectively transforming a humble GeForce GTX 1650 into an RTX-capable graphics card through software alone! Following yesterday's discovery of a GeForce GTX 1650…",
+      "url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-31T14:17:22Z"
+    },
+    {
+      "title": "Did Elon Musk’s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla’s Anthropic deal",
+      "description": "Elon Musk confirms Tesla's long-term deal with Anthropic after reports that SpaceX used Claude AI to train Grok, sparking a dispute over data use.",
+      "url": "https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-31T14:12:57Z"
+    },
+    {
+      "title": "Your Instagram feed is a scammer's hunting ground: How a ChatGPT-assisted escape exposed Cambodia's AI fraud factories",
+      "description": "A Cambodian scam worker escaped with a drive revealing AI use in targeting scam operations. ChatGPT identified groups at risk, while Gemini helped locate people facing economic and social pressures online. Teams used accounts, VPNs and antidetect software to …",
+      "url": "https://m.economictimes.com/news/international/world-news/your-instagram-feed-is-a-scammers-hunting-ground-how-a-chatgpt-assisted-escape-exposed-cambodias-ai-fraud-factories/articleshow/137201464.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-31T13:22:52Z"
+    },
+    {
+      "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool — salvaged TU106 GPU hits up to 3.5X the performance in Cyberpunk 2077 with DLSS, 1.4X without",
+      "description": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+      "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-31T13:00:00Z"
+    },
+    {
+      "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock",
+      "description": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
+      "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-31T12:20:00Z"
+    },
+    {
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and",
+      "description": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, b…",
+      "url": "https://slashdot.org/firehose.pl?op=view&id=187205620",
+      "source": "Slashdot.org",
+      "publishedAt": "2026-12-31T14:12:06Z"
+    },
+    {
+      "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers",
+      "description": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, b…",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "source": "Tom's Hardware UK",
+      "publishedAt": "2026-12-31T13:57:20Z"
+    },
+    {
+      "title": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
+      "description": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers\nA 257-page amended shareholder class action filed in federal court in San Francisco on Dec. 22, 2026 includes one sentence from an unnamed former employee: “NVIDIA had an employe…",
+      "url": "https://biztoc.com/x/d15e7dfabb2bf0c6",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-31T13:52:31Z"
+    },
+    {
+      "title": "Chamath: OpenAI Acquired Users, Anthropic Acquired Budgets",
+      "description": "Chamath Palihapitiya explains how Anthropic overtook OpenAI in revenue despite having far fewer users.",
+      "url": "https://biztoc.com/x/5a5398b602522d1a",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-31T13:37:21Z"
+    },
+    {
+      "title": "Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says",
+      "description": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nKalshi has pitched its markets as protection against swings in rental prices for Nvidia (NASDAQ:NVDA) chips. Chris Miglino, whose cloud company rents them out…",
+      "url": "https://biztoc.com/x/044e218cad4b1a63",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-31T13:37:08Z"
+    },
+    {
+      "title": "Cloud CEO Calls Kalshi's Nvidia GPU Hedging 'Pure Gambling'",
+      "description": "Axe Compute's CEO explains why Kalshi's Nvidia chip rental markets may be unsuitable for hedging.",
+      "url": "https://biztoc.com/x/51136c9c95d87a1e",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-31T13:06:20Z"
+    },
+    {
+      "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
+      "description": "Here are the 10 articles you read the most this year, plus 10 more that came close.",
+      "url": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+      "source": "Kdnuggets.com",
+      "publishedAt": "2026-12-31T13:00:00Z"
+    },
+    {
+      "title": "Glistening Summit and Sift fingerprinters found in Claude after Umber Finch removal",
+      "description": "After Anthropic removed Umber Finch from Claude Desktop, users inspecting the update found two more device-fingerprinting tools inside the app. One is a third-party script from Sift, and the other is Anthropic's in-house module called Glistening Summit. Anthr…",
+      "url": "https://www.notebookcheck.net/Glistening-Summit-and-Sift-fingerprinters-found-in-Claude-after-Umber-Finch-removal.1491946.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2026-12-31T12:52:00Z"
+    },
+    {
+      "title": "Chuck Schumer Calls for 'Immediately' Passing Law on AI Guardrails After Google Gemini Code Theft, Former…",
+      "description": "After hackers stole code from Google’s Gemini models, Schumer urged urgent AI security guardrails amid national security concerns.",
+      "url": "https://biztoc.com/x/f326fcc635c5da61",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-31T12:50:55Z"
+    },
+    {
+      "title": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
+      "description": "ChatGPT users can now turn a description of an iPhone or iPad app into a working prototype and try it out without a Mac.\n\n\n\n\r\n\n\nWhen OpenAI brought Codex to the ChatGPT app in May, iPhone users could pick up a coding session running on a paired Mac. The live …",
+      "url": "https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps",
+      "source": "MacRumors",
+      "publishedAt": "2026-12-31T12:32:10Z"
+    },
+    {
+      "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
+      "description": "Key Takeaways\n- Michael Burry says the AI bubble has burst and sees AI capital spending peaking within a year, while Gavin Baker says Nvidia (NVDA:NASDAQ) valued like dot-com Cisco would be worth $25 trillion to $30 trillion.\n- At 9.5x forward earnings, near …",
+      "url": "https://biztoc.com/x/162a356ee69c9efc",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-31T12:20:26Z"
+    },
+    {
+      "title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
+      "description": "Hi all,I'm introducing Artisan Editor, a project I've been working on for half a year on now. It's a desktop application for Linux, Mac and Windows written in Aqua, a GUI framework I've also made. It's best described as similar to T3 Code with a way more calm…",
+      "url": "https://github.com/artisanstreet/editor",
+      "source": "Github.com",
+      "publishedAt": "2026-12-31T12:05:25Z"
+    },
+    {
+      "title": "NVIDIA DLSS 5 on Your Entire Windows Desktop: NeuralScreen 3.0 Brings Improved Neural Rendering and Up to 6X Frame Generation",
+      "description": "While NVIDIA's DLSS 5 Neural Rendering technology was designed primarily for integration into individual PC games, an ambitious community project called NeuralScreen takes a considerably different approach, allowing users to apply the technology to virtually …",
+      "url": "https://wccftech.com/nvidia-dlss-5-on-your-entire-windows-desktop-neuralscreen-3-0-brings-improved-neural-rendering-and-up-to-6x-frame-generation",
+      "source": "Wccftech",
+      "publishedAt": "2026-12-31T12:01:01Z"
+    },
+    {
+      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+      "description": "Dec 31 : US utility Xcel Energy said in a regulatory filing on Thursday that it had entered into a 20-year electric service agreement with a hyperscaler for an AI data center with an incremental capital investment of about $8 billion.Xcel did not name the hyp…",
+      "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761",
+      "source": "CNA",
+      "publishedAt": "2026-12-31T11:38:52Z"
+    },
+    {
+      "title": "Silicon Valley’s newly rich AI founders and engineers from Anthropic, Google and other companies are splurging on luxury watches: What they are wearing",
+      "description": "San Francisco’s AI boom is fueling luxury watch buying, with spending up 90% this year. Chrono24 reports stronger purchases, while Bezel says local customers average $15,000 per order. Collectors favor makers like F.P. Journe, whose waitlists can stretch near…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/silicon-valleys-newly-rich-ai-founders-and-engineers-from-anthropic-google-and-other-companies-are-splurging-on-luxury-watches-what-they-are-wearing/articleshow/137198292.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-31T11:29:35Z"
+    },
+    {
+      "title": "NSA and 4 other US agencies issue an update to December 5 cryptography warning from OpenAI and Anthropic; tells companies to 'junk' these algorithms",
+      "description": "NSA and other US agencies issued updated guidance urging companies to accelerate migration from vulnerable encryption algorithms to post-quantum standards. They identified digital signatures, deprecated Diffie-Hellman groups, pairing-based systems, and certai…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/nsa-and-4-other-us-agencies-issue-an-update-to-december-5-cryptography-warning-from-openai-and-anthropic-tells-companies-to-junk-these-algorithms/articleshow/137198243.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-31T11:26:07Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up",
+      "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+      "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
+      "Did Elon Musk’s SpaceX secretly train Grok on Claude? He plays it down, touts Tesla’s Anthropic deal",
+      "Your Instagram feed is a scammer's hunting ground: How a ChatGPT-assisted escape exposed Cambodia's AI fraud factories"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Nvidia",
+      "summary": "Grouped stories where \"nvidia\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+        "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster",
+        "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+      ]
+    },
+    {
+      "title": "Claude",
+      "summary": "Grouped stories where \"claude\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up",
+        "https://www.livemint.com/companies/news/did-elon-musk-s-spacex-secretly-train-grok-on-claude-he-plays-it-down-touts-tesla-s-anthropic-deal-11798724541468.html",
+        "https://slashdot.org/firehose.pl?op=view&id=187205620"
+      ]
+    },
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/5a5398b602522d1a",
+        "https://timesofindia.indiatimes.com/technology/tech-news/silicon-valleys-newly-rich-ai-founders-and-engineers-from-anthropic-google-and-other-companies-are-splurging-on-luxury-watches-what-they-are-wearing/articleshow/137198292.cms",
+        "https://timesofindia.indiatimes.com/technology/tech-news/nsa-and-4-other-us-agencies-issue-an-update-to-december-5-cryptography-warning-from-openai-and-anthropic-tells-companies-to-junk-these-algorithms/articleshow/137198243.cms"
+      ]
+    },
+    {
+      "title": "Gemini",
+      "summary": "Grouped stories where \"gemini\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://m.economictimes.com/news/international/world-news/your-instagram-feed-is-a-scammers-hunting-ground-how-a-chatgpt-assisted-escape-exposed-cambodias-ai-fraud-factories/articleshow/137201464.cms",
+        "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+        "https://biztoc.com/x/f326fcc635c5da61"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps",
+        "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: Are Frontier AI Models Getting Dumber? GPT-6.3 Astra, Gemini Neon & Claude Users Report Sharp Quality Drops, With Some Evidence To Back Them Up. Main topic cluster: Nvidia. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
