@@ -1,0 +1,318 @@
+{
+  "theme": "ai",
+  "date": "2027-01-02",
+  "last_updated_utc": "2027-01-02T13:00:25.284Z",
+  "news": [
+    {
+      "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027",
+      "description": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.\nIn December, OpenAI, Anthropic (NASDAQ:ANT), and Meta Platforms (NASDAQ:META) all rolled out new ways to talk to artificial intelligence. That might so…",
+      "url": "https://biztoc.com/x/73b098476c404d8f",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T11:12:02Z"
+    },
+    {
+      "title": "ChatGPT, Gemini, Claude: How to make your limit last",
+      "description": "Adding requests one at a time often uses up an AI limit faster. In our Gemini test, six short messages cost roughly four times as much as one complete prompt. The largest model is not always worth it either. This guide explains how to combine requests, when a…",
+      "url": "https://www.notebookcheck.net/ChatGPT-Gemini-Claude-How-to-make-your-limit-last.1488902.0.html",
+      "source": "Notebookcheck.net",
+      "publishedAt": "2027-01-01T09:10:00Z"
+    },
+    {
+      "title": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
+      "description": "A South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware. Yet the companies' materials leave open two questions that matter to customers: how the de…",
+      "url": "https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html",
+      "source": "Digitimes",
+      "publishedAt": "2027-01-01T08:39:44Z"
+    },
+    {
+      "title": "Show HN: free-tier-cascade - Cascades Open-AI compatible across free LLM",
+      "description": "Zero-dependency TypeScript SDK that cascades OpenAI-compatible chat completions across free-tier cloud LLMs (Gemini, Groq, Cerebras, OpenRouter, Mistral) and local zero-key servers (Ollama, LM Stud...",
+      "url": "https://github.com/JehanPatel/free-tier-cascade",
+      "source": "Github.com",
+      "publishedAt": "2027-01-01T08:02:21Z"
+    },
+    {
+      "title": "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned off; users of Free, Plus, Pro and Team all accounts included; here's what company says",
+      "description": "OpenAI confirmed a Codex desktop bug sent local code changes to its servers despite disabled analytics. Eligible Free, Plus, Pro, and Team users with Git projects were affected, potentially including Windows users. Researchers found transmissions could includ…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms",
+      "source": "The Times of India",
+      "publishedAt": "2027-01-01T07:56:10Z"
+    },
+    {
+      "title": "SpaceX reportedly used Claude to make Grok better for more than a year, before a dispute over AI training put the rivals at odds; Musk disputes the NYT report as Anthropic signs a computing deal worth up to $120.5 billion with SpaceX",
+      "description": "Reports say SpaceX used Claude-generated answers for over a year to improve Grok through distillation. Engineers compared outputs and uploaded Claude responses into Grok; one coding project amassed 100,000 examples. Anthropic objected, and SpaceX reportedly c…",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/spacex-reportedly-used-claude-to-make-grok-better-for-more-than-a-year-before-a-dispute-over-ai-training-put-the-rivals-at-odds-musk-disputes-the-nyt-report-as-anthropic-signs-a-computing-deal-worth-up-to-120-5-billion-with-spacex/articleshow/137217095.cms",
+      "source": "The Times of India",
+      "publishedAt": "2027-01-01T06:21:58Z"
+    },
+    {
+      "title": "Gemini Neon Nerfed",
+      "description": "Community-based live AI nerf tracker with a free public JSON API, live head-to-head comparisons, and SVG badges monitoring whether Claude, ChatGPT, or Gemini is nerfed right now across silent quality drops, usage limit drain, ignored context, refusals, and ou…",
+      "url": "https://www.nerfcheck.com/",
+      "source": "Nerfcheck.com",
+      "publishedAt": "2027-01-01T05:53:23Z"
+    },
+    {
+      "title": "Show HN: LLM-cache-audit – 60s CLI to test if a proxy strips prompt caching",
+      "description": "Zero-dependency CLI to audit Anthropic Prompt Caching, thinking.signature integrity, OpenAI Responses, and optional /v1/generation billing receipts. - getapi-pro/llm-cache-audit",
+      "url": "https://github.com/getapi-pro/llm-cache-audit",
+      "source": "Github.com",
+      "publishedAt": "2027-01-01T08:29:34Z"
+    },
+    {
+      "title": "AI's $1.4 trillion spending race, Anthropic's Wall Street debut, Google's chip ambitions and growing cyber threats: Five developments that could reshape the artificial intelligence industry in 2027 as governments prepare to tighten oversight and companies face pressure to prove their investments are paying off",
+      "description": "AI firms are heading into 2027 with mounting infrastructure bills and investors demanding clearer proof of returns. Six major technology companies could collectively spend $1.46 trillion, while developers look for ways to turn products and services into reven…",
+      "url": "https://timesofindia.indiatimes.com/technology/aiq/ais-1-4-trillion-spending-race-anthropics-wall-street-debut-googles-chip-ambitions-and-growing-cyber-threats-five-developments-that-could-reshape-the-artificial-intelligence-industry-in-2027-as-governments-prepare-to-tighten-oversight-and-companies-face-pressure-to-prove-their-investments-are-paying-off/articleshow/137217657.cms",
+      "source": "The Times of India",
+      "publishedAt": "2027-01-01T06:34:04Z"
+    },
+    {
+      "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
+      "description": "Nvidia shares plunged 28% in 2026, wiping out nearly $1.3 trillion in market value despite strong financial performance. Governance concerns, US export restrictions and intensifying AI chip competition weighed on sentiment. With historical data pointing to po…",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/nvidia-ends-2026-with-a-massive-setback/slideshow/137218824.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2027-01-01T06:28:37Z"
+    },
+    {
+      "title": "Anthropic launches privacy review after two data collection incidents",
+      "description": "Anthropic has promised sweeping changes to its data protection practices following revelations about information collected from Claude users, raising questions about privacy beyond the chatbot's conversations.",
+      "url": "https://www.israelnationalnews.com/flashes/702266",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2027-01-01T12:47:58Z"
+    },
+    {
+      "title": "Anthropic launches privacy review after two data collection incidents",
+      "description": "Anthropic has promised sweeping changes to its data protection practices following revelations about information collected from Claude users, raising questions about privacy beyond the chatbot's conversations.",
+      "url": "https://www.israelnationalnews.com/news/440208",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2027-01-01T12:47:00Z"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor",
+      "description": "Anthropic accidentally shared Claude chat titles and some location data with fraud vendor Sift, raising privacy concerns among users. Anthropic has told its users that it shared more personal information than intended with a company that helps detect fraud. T…",
+      "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html",
+      "source": "Securityaffairs.com",
+      "publishedAt": "2027-01-01T12:38:49Z"
+    },
+    {
+      "title": "Apple and OpenAI eye a new generation of AI devices",
+      "description": "From intelligent glasses to screenless devices, a new wave of AI-powered hardware could emerge in 2027, challenging habits that have defined everyday life for nearly two decades.",
+      "url": "https://www.israelnationalnews.com/flashes/702264",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2027-01-01T12:36:33Z"
+    },
+    {
+      "title": "Apple and OpenAI eye a new generation of AI devices",
+      "description": "From intelligent glasses to screenless devices, a new wave of AI-powered hardware could emerge in 2027, challenging habits that have defined everyday life for nearly two decades.",
+      "url": "https://www.israelnationalnews.com/news/440206",
+      "source": "Israelnationalnews.com",
+      "publishedAt": "2027-01-01T12:36:32Z"
+    },
+    {
+      "title": "If Nvidia wants to course-correct its PR disaster, it needs to get the RTX 60 series right",
+      "description": "The rumored RTX 60 series is Nvidia's last shot at redeeming consumer faith and its standing in the eyes of the public. Never mind the data centers — a big-swing pro-consumer move needs to happen now.",
+      "url": "https://www.techradar.com/computing/gpu/nvidias-woes-could-be-forgotten-in-2027-all-it-needs-to-do-is-release-new-gpus",
+      "source": "TechRadar",
+      "publishedAt": "2027-01-01T12:30:00Z"
+    },
+    {
+      "title": "After Elon Musk-owned SpaceX’s Starmind, US regulator clears Nvidia-backed Starcloud to put 88,000 AI data centre satellites in orbit but scientists warn that replacing 17,600 units each year may …",
+      "description": "The FCC has approved Starcloud’s proposal to place as many as 88,000 AI data-centre satellites in orbit, following a separate green light for SpaceX’s plan for up to one million computing modules. Starcloud says orbital facilities could ease growing pressure …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-elon-musk-owned-spacexs-starmind-us-regulator-clears-nvidia-backed-starcloud-to-put-88000-ai-data-centre-satellites-in-orbit-but-scientists-warn-that-replacing-17600-each-year-may-/articleshow/137224213.cms",
+      "source": "The Times of India",
+      "publishedAt": "2027-01-01T12:13:25Z"
+    },
+    {
+      "title": "Anthropic vows review of data practices after privacy incidents",
+      "description": "The AI giant plans to disclose audit findings on third-party vendors and boost staffing and infrastructure investments to prevent similar incidents.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/anthropic-vows-review-of-data-practices-after-privacy-incidents",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2027-01-01T11:14:10Z"
+    },
+    {
+      "title": "Is Anthropic Stock a Buy Below 170?",
+      "description": "When Anthropic, PBC (NASDAQ:ANT) priced its historic initial public offering at $83 per share on Nov. 18, 2026, few expected it to nearly double before the year was out. Yet the AI powerhouse surged roughly 90%, earned accelerated entry into the Nasdaq-100, a…",
+      "url": "https://biztoc.com/x/c4f8fe28c732ef20",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T09:54:32Z"
+    },
+    {
+      "title": "I let ChatGPT choose where I hiked and slept for 2 weeks. A scare on a mountain made me realize I trusted it too much.",
+      "description": "Grace Huber said her ChatGPT-planned road trip across Europe was going great, until she ended up on a sketchy trail and let AI cloud her judgement.",
+      "url": "https://www.businessinsider.com/chatgpt-plan-europe-road-trip-hiked-slept-impact-judgement-trust-2026-12",
+      "source": "Business Insider",
+      "publishedAt": "2027-01-01T09:41:01Z"
+    },
+    {
+      "title": "David Sacks Accuses Anthropic of AI Surveillance and Privacy Overreach",
+      "description": "David Sacks accuses Anthropic of privacy overreach, raising concerns about AI surveillance, data practices and competition.",
+      "url": "https://biztoc.com/x/fededdfac1fd2abc",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T09:23:41Z"
+    },
+    {
+      "title": "Dan Ives Says Data Center Capacity Will Drive Tech’s Biggest Battle in 2027",
+      "description": "Dan Ives says data center capacity will shape tech’s 2027 battle, favoring hyperscalers over smaller AI infrastructure providers.",
+      "url": "https://biztoc.com/x/7b85916ca83c145a",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T09:23:30Z"
+    },
+    {
+      "title": "AI chip boom drives South Korea’s exports to 53-year high",
+      "description": "Exports from Asia’s fourth-largest economy jumped 68.2% to US$1.19 trillion in 2026, the fastest growth since 1973, after rising 3.8% in 2025.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/ai-chip-boom-drives-south-korea-exports-to-53-year-high",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2027-01-01T09:17:00Z"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+      "description": "Anthropic spent the final hours of 2026 apologizing for anti-fraud testing that critics have compared to spyware — which the company now says affected some Claude users' data going back to 2024.\nChief Technology Officer Rahul Patil's mea culpa was posted on t…",
+      "url": "https://biztoc.com/x/53e45de0769fadd7",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T08:52:41Z"
+    },
+    {
+      "title": "Anthropic Valuation Could More Than Double to $4.75 Trillion in 2027, Says SemiAnalysis: ‘Easy Prediction’ -…",
+      "description": "SemiAnalysis predicts Anthropic could reach a $4.75T valuation in 2027, driven by enterprise AI and cybersecurity, despite privacy controversies.",
+      "url": "https://biztoc.com/x/0890fb4c647c07b6",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T08:06:01Z"
+    },
+    {
+      "title": "Anthropic head of engineering apologises, admits that Anthropic Claude has been sending users' chats to an outside company since June 2024, the company also ran a secret test that collected …",
+      "description": "Two privacy incidents disclosed by Anthropic in one week prompted Rahul Patil to apologize to Claude users and admit updates were delayed. Some users may have heard the news elsewhere first. Chat titles went to vendor Sift, but full conversations and titles f…",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-head-of-engineering-apologises-admits-that-anthropic-claude-has-been-sending-users-chats-to-an-outside-company-since-june-2024-the-company-also-ran-a-secret-test-that-collected-/articleshow/137217875.cms",
+      "source": "The Times of India",
+      "publishedAt": "2027-01-01T06:41:14Z"
+    },
+    {
+      "title": "Anthropic Admits Claude Chats Shared With Outside Firm",
+      "description": "Anthropic apologized for accidentally sharing Claude chat titles and limited location data with Sift, ending a device-data test and promising privacy",
+      "url": "https://biztoc.com/x/64bdcf0dc46ff0d8",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T06:18:23Z"
+    },
+    {
+      "title": "Why are Anthropic shares falling? 10 things investors need to know",
+      "description": "Anthropic shares came under pressure on December 31, falling as much as 5.65% amid concerns over cybersecurity, competition and a controversy involving Elon Musk's SpaceX. Investors are also reassessing the valuation of the AI company amid growing uncertainty…",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/why-are-anthropic-shares-falling-10-things-investors-need-to-know/why-are-anthropic-shares-sliding/slideshow/137217659.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2027-01-01T05:56:56Z"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+      "description": "Rahul Patil, chief technology officer of Anthropic, apologized for undisclosed data collection.\nSamyukta Lakshmi/Bloomberg via Getty Images\nAnthropic is on the defensive after a user discovered undisclosed testing on Claude accounts.\nChief Technology Officer …",
+      "url": "https://biztoc.com/x/0665aff614e4eaa8",
+      "source": "Biztoc.com",
+      "publishedAt": "2027-01-01T05:01:18Z"
+    }
+  ],
+  "digest": {
+    "bullets": [
+      "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027",
+      "ChatGPT, Gemini, Claude: How to make your limit last",
+      "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
+      "Show HN: free-tier-cascade - Cascades Open-AI compatible across free LLM",
+      "ChatGPT's desktop app 'caught' sending private code to OpenAI, even when AI training and analytics turned off; users of Free, Plus, Pro and Team all accounts included; here's what company says"
+    ],
+    "insights": [
+      "Coverage volume is elevated, suggesting an active news cycle.",
+      "Digest is rule-based for MVP; AI summarisation can be added later."
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Anthropic",
+      "summary": "Grouped stories where \"anthropic\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://biztoc.com/x/73b098476c404d8f",
+        "https://timesofindia.indiatimes.com/technology/aiq/spacex-reportedly-used-claude-to-make-grok-better-for-more-than-a-year-before-a-dispute-over-ai-training-put-the-rivals-at-odds-musk-disputes-the-nyt-report-as-anthropic-signs-a-computing-deal-worth-up-to-120-5-billion-with-spacex/articleshow/137217095.cms",
+        "https://github.com/getapi-pro/llm-cache-audit"
+      ]
+    },
+    {
+      "title": "Data",
+      "summary": "Grouped stories where \"data\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://m.economictimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/nvidia-ends-2026-with-a-massive-setback/slideshow/137218824.cms",
+        "https://www.techradar.com/computing/gpu/nvidias-woes-could-be-forgotten-in-2027-all-it-needs-to-do-is-release-new-gpus",
+        "https://timesofindia.indiatimes.com/technology/tech-news/after-elon-musk-owned-spacexs-starmind-us-regulator-clears-nvidia-backed-starcloud-to-put-88000-ai-data-centre-satellites-in-orbit-but-scientists-warn-that-replacing-17600-each-year-may-/articleshow/137224213.cms"
+      ]
+    },
+    {
+      "title": "Claude",
+      "summary": "Grouped stories where \"claude\" appears frequently in titles/descriptions. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.notebookcheck.net/ChatGPT-Gemini-Claude-How-to-make-your-limit-last.1488902.0.html",
+        "https://www.nerfcheck.com/"
+      ]
+    },
+    {
+      "title": "Other",
+      "summary": "Stories that did not match the main keywords. (Keyword-based MVP)",
+      "article_urls": [
+        "https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html",
+        "https://github.com/JehanPatel/free-tier-cascade",
+        "https://timesofindia.indiatimes.com/technology/tech-news/chatgpts-desktop-app-caught-sending-private-code-to-openai-even-when-ai-training-and-analytics-turned-off-users-of-free-plus-pro-and-team-all-accounts-included-heres-what-company-says/articleshow/137219224.cms"
+      ]
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "MSFT",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "GOOGL",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "AMZN",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    },
+    {
+      "ticker": "META",
+      "price_history": [],
+      "sentiment_direction": "Neutral",
+      "sentiment": {
+        "category": "Neutral",
+        "score": 0,
+        "magnitude": 0
+      },
+      "ai_explanation": "Top headline signal: OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. Main topic cluster: Anthropic. This is an educational summary, not financial advice."
+    }
+  ],
+  "disclaimer": "Educational use only. Not financial advice."
+}
